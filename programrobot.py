@@ -7,7 +7,7 @@ import time
 from openai import OpenAI
 from supabase import create_client
 
-OPENAI_API_KEY = os.environ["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"]
+OPENAI_API_KEY = os.environ["OPENAI_API_KEY =os.environ["OPENAI_API_KEY"]
 SUPABASE_URL = os.environ["SUPABASE_URL"]
 SUPABASE_KEY = os.environ["SUPABASE_KEY"]
 
