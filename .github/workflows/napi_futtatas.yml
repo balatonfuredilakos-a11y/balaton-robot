@@ -23,26 +23,19 @@ jobs:
       - name: Csomagok telepitese
         run: pip install openai supabase requests beautifulsoup4 pandas openpyxl feedparser pydantic
 
-      - name: Hirrobot inditasa (3 orankent)
+      - name: Hirrobot inditasa
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: python hirrobot.py
 
-      - name: Programrobot inditasa (reggel es delutan, vagy kezi inditaskor)
+      - name: Programrobot inditasa
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
-        run: |
-          ORA=$(date -u +%H)
-          
-            echo "Programrobot inditasa..."
-            python programrobot.py
-          else
-            echo "Most csak hirfrissites van, a programrobot legkozelebb 6:00-kor vagy 15:00-kor fut."
-          fi
+        run: python programrobot.py
 
       - name: Automatikus JSON export
         env:
