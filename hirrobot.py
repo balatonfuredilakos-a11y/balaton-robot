@@ -6,9 +6,12 @@ from bs4 import BeautifulSoup
 from pydantic import BaseModel
 from openai import OpenAI
 from supabase import create_client
+from urllib.parse import urlparse
+from szabvany import Szabvanyosito
 
 ai_kliens = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 adatbazis = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_KEY"])
+szabvany = Szabvanyosito(adatbazis)
 
 class FeldolgozottHir(BaseModel):
     cim: str
@@ -95,7 +98,20 @@ def mentes_adatbazisba(hir: FeldolgozottHir, url: str):
         "forras_url": url
     }
     adatbazis.table("hirek").upsert(adat, on_conflict="forras_url").execute()
-    print(f"   [MENTVE] ({hir.kategoria}) {hir.cim}")
+    telepules_nev = hir.kategoria.split(" - ")[0].strip()
+    forras_nev = urlparse(url).netloc.replace("www.", "") or "Ismeretlen forrás"
+    eredmeny = szabvany.mentes(
+        tipus="hir",
+        cim=hir.cim,
+        osszefoglalo=hir.osszefoglalo,
+        kategoria_szoveg=hir.kategoria,
+        telepules_nevek=[telepules_nev],
+        forras_url=url,
+        forras_nev=forras_nev,
+        forras_tipus="online",
+        automatikus_kozzetetes=False,
+    )
+    print(f"   [MENTVE] ({hir.kategoria}) {hir.cim} | szabványos: {eredmeny.get('allapot')}")
 
 def onkormanyzat_olvasasa(telepules: str, url: str) -> int:
     mentve = 0
