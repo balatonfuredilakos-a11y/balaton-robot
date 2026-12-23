@@ -37,7 +37,7 @@ jobs:
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: |
           ORA=$(date -u +%H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$ORA" = "05" ] || [ "$ORA" = "14" ]; then
+          
             echo "Programrobot inditasa..."
             python programrobot.py
           else
