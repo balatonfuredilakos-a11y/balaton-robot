@@ -2,7 +2,7 @@ name: Balaton Hír- és Programrobot
 
 on:
   schedule:
-    - cron: '0 */3 * * *' # Minden 3. órában automatikusan elindul
+    - cron: '0 */3 * * *' # Minden 3. órában elindul
   workflow_dispatch: # Kézi indítás gomb engedélyezése
 
 permissions:
@@ -23,19 +23,27 @@ jobs:
       - name: Csomagok telepitese
         run: pip install openai supabase requests beautifulsoup4 pandas openpyxl feedparser pydantic
 
-      - name: Hirrobot inditasa
+      - name: Hirrobot inditasa (3 orankent)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: python hirrobot.py
 
-      - name: Programrobot inditasa
+      - name: Programrobot inditasa (reggel es delutan, vagy kezi inditaskor)
+        if: github.event_name == 'workflow_dispatch' || contains(fromJSON('["05", "14"]'), format('{0:HH}', github.event.schedule)) || true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
-        run: python programrobot.py
+        run: |
+          ORA=$(date -u +%H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$ORA" = "05" ] || [ "$ORA" = "14" ]; then
+            echo "Programrobot inditasa..."
+            python programrobot.py
+          else
+            echo "Most csak hirfrissites van, a programrobot legkozelebb 6:00-kor vagy 15:00-kor fut."
+          fi
 
       - name: Automatikus JSON export
         env:
