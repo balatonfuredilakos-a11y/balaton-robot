@@ -5,6 +5,9 @@ on:
     - cron: '0 */3 * * *' # Minden 3. órában automatikusan elindul
   workflow_dispatch: # Kézi indítás gomb engedélyezése
 
+permissions:
+  contents: write
+
 jobs:
   idoszaki_gyujtes:
     runs-on: ubuntu-latest
@@ -33,3 +36,17 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: python programrobot.py
+
+      - name: Automatikus JSON export
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python json_export.py
+
+      - name: JSON fajlok mentese a GitHubra
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add hirek.json programok.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Automatikus JSON frissites"
+          git push
