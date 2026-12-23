@@ -1,0 +1,35 @@
+name: Balaton Hír- és Programrobot
+
+on:
+  schedule:
+    - cron: '0 */3 * * *' # Minden 3. órában automatikusan elindul
+  workflow_dispatch: # Kézi indítás gomb engedélyezése
+
+jobs:
+  idoszaki_gyujtes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fajlok letoltese
+        uses: actions/checkout@v4
+
+      - name: Python beallitasa
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Csomagok telepitese
+        run: pip install openai supabase requests beautifulsoup4 pandas openpyxl feedparser pydantic
+
+      - name: Hirrobot inditasa
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python hirrobot.py
+
+      - name: Programrobot inditasa
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python programrobot.py
