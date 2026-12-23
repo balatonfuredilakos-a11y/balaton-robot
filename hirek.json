@@ -1,0 +1,1858 @@
+[
+  {
+    "id": 233,
+    "letrehozva": "2026-12-23T15:40:30.727801+00:00",
+    "cim": "Helyi közlekedési változások",
+    "osszefoglalo": "A városban az ősz beköszöntével új menetrend lép életbe a helyi buszjáratoknál, kérjük a lakosság figyelmesen nézze át az új menetrendet!",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#Helyi%20k%C3%B6zleked%C3%A9si%20v%C3%A1ltoz%C3%A1sok"
+  },
+  {
+    "id": 232,
+    "letrehozva": "2026-12-23T15:40:30.425658+00:00",
+    "cim": "Fonyódi Szüreti Fesztivál",
+    "osszefoglalo": "Idén is megrendezésre kerül a Fonyódi Szüreti Fesztivál, ahol helyi borászok és kézművesek kínálatával várjuk a látogatókat.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#Fony%C3%B3di%20Sz%C3%BCreti%20Fesztiv%C3%A1l"
+  },
+  {
+    "id": 231,
+    "letrehozva": "2026-12-23T15:40:23.990459+00:00",
+    "cim": "Ügyfélfogadás Megváltozása",
+    "osszefoglalo": "Értesítjük a lakosságot, hogy a helyi önkormányzat ügyfélfogadási rendje megváltozik. Az új időpontok a hivatalos weboldalon elérhetők.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20Megv%C3%A1ltoz%C3%A1sa"
+  },
+  {
+    "id": 230,
+    "letrehozva": "2026-12-23T15:40:23.681426+00:00",
+    "cim": "Balatonlellei Ősz Fesztivál",
+    "osszefoglalo": "Hívunk mindenkit a szombaton megrendezésre kerülő Balatonlellei Ősz Fesztiválra, ahol helyi termelők és kézművesek várják a látogatókat finomságaikkal és különleges termékeikkel.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#Balatonlellei%20%C5%90sz%20Fesztiv%C3%A1l"
+  },
+  {
+    "id": 229,
+    "letrehozva": "2026-12-23T15:40:19.509412+00:00",
+    "cim": "Új hulladékszállítási tarifa lépett életbe",
+    "osszefoglalo": "Balatonbogláron új hulladékszállítási tarifát vezettek be, amely 2023. április 1-től érvényes. Az új díjak a közszolgáltató honlapján elérhetők.",
+    "kategoria": "Balatonboglár - Önkormányzat",
+    "forras_url": "https://balatonboglar.hu#%C3%9Aj%20hullad%C3%A9ksz%C3%A1ll%C3%ADt%C3%A1si%20tarifa%20l%C3%A9pett%20%C3%A9let"
+  },
+  {
+    "id": 228,
+    "letrehozva": "2026-12-23T15:40:19.20423+00:00",
+    "cim": "Tavaszi Fesztivál Balatonbogláron",
+    "osszefoglalo": "Idén is megrendezésre kerül a Balatonboglári Tavaszi Fesztivál, ahol számos program várja az érdeklődőket. A fesztivál időpontja: 2023. április 15-17. között. Helyszín: Központi Park.",
+    "kategoria": "Balatonboglár - Önkormányzat",
+    "forras_url": "https://balatonboglar.hu#Tavaszi%20Fesztiv%C3%A1l%20Balatonbogl%C3%A1ron"
+  },
+  {
+    "id": 227,
+    "letrehozva": "2026-12-23T15:40:12.776438+00:00",
+    "cim": "Áramszünet tájékoztató",
+    "osszefoglalo": "Ezúton értesítjük a lakosságot, hogy 2023. október 5-én áramszünet várható Balatonkenesén a tervezett karbantartási munkálatok miatt. Az érintett területek pontos listája a hivatalos weboldalon található.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#%C3%81ramsz%C3%BCnet%20t%C3%A1j%C3%A9koztat%C3%B3"
+  },
+  {
+    "id": 226,
+    "letrehozva": "2026-12-23T15:40:12.451433+00:00",
+    "cim": "Balatonkenesei Lecsófesztivál 2023",
+    "osszefoglalo": "Idén ismét megrendezésre kerül a népszerű Lecsófesztivál Balatonkenesén. A rendezvény időpontja: 2023. augusztus 12-13. Érdekes programokkal, kiállítókkal és szórakoztató kulturális eseményekkel várunk minden érdeklődőt.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#Balatonkenesei%20Lecs%C3%B3fesztiv%C3%A1l%202023"
+  },
+  {
+    "id": 225,
+    "letrehozva": "2026-12-23T15:39:58.765378+00:00",
+    "cim": "Karácsonyváró napok Tihanyban",
+    "osszefoglalo": "Fények, ünnepi varázslat és meghitt pillanatok várnak Tihanyban! Éld át velünk az advent csodáját 2026. november 29. - 2026. december 24. között, minden nap 08:00 - 21:00 között ingyenesen látogatható.",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://tihany.hu#Kar%C3%A1csonyv%C3%A1r%C3%B3%20napok%20Tihanyban"
+  },
+  {
+    "id": 224,
+    "letrehozva": "2026-12-23T15:39:52.343319+00:00",
+    "cim": "Térfigyelő Rendszer Bővítése",
+    "osszefoglalo": "Az önkormányzat döntött a térfigyelő rendszer bővítéséről, amely a település biztonságának növelését szolgálja. A kivitelezés várhatóan a következő hónapban kezdődik.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#T%C3%A9rfigyel%C5%91%20Rendszer%20B%C5%91v%C3%ADt%C3%A9se"
+  },
+  {
+    "id": 223,
+    "letrehozva": "2026-12-23T15:39:52.045593+00:00",
+    "cim": "Szigligeti Kisebbségi Önkormányzat Ülés",
+    "osszefoglalo": "A Szigligeti Kisebbségi Önkormányzat legutóbbi ülése a község kulturális programjainak tervezéséről és a következő események koordinálásáról szólt.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#Szigligeti%20Kisebbs%C3%A9gi%20%C3%96nkorm%C3%A1nyzat%20%C3%9Cl%C3%A9s"
+  },
+  {
+    "id": 222,
+    "letrehozva": "2026-12-23T15:39:47.426074+00:00",
+    "cim": "A második ELSŐ Balatongyöröki Kocsonya és Töpörtyű Fesztivál",
+    "osszefoglalo": "Tarts velünk a második ELSŐ Balatongyöröki Kocsonya és Töpörtyű Fesztiválra, amely 2027. február 6-án, 12:00-20:00 között várja az érdeklődőket.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://balatongyorok.hu#A%20m%C3%A1sodik%20ELS%C5%90%20Balatongy%C3%B6r%C3%B6ki%20Kocsonya%20%C3%A9"
+  },
+  {
+    "id": 221,
+    "letrehozva": "2026-12-23T15:39:47.09944+00:00",
+    "cim": "Pezsgős újévi túra",
+    "osszefoglalo": "Indítsuk együtt az új évet a Balatongyöröki Pezsgős újévi túrán, amelyre 2027. január 1-jén kerül sor 14:00-16:00 között.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://balatongyorok.hu#Pezsg%C5%91s%20%C3%BAj%C3%A9vi%20t%C3%BAra"
+  },
+  {
+    "id": 220,
+    "letrehozva": "2026-12-23T15:21:36.603583+00:00",
+    "cim": "Ügyfélfogadási idő változás",
+    "osszefoglalo": "A hivatal ügyfélfogadási ideje megváltozik az őszi időszakra. Kérjük, figyeljék az új időpontokat a hivatal weboldalán.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91%20v%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 219,
+    "letrehozva": "2026-12-23T15:21:36.251288+00:00",
+    "cim": "Füredi Hétvége Rendezvény",
+    "osszefoglalo": "Október 14-15-én kerül megrendezésre a Füredi Hétvége, amely során különféle programok várják az érdeklődőket, mint például kézműves vásár és gyermekprogramok.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#F%C3%BCredi%20H%C3%A9tv%C3%A9ge%20Rendezv%C3%A9ny"
+  },
+  {
+    "id": 218,
+    "letrehozva": "2026-12-23T15:21:31.018873+00:00",
+    "cim": "Adventi kalendárium 2022",
+    "osszefoglalo": "Az idei adventi időszakra számos izgalmas eseménnyel készülünk, amelyek színesítik a várakozást.",
+    "kategoria": "Balatonakali - Önkormányzat",
+    "forras_url": "https://balatonakali.hu#Adventi%20kalend%C3%A1rium%202022"
+  },
+  {
+    "id": 217,
+    "letrehozva": "2026-12-23T15:21:25.859638+00:00",
+    "cim": "Téli igazgatási szünet tájékoztatás",
+    "osszefoglalo": "A Csopaki Közös Önkormányzati Hivatalban 2026. december 23. és 2027. január 1. között igazgatási szünet lesz. Az első munkanap 2027. január 4. Ezen időszak alatt az ügyfélfogadás szünetel.",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#T%C3%A9li%20igazgat%C3%A1si%20sz%C3%BCnet%20t%C3%A1j%C3%A9koztat%C3%A1s"
+  },
+  {
+    "id": 216,
+    "letrehozva": "2026-12-23T15:21:19.663303+00:00",
+    "cim": "Ügyfélfogadási időpontok módosítása",
+    "osszefoglalo": "Az önkormányzat hivatalos ügyfélfogadási időpontjai módosultak. Az új ügyfélfogadási időpontokat a hivatal weboldalán találják, amely 2023. november 1-től lép életbe.",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91pontok%20m%C3%B3dos%C3%ADt%C3%A1sa"
+  },
+  {
+    "id": 215,
+    "letrehozva": "2026-12-23T15:21:19.284441+00:00",
+    "cim": "Új pályázati lehetőség a helyi vállalkozóknak",
+    "osszefoglalo": "Gyenesdiás Önkormányzata új pályázati lehetőséget hirdet helyi vállalkozók számára, amely célja a helyi gazdaság fejlesztése és támogatása. A pályázatra való jelentkezés határideje 2023. november 30.",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#%C3%9Aj%20p%C3%A1ly%C3%A1zati%20lehet%C5%91s%C3%A9g%20a%20helyi%20v%C3%A1llalkoz"
+  },
+  {
+    "id": 214,
+    "letrehozva": "2026-12-23T15:21:13.067877+00:00",
+    "cim": "Közterület-felügyelői pályázat meghirdetése",
+    "osszefoglalo": "Az önkormányzat pályázatot hirdet közterület-felügyelői munkakör betöltésére. A jelentkezés határideje: 2024. március 15.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#K%C3%B6zter%C3%BClet-fel%C3%BCgyel%C5%91i%20p%C3%A1ly%C3%A1zat%20meghirdet"
+  },
+  {
+    "id": 213,
+    "letrehozva": "2026-12-23T15:21:12.009176+00:00",
+    "cim": "Új közterületi felújítások kezdődnek Balatonkenesén",
+    "osszefoglalo": "A városvezetés bejelentette a Vak Bottyán strand és köztér felújításának koncepcióját, amely a helyi lakosok életminőségét kívánja javítani.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#%C3%9Aj%20k%C3%B6zter%C3%BCleti%20fel%C3%BAj%C3%ADt%C3%A1sok%20kezd%C5%91dnek%20Bal"
+  },
+  {
+    "id": 212,
+    "letrehozva": "2026-12-23T15:21:01.200123+00:00",
+    "cim": "Advent a Festetics-kastélyban",
+    "osszefoglalo": "Fedezd fel a Festetics-kastély fényparkját és az adventi programsorozatot, amely ünnepi hangulattal várja a látogatókat.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Advent%20a%20Festetics-kast%C3%A9lyban"
+  },
+  {
+    "id": 211,
+    "letrehozva": "2026-12-23T15:20:55.403001+00:00",
+    "cim": "Adventi vasárnapok programja",
+    "osszefoglalo": "Balatonföldvár adventi programokra várja a lakókat, amelyeken közös gyertyagyújtás, műsorok és családi programok szerepelnek december 6-án, 13-án és 20-án.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Adventi%20vas%C3%A1rnapok%20programja"
+  },
+  {
+    "id": 210,
+    "letrehozva": "2026-12-23T15:20:47.544247+00:00",
+    "cim": "Tájékoztatás Hivatal Ügyintézés Szüneteléséről",
+    "osszefoglalo": "A hivatal ügyintézése átmenetileg szünetel, kérjük, figyelmesen kövessék a további tájékoztatásokat.",
+    "kategoria": "Balatonalmádi - Önkormányzat",
+    "forras_url": "https://balatonalmadi.hu#T%C3%A1j%C3%A9koztat%C3%A1s%20Hivatal%20%C3%9Cgyint%C3%A9z%C3%A9s%20Sz%C3%BCnetel"
+  },
+  {
+    "id": 209,
+    "letrehozva": "2026-12-23T15:20:46.458897+00:00",
+    "cim": "Módosított Hirdetmény - Szociális tüzifa támogatásról",
+    "osszefoglalo": "Friss tájékoztatás érkezett a szociális tüzifa támogatás kapcsán, amely a helyi lakosok számára fontos információkat tartalmaz.",
+    "kategoria": "Balatonalmádi - Önkormányzat",
+    "forras_url": "https://balatonalmadi.hu#M%C3%B3dos%C3%ADtott%20Hirdetm%C3%A9ny%20-%20Szoci%C3%A1lis%20t%C3%BCzifa"
+  },
+  {
+    "id": 208,
+    "letrehozva": "2026-12-23T14:24:22.882928+00:00",
+    "cim": "Reménysugár a Balatonnál: Az apadás után új lehetőségek nyílnak",
+    "osszefoglalo": "A Balaton vízszintje drámaian csökkent, de a legfrissebb hírek szerint reménykedhetünk a javulásban. A 2026-os év végére pozitív fejlődésre lehet számítani, ami új perspektívákat nyithat a térség számára. A változások következményei várhatóan széleskörű hatással lesznek a helyi közösségekre és az idegenforgalomra is.",
+    "kategoria": "Balatonfenyves - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRTJBZFFGd2ZmT3JCX2VUTEFGWDBvSGZwNDY4bEtEOFdIOVhrRGUwYXBmNGxpaEZwTlpvOEh3eUJWVE90RTBOdmxNa0NpNFkyaFlzTkRUaTJTWVpDR19SRndHRC16TC10c0c5T0dpTG1wN1lhY1diVDM5YXh1dGxNUE1CekVSTC1aQkdHYkQ2Y0lsX2d5cl9pUkFOYjg2WlU?oc=5"
+  },
+  {
+    "id": 207,
+    "letrehozva": "2026-12-23T14:24:03.832449+00:00",
+    "cim": "Balatonőszöd átalakulása: állami segítséget várnak a régi kormányüdülő ügyében",
+    "osszefoglalo": "Balatonőszöd lakói egyre aggódóbbak a lelakott épületek és az iszapos strand miatt, amely már hosszú ideje elhanyagolt állapotban van. A település vezetősége arra kéri az államot, hogy lépjen közbe és kezdjen valamit a volt kormányüdülő felújításával, hogy élhetőbbé tehessék a községet.",
+    "kategoria": "Balatonkenese - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVRrTVFYZ1BmQWxxaGRHd08weGRjMVRORVE4WUJXTmpoeFE4Z0ZnYS1Va1JNUlJETmVzSlJydExoNU5Vd2VCT1FkSVh5RTRfMlM1azYwUkVxZzR4eF9NUmJncXhNOWtMSmhYTzZIbkk2Vjl6aGJUZUUwZUZaTFowdVI3RUdnS0djNVJrazY4UUotbnhuWWRjRWtEMHJaT3lqOTRxZ3o0NExKZ3JIYkZtWldEUDlDSUM0QTh3Z3RzSGtiSU1QdElJeGpHc9IB0AFBVV95cUxOWGNZaDlXWmdwQ21nMl8yWUNGT090R3d2RTJhXy1mU2VDZURPMV9LLUNabWU5X0NyRkRJblV5LURxeUFwb0sxZkc0ZTRxZ20zRFcwX0RVS3BaRHNoQmM2MmJSZV9JZHdyTVJPQzd6Wmd2S1kycHpESzdUNzd4TENmZ3RpVFI2eGJZdjNidG5MY0JjTWdja2FjVU82LVo0MDYzZHdoV2tyZWdHdC1Kb0xjSFlybWFUSElhR0ZtTV85bkpiV0ZyRkVyQ0Y2T3NPbDRG?oc=5"
+  },
+  {
+    "id": 206,
+    "letrehozva": "2026-12-23T14:23:58.754488+00:00",
+    "cim": "A Balaton Jövője: Lakók és Szerelmesek Véleménye 2050-ről",
+    "osszefoglalo": "A jövő Balatonjáról készülő felmérés keretében a tó lakói és látogatói véleményét várják. A cél, hogy megismerjék, milyen elképzelések és vágyak élnek a közösségben a Balaton 2050-es jövőjét illetően. A vélemények szoros kapcsolatban állnak a régió fenntarthatósági, turisztikai és környezeti kérdéseivel.",
+    "kategoria": "Révfülöp - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRlBjLVVvQVF4ejQ4eWpURHpUU1o2SXdlS19EZHNDX1haV0ZYUk9PVG9nbkhHT21kamdqTzNXVXlnYjktRFcxR3hBRXJQMTAtbXhBcm1OREVPWm9ucUt4NUhJTHA4LXQ4RlpteXctd1pxMlIzeXprZGs2RTl0cU1ac1JBb0JocnhMUVdzeFgxZkNCa1M3NTE3Z2lTdFNUZWVuV0FzQXQ5TEwxTEJtU3pXay1WQ1Z2YzDSAbwBQVVfeXFMTUlhOUl1Z1dVWFB3UDJTYlRFNExkMDhLakhsQzI2ZTFleWd1ZURJandXTXUxdTl3cFJIRVRGWG1Dd3l5YndlV1BzVnE1b3V4UjNod3lHOEloVUJHNmtabGJmSDNqbF9oTU1fTVkxamRld1B4RzlaUmthNjJHUDBzaXdyLXRDRF9UaDl2QXdnanlEaV94eDJvVnEtUEV4ak1UNDlpWU5IZnZtY3ZVWGx6TF84aXNSclpDUnM2S0k?oc=5"
+  },
+  {
+    "id": 205,
+    "letrehozva": "2026-12-23T14:23:53.81449+00:00",
+    "cim": "Adventi programok Keszthelyen",
+    "osszefoglalo": "Keszthelyen több program várja a látogatókat az adventi időszakban, köztük az Adventi vásár a Fő téren és fénypark a Festetics-kastélyban.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Adventi%20programok%20Keszthelyen"
+  },
+  {
+    "id": 204,
+    "letrehozva": "2026-12-23T14:23:42.470821+00:00",
+    "cim": "Pályázati lehetőség Bursa Hungarica ösztöndíjra",
+    "osszefoglalo": "A Balatonkenesei Önkormányzat meghirdeti a Bursa Hungarica Felsőoktatási ösztöndíj pályázati felhívását, amely célja a hátrányos helyzetű helyi diákok támogatása.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#P%C3%A1ly%C3%A1zati%20lehet%C5%91s%C3%A9g%20Bursa%20Hungarica%20%C3%B6szt"
+  },
+  {
+    "id": 203,
+    "letrehozva": "2026-12-23T14:23:41.549914+00:00",
+    "cim": "Új közterület-felügyelői pályázati felhívás",
+    "osszefoglalo": "Balatonkenese önkormányzata pályázatot hirdet közterület-felügyelő munkakör betöltésére. A pályázat célja a közterületek rendjének fenntartása és a lakosság közérzetének javítása.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#%C3%9Aj%20k%C3%B6zter%C3%BClet-fel%C3%BCgyel%C5%91i%20p%C3%A1ly%C3%A1zati%20felh%C3%AD"
+  },
+  {
+    "id": 202,
+    "letrehozva": "2026-12-23T14:23:30.404208+00:00",
+    "cim": "Hulladékszállítási időpont változása",
+    "osszefoglalo": "A kommunális hulladék elszállítása 2026. december 30-án lesz, nem január 1-jén, az eredeti menetrend szerint 25-én.",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#Hullad%C3%A9ksz%C3%A1ll%C3%ADt%C3%A1si%20id%C5%91pont%20v%C3%A1ltoz%C3%A1sa"
+  },
+  {
+    "id": 201,
+    "letrehozva": "2026-12-23T14:23:29.785671+00:00",
+    "cim": "Téli igazgatási szünet tájékoztatása",
+    "osszefoglalo": "A Csopaki Közös Önkormányzati Hivatalban 2026. december 23-tól január 1-ig igazgatási szünet lesz, ügyfélfogadás szünetel. Első munkanap: január 4.",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#T%C3%A9li%20igazgat%C3%A1si%20sz%C3%BCnet%20t%C3%A1j%C3%A9koztat%C3%A1sa"
+  },
+  {
+    "id": 200,
+    "letrehozva": "2026-12-23T14:23:24.232992+00:00",
+    "cim": "Nyári Ügyfélfogadási Rend",
+    "osszefoglalo": "Az önkormányzat nyári ügyfélfogadási rendje megváltozik. Az új időpontok és elérhetőségek megtalálhatóak a hivatalos weboldalon.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#Ny%C3%A1ri%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Rend"
+  },
+  {
+    "id": 199,
+    "letrehozva": "2026-12-23T14:23:23.31508+00:00",
+    "cim": "Tavaszi Fesztivál Balatonlellén",
+    "osszefoglalo": "Idén tavasszal ismét megrendezésre kerül a Balatonlelle Tavaszi Fesztivál, ami változatos programokkal várja az érdeklődőket. Számos koncert, kulturális esemény és gasztronómiai kínálat lesz.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#Tavaszi%20Fesztiv%C3%A1l%20Balatonlell%C3%A9n"
+  },
+  {
+    "id": 198,
+    "letrehozva": "2026-12-23T14:23:18.544562+00:00",
+    "cim": "Új parkolóhelyek kialakítása a belvárosban",
+    "osszefoglalo": "Siófok önkormányzata tájékoztatja a lakosságot, hogy új parkolóhelyeket alakítanak ki a belvárosban a növekvő forgalom és parkolási igények kielégítése érdekében. A munkálatok várhatóan februárban kezdődnek.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#%C3%9Aj%20parkol%C3%B3helyek%20kialak%C3%ADt%C3%A1sa%20a%20belv%C3%A1rosb"
+  },
+  {
+    "id": 197,
+    "letrehozva": "2026-12-23T14:23:17.592989+00:00",
+    "cim": "Félmaraton Siófokon - Nevezési lehetőség",
+    "osszefoglalo": "Idén ismét megrendezésre kerül a Siófoki Félmaraton, melyre a nevezési lehetőség megnyílt. A versenyt május 20-án tartják, és célja a sport népszerűsítése és a szabadidős tevékenységek elősegítése a helyiek körében.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#F%C3%A9lmaraton%20Si%C3%B3fokon%20-%20Nevez%C3%A9si%20lehet%C5%91s%C3%A9g"
+  },
+  {
+    "id": 196,
+    "letrehozva": "2026-12-23T14:23:08.201084+00:00",
+    "cim": "Karácsonyi gyertyakészítő workshop",
+    "osszefoglalo": "Gyertyakészítő workshop az Énidő Specialty Caféban. Lassíts le, kapcsolódj ki, és készíts valami különlegeset karácsonyra!",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://tihany.hu#Kar%C3%A1csonyi%20gyertyak%C3%A9sz%C3%ADt%C5%91%20workshop"
+  },
+  {
+    "id": 195,
+    "letrehozva": "2026-12-23T13:19:01.235957+00:00",
+    "cim": "Öt Új Közútfejlesztés Indul Keszthely Környékén",
+    "osszefoglalo": "A zalaegerszegi választókerületben öt új közútfejlesztési项目 kezdődik, amelyek célja a közlekedés javítása és a helyi infrastruktúra modernizálása. A fejlesztések nem csupán a közlekedési körülményekre gyakorolnak pozitív hatást, hanem a térség gazdasági fejlődését is elősegítik.",
+    "kategoria": "Keszthely - Közlekedés",
+    "forras_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmpnSkFac0hUMUdITTRFMlNVV2x2M09LbjJEbGdjeFpnTFkwazltTnpHS1RRdkxvZ0NOQVd4OWpFNGk3U3A2M2gwbHdxXzNzSlhjbWtRbDJHdERpTkF3eUdrckk1LWZUZnVkNnR4Sk16YkcwbWhVdUxDTmFmblltR1VOOGtaV0VNTDk3QmFqX2Z2WVU?oc=5"
+  },
+  {
+    "id": 194,
+    "letrehozva": "2026-12-23T13:18:55.252326+00:00",
+    "cim": "Karácsonyi Családi Köszöntők Veszprémben",
+    "osszefoglalo": "A Veszprém Televízió új műsorában a családi összejövetelek és a karácsonyi hagyományok kerülnek a középpontba. A program célja, hogy bemutassa a családok ünnepi készülődését és a karácsony valódi szellemét. Érdemes nyomon követni az adásokat a közösségi kapcsolatok erősítése érdekében!",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xZmlRYlpyaE1lNUszekdMcEVIV09MbS1PdF9jNG1ndTV4OFE0Z3RuYW1pU1YwSTNuVTJhdWw0NlRfVFFFRDNZR0FON1pZVjM5U3Jxbl8zSFhIeWNLSzJpNmY1Yw?oc=5"
+  },
+  {
+    "id": 193,
+    "letrehozva": "2026-12-23T13:18:48.660956+00:00",
+    "cim": "Emlékezés Gyulára: 5 Éve Az Év Turisztikai Települése",
+    "osszefoglalo": "Hévíz városát is inspiráló programként emlékezett meg a Gyulai Hírlap Gyula öt évvel ezelőtti elismeréséről, amikor a város az Év Turisztikai Települése címet nyerte el. A jelölés évről évre motivációt ad a településeknek, hogy fejlesszék turisztikai szolgáltatásaikat és vonzerejüket.",
+    "kategoria": "Hévíz - Turizmus",
+    "forras_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWV0dzVUWEhjOXpNaUd5RDBCcFNadEc0NWlSS0ZPbmFKUHMxc1p4dkN2ME9YeFpkNUplNHozQlFyYUxDUHdhQnZ6UVhObmtHa3BRR0E4ZU1WM3dReW12VEFvZE5QTm5QMTBZdTdTb1ZLTUVPSGh0a3Rtc3pfVTdDQXl0ZEVxaXUyQ3ZMbnpR?oc=5"
+  },
+  {
+    "id": 192,
+    "letrehozva": "2026-12-23T13:18:31.441756+00:00",
+    "cim": "Igazgatási szünet",
+    "osszefoglalo": "A Balatonföldvári Közös Önkormányzat képviselő-testülete igazgatási szünetet rendel el 2026. december 28-tól 2026. december 31-ig.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Igazgat%C3%A1si%20sz%C3%BCnet"
+  },
+  {
+    "id": 191,
+    "letrehozva": "2026-12-23T13:18:23.600702+00:00",
+    "cim": "Élő Betlehem a Ranolder udvarán",
+    "osszefoglalo": "December 4-30. között élő Betlehem lesz látható a Ranolder János Római Katolikus Általános Iskolában, amelyet mindenkinek érdemes megtekinteni.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#%C3%89l%C5%91%20Betlehem%20a%20Ranolder%20udvar%C3%A1n"
+  },
+  {
+    "id": 190,
+    "letrehozva": "2026-12-23T13:18:23.226554+00:00",
+    "cim": "Adventi vásár a Fő téren",
+    "osszefoglalo": "Keszthelyen adventi vásárt tartanak a Fő téren, ahol különféle kézműves termékek és finomságok várják a látogatókat.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Adventi%20v%C3%A1s%C3%A1r%20a%20F%C5%91%20t%C3%A9ren"
+  },
+  {
+    "id": 189,
+    "letrehozva": "2026-12-23T13:18:18.306231+00:00",
+    "cim": "Balatonfüredi Borhetek program",
+    "osszefoglalo": "A Balatonfüredi Borhetek keretében számos borászati rendezvény várja az érdeklődőket a hónap végén. Részletek a program hivatalos oldalán.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Balatonf%C3%BCredi%20Borhetek%20program"
+  },
+  {
+    "id": 188,
+    "letrehozva": "2026-12-23T13:18:14.041715+00:00",
+    "cim": "Énidő a Tihany Énidő kávézóban",
+    "osszefoglalo": "December 21-én egy meghitt, ünnepi élményalkotásra invitálnak a látogatókat az Énidő Kávézóba.",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://tihany.hu#%C3%89nid%C5%91%20a%20Tihany%20%C3%89nid%C5%91%20k%C3%A1v%C3%A9z%C3%B3ban"
+  },
+  {
+    "id": 187,
+    "letrehozva": "2026-12-23T13:18:07.42581+00:00",
+    "cim": "Sürgősségi ügyfélfogadás",
+    "osszefoglalo": "Fél órás várakozással sürgősségi ügyfélfogadást biztosít az önkormányzat a kérdések gyorsabb megoldása érdekében. Kérjük, éljenek a lehetőséggel!",
+    "kategoria": "Balatonboglár - Önkormányzat",
+    "forras_url": "https://balatonboglar.hu#S%C3%BCrg%C5%91ss%C3%A9gi%20%C3%BCgyf%C3%A9lfogad%C3%A1s"
+  },
+  {
+    "id": 186,
+    "letrehozva": "2026-12-23T13:18:07.001647+00:00",
+    "cim": "Új Rendezvény a Balatonparton",
+    "osszefoglalo": "Balatonboglár önkormányzata meghirdeti az idei Balatonparti Fesztivált, amelyre minden érdeklődőt szeretettel várunk! Az esemény időpontja: július 15-16.",
+    "kategoria": "Balatonboglár - Önkormányzat",
+    "forras_url": "https://balatonboglar.hu#%C3%9Aj%20Rendezv%C3%A9ny%20a%20Balatonparton"
+  },
+  {
+    "id": 185,
+    "letrehozva": "2026-12-23T13:18:01.276029+00:00",
+    "cim": "Szilveszteri buli Alsóörsön",
+    "osszefoglalo": "Koccintsunk együtt az új évre! Búcsúztassuk közösen az óévet egy jó hangulatú batyus szilveszteri bulival Alsóörsön!",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#Szilveszteri%20buli%20Als%C3%B3%C3%B6rs%C3%B6n"
+  },
+  {
+    "id": 184,
+    "letrehozva": "2026-12-23T12:42:28.428929+00:00",
+    "cim": "Mindenki Karácsonya: Balatonkenese Ünnepi Tradíciója",
+    "osszefoglalo": "A Balatonkenesén megrendezett Mindenki Karácsonya esemény már meghatározó része a helyi közösség ünnepi hagyományainak. Az ünnep célja, hogy mindenki számára elérhetővé tegye a karácsonyi szellem élményét, összekapcsolva a lakosokat és a látogatókat egyaránt. A rendezvény sikerét a helyiek szeretete és részvétele biztosítja.",
+    "kategoria": "Balatonkenese - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3lRVG9CeDlDWUZaUkxZOHBLNVNPek1GdUN1TTlfb3VrLWlpMU1HYU5HRU14ZkZEemxCYVA2dFpMTWRhMWJHZWlHSzBhbExFY0JKYVV3VG51UlBSU2E4MFY3Y2Q2VmNQdmJDdkt0UG9qVklRWWZUTlQ1M056aW9VSlVZR01hcmN2VDN5T3o5Zw?oc=5"
+  },
+  {
+    "id": 183,
+    "letrehozva": "2026-12-23T12:42:21.900653+00:00",
+    "cim": "Horváth Ádám hangsúlyozza a felnőtt foci tapasztalat fontosságát",
+    "osszefoglalo": "Horváth Ádám, az MTK edzője, beszélt a felnőtt fociban szerzett tapasztalatok elengedhetetlen szerepéről a játék fejlődésében. Rávilágított, hogy a fiatal játékosok számára éppúgy fontos a gyakorlatban szerzett tudás, mint a taktikai ismeretek.",
+    "kategoria": "Siófok - Sport",
+    "forras_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzYybWdWYTZpNDZXN1JwOUZHMXR5MzRYdjJxYlNGWXFZYl8xTm1pZTN1QWIyVl9TeFdJaDl3WTN4YkV5ZWllaFB6anE4akpEdHFPdmo0Z05kSTJxR09YLXNjRGotRmYyYjM0SEJGM19rQlZNZ0x3cnNxMTY5dVJneWJKSXFJanFOM1RZRjJyLUxLSE9kLXM3aVZTM2VTcHF6QnNWczF3?oc=5"
+  },
+  {
+    "id": 182,
+    "letrehozva": "2026-12-23T12:42:17.412755+00:00",
+    "cim": "Füred Szőlőhegyei a Guardian Válogatásában – Magyar Sikertörténet",
+    "osszefoglalo": "A Balatonfüredi szőlőhegyek sikere nemcsak a helyi borászok eredménye, hanem már a nemzetközi figyelem középpontjába is került. A neves Guardian újság év végi válogatásában kiemelte a magyar borászati hagyományokat és a helyi borokat, amelyek a világsajtóban is elismerésnek örvendenek.",
+    "kategoria": "Balatonfüred - Turizmus",
+    "forras_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzZrbVprVGdFNlRPeHRVVUNDYlhnakpBbVEtWDJ4eFJUQVNScGZHRWtXeExTbUtORjhlZnNWNS0zTURzQ1NZUzRRWG5OcDR2Snp2MWw1VldWUXdNLThCWGo0ZVNuZDNVWTdCemNaYlNadndyZU1xUUVSUEI0cVVZZ0c2RG44a2tXeGZWaW5WaUhoQ09pZEk5dnZ3?oc=5"
+  },
+  {
+    "id": 181,
+    "letrehozva": "2026-12-23T12:42:12.529529+00:00",
+    "cim": "Dr. Benyó György Év Bírája Veszprémben",
+    "osszefoglalo": "Dr. Benyó Györgyet választották meg az Év Bírájának Veszprém megyében, elismerve kiemelkedő munkáját és hozzájárulását a jogi közszolgálathoz. Az elismerés célja, hogy méltassa a jogászi hivatás fontosságát és az igazságszolgáltatásban végzett kiváló teljesítményeket.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MY3NxVDBBcWUzaTVLa1lldEhNT2RTeVY5Zi1FcEx0UmtmdE9DN0pDZFhITk5pWlM5MGRDOEdTUk9RNWFYd0RwWFMxVUlvcnJvR0pVVEoyQnh5aG1yaXJ6cEdZc19OZTdwU3VpcW9ac1g2NGUteGo4N0w5WHg?oc=5"
+  },
+  {
+    "id": 180,
+    "letrehozva": "2026-12-23T12:42:07.653856+00:00",
+    "cim": "Véget ért egy korszak Tapolcán: Elhunyt a Kluge család utolsó tagja",
+    "osszefoglalo": "Pápán tragikus hír érkezett, a Kluge család utolsó leszármazottja elhunyt, ezzel véget ért egy jelentős családi történet. A Kluge család hosszú évtizedeken át meghatározó szereplője volt a város életének. Az elmúlt évtizedekben a család hagyományai és értékei tovább éltek, ám most végleg bezárult egy fontos fejezet.",
+    "kategoria": "Tapolca - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWxIMVVrSkFjajR2aHhYZzFqc3VqUlJEN2hmajdwVXdISU0wTjgxMTdrM1V1eUwxNk0wd1hnbUNNZTgtU05Xb0syTHhoYS1GYzNlZHhWeWZoRzhpSXRQZ2pSR195NnN2RV9WbTZYeTFCakFfTVJwcEVpdkdaeDljU3BYQVJ6eDRQOWNRTTN3U0ZxZw?oc=5"
+  },
+  {
+    "id": 179,
+    "letrehozva": "2026-12-23T12:42:02.890143+00:00",
+    "cim": "Igazgatási szünet a Balatonföldvári Közös Önkormányzatnál",
+    "osszefoglalo": "A Balatonföldvári Közös Önkormányzat igazgatási szünetet rendel el 2026. december 28-tól 31-ig.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Igazgat%C3%A1si%20sz%C3%BCnet%20a%20Balatonf%C3%B6ldv%C3%A1ri%20K%C3%B6z%C3%B6"
+  },
+  {
+    "id": 178,
+    "letrehozva": "2026-12-23T12:41:57.242879+00:00",
+    "cim": "Új Pályázati Lehetőségek a Helyi Vállalkozások Támogatására",
+    "osszefoglalo": "A Siófoki Önkormányzat új pályázati lehetőségeket írt ki a helyi vállalkozások számára, amelyek célja a gazdasági élénkítés és munkahelyek megőrzése. A pályázatok benyújtásának határideje 2023. december 1.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#%C3%9Aj%20P%C3%A1ly%C3%A1zati%20Lehet%C5%91s%C3%A9gek%20a%20Helyi%20V%C3%A1llalk"
+  },
+  {
+    "id": 177,
+    "letrehozva": "2026-12-23T12:41:56.661423+00:00",
+    "cim": "Téli Varázs 2023 - Közösségi Rendezvény Siófokon",
+    "osszefoglalo": "A Siófoki Önkormányzat meghirdeti a 2023-as Téli Varázst, amely időpontja 2023. december 15-én kezdődik. Az esemény célja a közösség összefogása és a téli programok népszerűsítése.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#T%C3%A9li%20Var%C3%A1zs%202023%20-%20K%C3%B6z%C3%B6ss%C3%A9gi%20Rendezv%C3%A9ny%20"
+  },
+  {
+    "id": 176,
+    "letrehozva": "2026-12-23T12:41:47.125126+00:00",
+    "cim": "Új ügyfélfogadási rend a Polgármesteri Hivatalban",
+    "osszefoglalo": "A Polgármesteri Hivatalban új ügyfélfogadási rendel kerül bevezetésre, mely szeptember 15-től érvényes. A tervezett időpontok és a kapcsolattartási lehetőségek hamarosan a weboldalon elérhetőek lesznek.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20a%20Polg%C3%A1rmesteri%20H"
+  },
+  {
+    "id": 175,
+    "letrehozva": "2026-12-23T12:41:46.24215+00:00",
+    "cim": "Szüreti Mulatságok Balatonfüreden",
+    "osszefoglalo": "Fontos esemény a város életében, amely szeptember első hétvégéjén kerül megrendezésre. A programok között koncert, helyi borok kóstolója és gyermekprogramok is lesznek.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Sz%C3%BCreti%20Mulats%C3%A1gok%20Balatonf%C3%BCreden"
+  },
+  {
+    "id": 174,
+    "letrehozva": "2026-12-23T12:41:31.179354+00:00",
+    "cim": "Új Ügyfélfogadási Rend",
+    "osszefoglalo": "Tájékoztatjuk a lakosságot, hogy a polgármesteri hivatal ügyfélfogadási ideje megváltozott. Az új időpontok a hivatal honlapján elérhetők.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#%C3%9Aj%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Rend"
+  },
+  {
+    "id": 173,
+    "letrehozva": "2026-12-23T12:41:30.259626+00:00",
+    "cim": "Helyi Kulturális Program Szigligeten",
+    "osszefoglalo": "Szigliget Község Önkormányzata meghirdeti a következő kulturális programját, amelyen helyi művészek mutatkoznak be. Mindenkit szeretettel várnak!",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#Helyi%20Kultur%C3%A1lis%20Program%20Szigligeten"
+  },
+  {
+    "id": 172,
+    "letrehozva": "2026-12-23T12:41:24.621082+00:00",
+    "cim": "Albrecht Sándor 95!",
+    "osszefoglalo": "Szeretettel köszöntjük Albrecht Sándort, településünk meghatározó tagját 95 éves születésnapján.",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#Albrecht%20S%C3%A1ndor%2095%21"
+  },
+  {
+    "id": 171,
+    "letrehozva": "2026-12-23T12:41:17.483486+00:00",
+    "cim": "Ügyfélfogadási Időnkről",
+    "osszefoglalo": "Az önkormányzati hivatal ügyfélfogadási ideje megváltozott. Kérjük, figyelmesen olvassák el a frissített időpontokat.",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91nkr%C5%91l"
+  },
+  {
+    "id": 170,
+    "letrehozva": "2026-12-23T12:41:16.485516+00:00",
+    "cim": "Közelgő Program: Falunapi Rendezvény",
+    "osszefoglalo": "Gyenesdiás község falunapját 2023. augusztus 20-án rendezik meg. Programokkal, koncertekkel és családi programokkal várnak mindenkit.",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#K%C3%B6zelg%C5%91%20Program%3A%20Falunapi%20Rendezv%C3%A9ny"
+  },
+  {
+    "id": 169,
+    "letrehozva": "2026-12-23T12:41:09.694224+00:00",
+    "cim": "TÁJÉKOZTATÁS HIVATALI ÜGYINTÉZÉS SZÜNETELÉSÉRŐL",
+    "osszefoglalo": "A hivatalos ügyintézés szüneteléséről szóló tájékoztatót közzétették, amely fontos információkat tartalmaz az ügyfelek számára.",
+    "kategoria": "Balatonalmádi - Önkormányzat",
+    "forras_url": "https://balatonalmadi.hu#T%C3%81J%C3%89KOZTAT%C3%81S%20HIVATALI%20%C3%9CGYINT%C3%89Z%C3%89S%20SZ%C3%9CNETE"
+  },
+  {
+    "id": 168,
+    "letrehozva": "2026-12-23T12:41:09.016733+00:00",
+    "cim": "MÓDOSÍTOTT Hirdetmény - Szociális tüzifa támogatásról",
+    "osszefoglalo": "A szociális tüzifa támogatás módosítása értelmében a kijelölt időszakban új pályázatok benyújtására van lehetőség, melyekhez részletes tájékoztatót biztosítanak.",
+    "kategoria": "Balatonalmádi - Önkormányzat",
+    "forras_url": "https://balatonalmadi.hu#M%C3%93DOS%C3%8DTOTT%20Hirdetm%C3%A9ny%20-%20Szoci%C3%A1lis%20t%C3%BCzifa"
+  },
+  {
+    "id": 167,
+    "letrehozva": "2026-12-23T11:09:57.160674+00:00",
+    "cim": "Elpattant a húr - Szubjektív vélemények Veszprémben",
+    "osszefoglalo": "A legújabb Veszprém Kukac írása szubjektív megközelítést kínál az elmúlt időszak eseményeivel kapcsolatban. A véleménycikk a város kulturális és társadalmi életének kihívásaira reflektál, bemutatva azokat a feszültségeket, amelyek az utóbbi időben felszínre kerültek.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaZk9qRFlaanoyWGIzUGtGS0o0aFd5M3k3SFBodjB2elVXbUw2VC1PakJiQkVKbk5sbDN4RFFwSWhVUFl3QUNEWVVjU1d6WmpyTWxQYUxrTkNLQWZGZlJ0MFBB?oc=5"
+  },
+  {
+    "id": 166,
+    "letrehozva": "2026-12-23T11:09:44.652845+00:00",
+    "cim": "Új ügyfélfogadási rend a Polgármesteri Hivatalban",
+    "osszefoglalo": "Tájékoztatjuk a lakosságot, hogy módosult az ügyfélfogadási rend a Polgármesteri Hivatalban. Részletek a hivatalos honlapon.",
+    "kategoria": "Balatonboglár - Önkormányzat",
+    "forras_url": "https://balatonboglar.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20a%20Polg%C3%A1rmesteri%20H"
+  },
+  {
+    "id": 165,
+    "letrehozva": "2026-12-23T11:09:44.409025+00:00",
+    "cim": "Közmeghallgatás az új városfejlesztési tervről",
+    "osszefoglalo": "Balatonboglár Önkormányzata közmeghallgatást tart az új városfejlesztési tervekről, ahol a lakosság véleménye és javaslatai is várhatóak.",
+    "kategoria": "Balatonboglár - Önkormányzat",
+    "forras_url": "https://balatonboglar.hu#K%C3%B6zmeghallgat%C3%A1s%20az%20%C3%BAj%20v%C3%A1rosfejleszt%C3%A9si%20t"
+  },
+  {
+    "id": 164,
+    "letrehozva": "2026-12-23T11:09:40.386156+00:00",
+    "cim": "Ügyfélfogadási rend változása",
+    "osszefoglalo": "Az önkormányzat ügyfélfogadási rendje megváltozik. Kérjük, tájékozódjanak a hivatalos weboldalon a legfrissebb időpontokról és elérhetőségekről.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20rend%20v%C3%A1ltoz%C3%A1sa"
+  },
+  {
+    "id": 163,
+    "letrehozva": "2026-12-23T11:09:40.135349+00:00",
+    "cim": "Új Bóbita Napok Szigligeten",
+    "osszefoglalo": "Szigliget önkormányzata ismét megrendezi a Bóbita Napokat, amely a helyi gyerekek számára biztosít programokat. Az esemény időpontja: június 15-17.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#%C3%9Aj%20B%C3%B3bita%20Napok%20Szigligeten"
+  },
+  {
+    "id": 162,
+    "letrehozva": "2026-12-23T11:09:35.714817+00:00",
+    "cim": "Új parkoló kialakítása a központban",
+    "osszefoglalo": "Az önkormányzat új parkolóhelyeket alakít ki a belvárosban, hogy javítsa a közlekedést és a parkolási lehetőségeket a látogatók számára.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#%C3%9Aj%20parkol%C3%B3%20kialak%C3%ADt%C3%A1sa%20a%20k%C3%B6zpontban"
+  },
+  {
+    "id": 161,
+    "letrehozva": "2026-12-23T11:09:35.461418+00:00",
+    "cim": "Fonyódi Ősz Fesztivál 2023",
+    "osszefoglalo": "Fonyód nagyszabású őszköszöntő rendezvénye idén is megrendezésre kerül, ahol zenés programok, helyi termelők vására és gyermekprogramok várják a látogatókat.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#Fony%C3%B3di%20%C5%90sz%20Fesztiv%C3%A1l%202023"
+  },
+  {
+    "id": 160,
+    "letrehozva": "2026-12-23T11:09:31.420252+00:00",
+    "cim": "Önkormányzati Ügyfélfogadás",
+    "osszefoglalo": "Az önkormányzat ügyfélfogadási ideje megváltozott. Kérjük, figyelmesen ellenőrizzék az új időpontokat a hivatalos weboldalon, hogy elkerüljék a várakozást.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#%C3%96nkorm%C3%A1nyzati%20%C3%9Cgyf%C3%A9lfogad%C3%A1s"
+  },
+  {
+    "id": 159,
+    "letrehozva": "2026-12-23T11:09:31.164691+00:00",
+    "cim": "Téli Községi Programok",
+    "osszefoglalo": "Balatonlelle önkormányzata téli községi programokat szervez, ahol a helyi lakosok közösen élvezhetik a téli időszakot. A programok között szerepelnek kulturális események és közösségi összejövetelek.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#T%C3%A9li%20K%C3%B6zs%C3%A9gi%20Programok"
+  },
+  {
+    "id": 158,
+    "letrehozva": "2026-12-23T11:09:26.5442+00:00",
+    "cim": "Téli Fesztivál a Kikötőben",
+    "osszefoglalo": "Balatonfüred második alkalommal rendezi meg a Téli Fesztivált. Dátum: 2023. december 10-12. Programok: kézműves vásár, gyerekprogramok, koncert.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#T%C3%A9li%20Fesztiv%C3%A1l%20a%20Kik%C3%B6t%C5%91ben"
+  },
+  {
+    "id": 157,
+    "letrehozva": "2026-12-23T11:09:26.294116+00:00",
+    "cim": "Balatonfüred Város Képviselő-testületének Ülése",
+    "osszefoglalo": "A következő képviselő-testületi ülés időpontja: 2023. november 15. 17:00. Helyszín: Balatonfüredi Polgármesteri Hivatal. Tárgy: helyi fejlesztési tervek és pályázatok.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Balatonf%C3%BCred%20V%C3%A1ros%20K%C3%A9pvisel%C5%91-test%C3%BClet%C3%A9ne"
+  },
+  {
+    "id": 156,
+    "letrehozva": "2026-12-23T11:09:21.799903+00:00",
+    "cim": "Új játszótér építése",
+    "osszefoglalo": "Az önkormányzat döntése értelmében új játszótér építése kezdődik a jövő hónapban, a tervek szerint október végére elkészül.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#%C3%9Aj%20j%C3%A1tsz%C3%B3t%C3%A9r%20%C3%A9p%C3%ADt%C3%A9se"
+  },
+  {
+    "id": 155,
+    "letrehozva": "2026-12-23T11:09:21.546681+00:00",
+    "cim": "Rendezvény a Balaton partján",
+    "osszefoglalo": "Szeptember 15-én a Zamárdi strandon különleges kulturális esemény kerül megrendezésre, ahol helyi zenekarok lépnek fel és bemutatkozik a helyi termelők kínálata is.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#Rendezv%C3%A9ny%20a%20Balaton%20partj%C3%A1n"
+  },
+  {
+    "id": 154,
+    "letrehozva": "2026-12-23T11:09:18.179935+00:00",
+    "cim": "Idősek karácsonya és utalványok átvétele 2026.",
+    "osszefoglalo": "Az idősebb lakosok számára rendezett esemény keretein belül az önkormányzat idén is utalványokat biztosít a 65 év feletti alsóörsi lakosoknak. A rendezvény a közösségi összefogás szellemében zajlik.",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#Id%C5%91sek%20kar%C3%A1csonya%20%C3%A9s%20utalv%C3%A1nyok%20%C3%A1tv%C3%A9tele"
+  },
+  {
+    "id": 153,
+    "letrehozva": "2026-12-23T11:09:17.566451+00:00",
+    "cim": "Önkormányzati Hivatal ünnepi nyitvatartás",
+    "osszefoglalo": "Az Önkormányzati Hivatal ünnepi nyitvatartásáról tájékoztatjuk a lakosokat. Kérjük, figyeljenek az időpontokra és az esetleges zárvatartásokra!",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#%C3%96nkorm%C3%A1nyzati%20Hivatal%20%C3%BCnnepi%20nyitvatart%C3%A1"
+  },
+  {
+    "id": 152,
+    "letrehozva": "2026-12-23T09:44:35.334064+00:00",
+    "cim": "Hévíz Iskolájának Fűtési Rendszere 130 Millióból Megújult",
+    "osszefoglalo": "Hévíz iskolájában jelentős korszerűsítési projekt valósult meg, amelynek keretében 130 millió forintból teljesen megújították a fűtési rendszert. A fejlesztés célja a költséghatékonyság és a fenntarthatóság növelése, mely a diákok és pedagógusok komfortérzetét is javítja.",
+    "kategoria": "Hévíz - Oktatás",
+    "forras_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTVEYmg5Vlk3aktuNTNJalVtdUw1c19Ld1dfUV95X2hnZm16cnhFaC1GV3RNS2I5eFJWVUdDblZfTHBDNlRTdWZkRnJ1VVVXejVfNEF5TE0xQkNaMVJaTXNkSW44TWl6Y1dVX29ZUnNhc0trUkctbVZfTDA0dEhmY0cyY010bkJpM3c?oc=5"
+  },
+  {
+    "id": 151,
+    "letrehozva": "2026-12-23T09:44:31.895994+00:00",
+    "cim": "Ünnepi Filmcsemegék Hévízen: Jumanji és Karácsonyi Vígjátékok",
+    "osszefoglalo": "Hévízen ünnepi mozis körkép várja az érdeklődőket a következő hétvégén. A programban szerepel többek között a Jumanji új verziója, Dr. Doom, valamint számos karácsonyi vígjáték. Érdemes ellátogatni a mozikba a jövő szerdától vasárnapig tartó filmsorozatra!",
+    "kategoria": "Hévíz - Kultúra",
+    "forras_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnNLRVVYQ3l5RDBUMk9OV1dqVU5iV2FwZm13S2FQdW50SGUyVldfZnZmc3hzRlU1cUpkZHBPZVJ1RzQ2SHVEYlhWbGFqdmQyQmdnRFlkOE5MWm1fWFlWd3QxT1p4bHQ4YWo4bDZnOFlsVklOLVo5OGlIT0pqcXZvWnpyeUtfSWhBQzFVMzNVRWp3Ymc?oc=5"
+  },
+  {
+    "id": 150,
+    "letrehozva": "2026-12-23T09:44:27.616727+00:00",
+    "cim": "Alsóörs 2027: Megérkezett a TÁBOR Fesztivál első híre!",
+    "osszefoglalo": "A TÁBOR Fesztivál 2027-es eseményéről új információk érkeztek, amely tovább növeli az érdeklődést és izgalmat a rendezvény iránt. A fesztivál részletei várhatóan hamarosan napvilágot látnak, amit a látogatók már most is várnak. Alsóörs ismét fontos eseménynek ad otthont!",
+    "kategoria": "Alsóörs - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TUFdCUlVSLVVGTk9yZUZQS1ZJVEc3UVQ4Xzh1bjlEREZESW5qYTExQWlpb1hXTnh6ZmVqSTJvR0NwdmtuTWZwbnJvUG5ra0FXZElxY2YxLTVqRGFNLWZPRVh1WWhLcWZWa3g5aHdtcmxreXZiM1U0?oc=5"
+  },
+  {
+    "id": 149,
+    "letrehozva": "2026-12-23T09:44:23.959692+00:00",
+    "cim": "Veszprém és Balatonalmádi ivóvízhálózatának összekötésére készülnek",
+    "osszefoglalo": "A tervek szerint Veszprém és Balatonalmádi ivóvízhálózatát összekötnék, ami javíthatja a vízellátást és a szolgáltatások minőségét a két településen. A projekt célja a fenntartható vízgazdálkodás elősegítése és a jövőbeni szükségletek kielégítése. A kezdeményezés várhatóan jelentős hatással lesz a helyi közösségekre.",
+    "kategoria": "Balatonalmádi - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWw2ZGdlYko4YXdQV3RvdWNEQUpUbVdwLVZfdG9nc285elZ4UXBoelVjNllCVVVGTkROd2NpWE40dmVBRVZPSTFqOTU4S0k0Y2VwdjFrRGVIdmtjb3ZKRldScjd3cjNPU2R3ajV5QVJRc0V5TVVQZi1zZ29GU0tsSE9jV3FNLVRESFdEc2ozSUtxQ2c?oc=5"
+  },
+  {
+    "id": 148,
+    "letrehozva": "2026-12-23T09:44:16.808046+00:00",
+    "cim": "Díjmentes ügyfélfogadás szeptemberben",
+    "osszefoglalo": "Szeptember hónapban minden kedden és csütörtökön díjmentes ügyfélfogadást tartunk az önkormányzati hivatalban.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#D%C3%ADjmentes%20%C3%BCgyf%C3%A9lfogad%C3%A1s%20szeptemberben"
+  },
+  {
+    "id": 147,
+    "letrehozva": "2026-12-23T09:44:16.00451+00:00",
+    "cim": "Szigligeti Kulturális Fesztivál 2023",
+    "osszefoglalo": "Idén ismét megrendezésre kerül a Szigligeti Kulturális Fesztivál, amely várja a látogatókat sokszínű programkínálattal.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#Szigligeti%20Kultur%C3%A1lis%20Fesztiv%C3%A1l%202023"
+  },
+  {
+    "id": 146,
+    "letrehozva": "2026-12-23T09:44:11.556883+00:00",
+    "cim": "Téli gumik beszerzése",
+    "osszefoglalo": "Felhívjuk a lakosság figyelmét, hogy a téli gumiabroncsok használata kötelezővé válik 2023. november 1-től. Kérjük, gondoskodjanak a megfelelő felkészülésről.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#T%C3%A9li%20gumik%20beszerz%C3%A9se"
+  },
+  {
+    "id": 145,
+    "letrehozva": "2026-12-23T09:44:04.613483+00:00",
+    "cim": "Pályázati lehetőségek a helyi vállalkozásoknak",
+    "osszefoglalo": "Az önkormányzat új pályázati felhívásokat hirdetett meg a helyi vállalkozások fejlesztésére. A támogatások célja a helyi gazdaság élénkítése és új munkahelyek teremtése.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#P%C3%A1ly%C3%A1zati%20lehet%C5%91s%C3%A9gek%20a%20helyi%20v%C3%A1llalkoz%C3%A1"
+  },
+  {
+    "id": 144,
+    "letrehozva": "2026-12-23T09:44:03.767399+00:00",
+    "cim": "Helyi rendezvények tervezése 2023-ban",
+    "osszefoglalo": "Siófok Város Önkormányzata bejelentette, hogy 2023-ban számos helyi rendezvény várható, köztük a Városnap és a Téli Varázs program, amelyek célja a közösség összekovácsolása és a város kulturális életének gazdagítása.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#Helyi%20rendezv%C3%A9nyek%20tervez%C3%A9se%202023-ban"
+  },
+  {
+    "id": 143,
+    "letrehozva": "2026-12-23T09:43:53.938334+00:00",
+    "cim": "Közösségi nap a szabadidő parkban",
+    "osszefoglalo": "Szeptember 10-én közösségi napot tartunk a szabadidő parkban, ahol programok, koncertek és gyerekfoglalkozások várják az érdeklődőket.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#K%C3%B6z%C3%B6ss%C3%A9gi%20nap%20a%20szabadid%C5%91%20parkban"
+  },
+  {
+    "id": 142,
+    "letrehozva": "2026-12-23T09:43:53.563595+00:00",
+    "cim": "Horgászverseny a Balatonon",
+    "osszefoglalo": "Idén ismét megrendezésre kerül a hagyományos horgászverseny, amelyre várják a helyi és környékbeli horgászokat. A verseny időpontja: 2023. szeptember 15.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#Horg%C3%A1szverseny%20a%20Balatonon"
+  },
+  {
+    "id": 141,
+    "letrehozva": "2026-12-23T09:43:48.360114+00:00",
+    "cim": "Vak Bottyán strand és köztér felújítás - Koncepcióterv",
+    "osszefoglalo": "Készül a Vak Bottyán strand és köztér felújításának koncepcióterve, amely várhatóan 2024 tavaszára befejeződik. A projekt célja a térség turizmusának fejlesztése.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#Vak%20Botty%C3%A1n%20strand%20%C3%A9s%20k%C3%B6zt%C3%A9r%20fel%C3%BAj%C3%ADt%C3%A1s%20-"
+  },
+  {
+    "id": 140,
+    "letrehozva": "2026-12-23T09:43:47.970744+00:00",
+    "cim": "Pályázat közterület-felügyelő munkakör betöltésére",
+    "osszefoglalo": "Balatonkenese önkormányzata pályázatot hirdet közterület-felügyelő munkakör betöltésére. A jelentkezés határideje 2023. december 1.",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#P%C3%A1ly%C3%A1zat%20k%C3%B6zter%C3%BClet-fel%C3%BCgyel%C5%91%20munkak%C3%B6r%20b"
+  },
+  {
+    "id": 139,
+    "letrehozva": "2026-12-23T09:43:29.244485+00:00",
+    "cim": "Gyertyakészítő workshop az Énidőben",
+    "osszefoglalo": "Csatlakozz hozzánk december 22-én, 10:00 - 12:00 között a gyertyakészítő workshopra az Énidő Specialty Caféban, ahol saját kezűleg alkothatod meg karácsonyi gyertyáidat finom kávé és kellemes hangulat mellett.",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://tihany.hu#Gyertyak%C3%A9sz%C3%ADt%C5%91%20workshop%20az%20%C3%89nid%C5%91ben"
+  },
+  {
+    "id": 138,
+    "letrehozva": "2026-12-23T09:43:20.708307+00:00",
+    "cim": "Balatonfüredi Borhetek 2023",
+    "osszefoglalo": "Idén ismét megrendezésre kerül a Balatonfüredi Borhetek, amely során helyi borászok mutatják be legjobb boraikat. Részletek a rendezvény hivatalos oldalán.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Balatonf%C3%BCredi%20Borhetek%202023"
+  },
+  {
+    "id": 137,
+    "letrehozva": "2026-12-23T09:43:19.845353+00:00",
+    "cim": "Ügyfélfogadási rend változása",
+    "osszefoglalo": "Az önkormányzat ügyfélfogadási rendje megváltozik a következő hetekben. Kérjük, figyeljenek oda az új időpontokra és foglalkozásokra!",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20rend%20v%C3%A1ltoz%C3%A1sa"
+  },
+  {
+    "id": 136,
+    "letrehozva": "2026-12-23T06:49:22.169865+00:00",
+    "cim": "Fellélegezhetnek a somogyiak? December 23-án érkező időjárás előrejelzése",
+    "osszefoglalo": "Siófokon és környékén a lakók végre fellélegezhetnek, hiszen a december 23-ai időjárás kedvező fordulatot ígér. A várható idő arról is gondoskodik, hogy a somogyiak nyugodtan készülhessenek az ünnepekre. További részletekért olvassák el a SONLINE cikkét!",
+    "kategoria": "Siófok - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYWo5NGc0QU1GNTh5MjgxMXBtTlpHVVNEWjh4RDhOZWo0eDQxWGFfMmpKblJodmNMTVdRbmZMVU0tVE9ZUm1VVmdldUpBd1JQYXpoSldSdUNUMWlFMTFWei1kZVZEc2JKX0dmUFg1bEVFTmlreEI5dXEyaDZnSHZLZkZ5VXBFNVBNTE5RQ1RzdnJUelNOYnFjVzVnYVZ0Zw?oc=5"
+  },
+  {
+    "id": 135,
+    "letrehozva": "2026-12-23T06:49:17.753084+00:00",
+    "cim": "Volt párját elrabolta és fogva tartotta egy férfi Keszthelyen",
+    "osszefoglalo": "Keszthelyen egy férfi elrabolta és fogva tartotta volt párját, ami komoly aggodalmakat keltett a helyi közösségben. Az eset nyomozása folyamatban van, a hatóságok sürgősen intézkedtek. Az elkövető elfogása után a nyomozók további részleteket tárhatnak fel az ügy hátteréről.",
+    "kategoria": "Keszthely - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3U0Y3A0YU5pWkYxT01Dcnc5NzZqNHZrYjdSaHhKWjk1b3oxTzJkeTN3cFhNdjhtb0RaQnhQNmN6VmVXeHk1aVliX3BVVlZXZzBMWHlpX0pPNnQzTjZ5NnBlRUVPWU1QYW9xN29CMV9CSlFJTTJmY2NSR0xwTzhmUGYyclhuT2hLcGkyTm9n?oc=5"
+  },
+  {
+    "id": 134,
+    "letrehozva": "2026-12-23T06:49:12.46888+00:00",
+    "cim": "Igazgatási szünet 2026. december 28-31.",
+    "osszefoglalo": "A Balatonföldvári Közös Önkormányzat igazgatási szünetet rendel el 2026. december 28-tól 2026. december 31-ig.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Igazgat%C3%A1si%20sz%C3%BCnet%202026.%20december%2028-31."
+  },
+  {
+    "id": 133,
+    "letrehozva": "2026-12-23T06:49:12.164684+00:00",
+    "cim": "Adóhatóság Ügyfélfogadás szünetel",
+    "osszefoglalo": "Az adóhatóság Ügyfélfogadása szerda délelőttönként átmenetileg szünetel, azonban szerdán délután a megszokott rend szerint várják az ügyfeleket.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Ad%C3%B3hat%C3%B3s%C3%A1g%20%C3%9Cgyf%C3%A9lfogad%C3%A1s%20sz%C3%BCnetel"
+  },
+  {
+    "id": 132,
+    "letrehozva": "2026-12-23T06:49:05.152483+00:00",
+    "cim": "Karácsonyi gyertyakészítő workshop az Énidőben",
+    "osszefoglalo": "December 22-én karácsonyi gyertyakészítő workshopra invitálnak mindenkit, ahol lehetőség van saját gyertyák készítésére egy meghitt hangulatban.",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://tihany.hu#Kar%C3%A1csonyi%20gyertyak%C3%A9sz%C3%ADt%C5%91%20workshop%20az%20%C3%89n"
+  },
+  {
+    "id": 131,
+    "letrehozva": "2026-12-23T06:49:04.858291+00:00",
+    "cim": "Karácsonyváró napok - 2026",
+    "osszefoglalo": "Ez a program során Tihanyban ingyenes ünnepi események várják a látogatókat, ahol fények és varázslatok segítik az adventi készülődést.",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://tihany.hu#Kar%C3%A1csonyv%C3%A1r%C3%B3%20napok%20-%202026"
+  },
+  {
+    "id": 130,
+    "letrehozva": "2026-12-23T06:48:59.001979+00:00",
+    "cim": "Új ügyfélfogadási rend",
+    "osszefoglalo": "Az önkormányzat bejelentette, hogy új ügyfélfogadási rend lép életbe október 1-jétől. Kérjük, tájékozódjanak a részletekről a hivatalos weboldalon!",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend"
+  },
+  {
+    "id": 129,
+    "letrehozva": "2026-12-23T06:48:58.728725+00:00",
+    "cim": "Balatonfüredi Szüret 2023",
+    "osszefoglalo": "Szeptember 15-én kezdődik a hagyományos Balatonfüredi Szüret, amely során számos program várja az érdeklődőket, beleértve borbemutatókat és zenei előadásokat.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Balatonf%C3%BCredi%20Sz%C3%BCret%202023"
+  },
+  {
+    "id": 128,
+    "letrehozva": "2026-12-23T06:48:54.531022+00:00",
+    "cim": "Hétvégi kulturális rendezvény a város főterén",
+    "osszefoglalo": "A város főterén ezen a hétvégén kulturális rendezvény kerül megrendezésre, ahol helyi zenészek és művészek lépnek fel. A program október 14-én, szombaton 14:00-kor kezdődik, és minden érdeklődőt szeretettel várnak.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#H%C3%A9tv%C3%A9gi%20kultur%C3%A1lis%20rendezv%C3%A9ny%20a%20v%C3%A1ros%20f%C5%91"
+  },
+  {
+    "id": 127,
+    "letrehozva": "2026-12-23T06:48:54.233093+00:00",
+    "cim": "Új parkolóhelyek kialakítása a város központjában",
+    "osszefoglalo": "Siófok Önkormányzata bejelentette, hogy új parkolóhelyeket alakítanak ki a város központjában, ezzel is segítve a közlekedést és a turisták parkolási lehetőségeit. A munkálatok október végén kezdődnek, és várhatóan 2 hónapig tartanak.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#%C3%9Aj%20parkol%C3%B3helyek%20kialak%C3%ADt%C3%A1sa%20a%20v%C3%A1ros%20k%C3%B6z"
+  },
+  {
+    "id": 126,
+    "letrehozva": "2026-12-23T06:48:44.113502+00:00",
+    "cim": "Áramszünet tájékoztatás",
+    "osszefoglalo": "Tisztelt Lakosság! Áramszünet várható a település egyes részein. Kérjük, hogy készüljenek fel az esetleges kellemetlenségekre!",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#%C3%81ramsz%C3%BCnet%20t%C3%A1j%C3%A9koztat%C3%A1s"
+  },
+  {
+    "id": 125,
+    "letrehozva": "2026-12-23T06:48:43.814475+00:00",
+    "cim": "Új program a Diási Játékstrandnál",
+    "osszefoglalo": "A Diási Játékstrand megnyitja kapuit, ahol új programok várják a látogatókat. Az esemény során számos szórakoztató és oktató programmal készülünk a családoknak!",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#%C3%9Aj%20program%20a%20Di%C3%A1si%20J%C3%A1t%C3%A9kstrandn%C3%A1l"
+  },
+  {
+    "id": 124,
+    "letrehozva": "2026-12-23T06:48:37.252531+00:00",
+    "cim": "Ügyfélfogadás szünet",
+    "osszefoglalo": "A Csopaki Közös Önkormányzati Hivatalban 2026. december 23-tól 2027. január 1-ig ügyfélfogadás szünetel. Az első munkanap 2027. január 4-én lesz.",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20sz%C3%BCnet"
+  },
+  {
+    "id": 123,
+    "letrehozva": "2026-12-23T06:48:31.61152+00:00",
+    "cim": "Városi Szilveszter 2026",
+    "osszefoglalo": "Keszthelyen megtartjuk a hagyományos városi szilveszteri rendezvényt a Balaton Színházban.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#V%C3%A1rosi%20Szilveszter%202026"
+  },
+  {
+    "id": 122,
+    "letrehozva": "2026-12-23T06:48:31.313165+00:00",
+    "cim": "Jégre fel, Keszthely!",
+    "osszefoglalo": "Hívunk mindenkit, akinek kedve van a jégkorcsolyázáshoz, az Energia téren várunk ezzel a programmal!",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#J%C3%A9gre%20fel%2C%20Keszthely%21"
+  },
+  {
+    "id": 121,
+    "letrehozva": "2026-12-23T06:48:25.714645+00:00",
+    "cim": "Helyi rendezvény a közparkban",
+    "osszefoglalo": "A Balatonlelle Közparkban egy nagyszabású családi napot tartunk 2023. szeptember 30-án. Minden érdeklődőt szeretettel várunk programjainkra!",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#Helyi%20rendezv%C3%A9ny%20a%20k%C3%B6zparkban"
+  },
+  {
+    "id": 120,
+    "letrehozva": "2026-12-23T06:48:25.403801+00:00",
+    "cim": "Új ügyfélfogadási rend",
+    "osszefoglalo": "Az új ügyfélfogadási rend 2023. október 1-től lép életbe, a változásokról részletes tájékoztatást adunk az önkormányzat hivatalos weboldalán.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend"
+  },
+  {
+    "id": 119,
+    "letrehozva": "2026-12-23T06:30:24.043764+00:00",
+    "cim": "Markoló jelent meg a vízparton Zamárdiban",
+    "osszefoglalo": "Zamárdiban egy markoló tűnt fel közvetlenül a Balaton partján, ami újabb kérdéseket vet fel a helyi fejlesztésekkel kapcsolatban. A látványos gép jelenléte felkeltette a járókelők figyelmét, és sokan találgatják, milyen munkálatok állnak a háttérben. A helyiek aggályai és a turizmus jövője is terítékre kerülhet a fejlemények kapcsán.",
+    "kategoria": "Zamárdi - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQWt6MmdTN3huX1NTc0dfWnBmVUlMNTVvdUg1X0JPWTZVbGwwWFVYNHJGZ2lZMERLTkljaDd1ZDRKbjlHZGFjaWRwdVdWN1pZNXppd0ZxTGV0OE1kY3JCY05zOVNRU1NYRVRsTkVMamYtMVFJdllkV0NPcS1mRUNwY0VHUHJRX3kxdlM0Um5WQnFka1N6cW1JakpqSk8za0xsTnN5NVRlbEJmQi1UVlp6b1lyYmx0SHVKYk5sWENJYk1OeV9pUXJwZ1lQSVVBOGc?oc=5"
+  },
+  {
+    "id": 118,
+    "letrehozva": "2026-12-23T06:30:12.840859+00:00",
+    "cim": "Fényvarázs Tihanyban: Szarvasok és Angyalok Varászának Fényjátékai",
+    "osszefoglalo": "A Tihanyi Fényvarázsban varázslatos séta várja a látogatókat, ahol szarvasok és angyalok mesebeli világában élvezhetjük a látványosságokat. Az esemény különleges atmoszférája és fényjátékai felejthetetlen élményt nyújtanak a családok számára. Ne hagyja ki ezt a különleges programot Tihanyban!",
+    "kategoria": "Tihany - Kulturális esemény",
+    "forras_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jd1JaWG9kQ2hyTnVMOVhINlQyaUhPY0Jvdy1OYi1BY1ViM1F6R0RHcTVCSWNSa3gyNWpKcTVtU1JoWkpvLW5NME1vdy1PVmEwajc1aVRhcmNTVjVtYzFlV3MtcllTTmtQUWtFLW1QQnJIbzRSekhtbXlLbWNZdw?oc=5"
+  },
+  {
+    "id": 117,
+    "letrehozva": "2026-12-23T06:30:08.290272+00:00",
+    "cim": "Fonyód - Az Időkép Képtár Újdonságai",
+    "osszefoglalo": "A Fonyódi Időkép Képtár legfrissebb kiállítása izgalmas látványosságokkal várja a látogatókat. A tárlat célja, hogy a természet és az időjárás szépségeit bemutassa, miközben a helyi érdeklődők és turisták számára is új élményeket nyújt. A különleges fényképek révén a résztvevők bepillantást nyerhetnek a balatoni táj különleges pillanataiba.",
+    "kategoria": "Fonyód - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VQ1hZTGstemdBU2JMWUhIaDJmTTBtUnZabEpsWk41TnBtRFZhZDNwbkc1bS1DajFSN2ZsSEVaNEhvdmt5ZzVmVC1BajhSRnlmZUJwSm1sclhRUDMzZ0plbmRn?oc=5"
+  },
+  {
+    "id": 116,
+    "letrehozva": "2026-12-23T06:30:03.09646+00:00",
+    "cim": "Gyenesdiási Karácsonyi Pásztorjáték: Tradíció Élőben",
+    "osszefoglalo": "Gyenesdiáson ismét megrendezésre kerül a hagyományos Karácsonyi Pásztorjáték, amely felejthetetlen élményt kínál a látogatóknak. A közösségi esemény célja a karácsonyi hangulat megteremtése és a helyi hagyományok felelevenítése. Az előadás színes programjával minden korosztály számára vonzó lehet.",
+    "kategoria": "Gyenesdiás - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZZS0yTWg4UGVELVJETjQ0VFJ1NUlZYXhEV1NqX2h6VDF1d0FMMk9VVEp0b2ppaFhTS3V0aEJSVy1iRGdEZFNWSjlCTzhPQ2JndGVTY0g0WUpKTTVRaEQzcnNGd2lIZjNjS1RtUGs5eDVyVWM?oc=5"
+  },
+  {
+    "id": 115,
+    "letrehozva": "2026-12-23T06:29:58.535497+00:00",
+    "cim": "Eltűntek a Siófoki NB I-es Fellegvárak",
+    "osszefoglalo": "A közelmúltban Siófok focijának szomorú híre terjedt el, miszerint a város korábbi NB I-es csapatait és azok sikeres időszakait mára teljesen eltüntette a múlt. A helyi sportélet helyzete aggasztó, a szurkolók és a város vezetése egyaránt keresik a megoldásokat a felnőtt labdarúgás újraélesztésére.",
+    "kategoria": "Siófok - Sport",
+    "forras_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iRk8yelFhbGpPWDRVdVlqSkZ6M2hoTHZydHdJUjY5RXVoVi1LaE1zTWM1NFVKcmVUUXAzeEt4MTBaVTJ1NXlfb2V4RTRwdw?oc=5"
+  },
+  {
+    "id": 114,
+    "letrehozva": "2026-12-23T06:29:54.464304+00:00",
+    "cim": "Rablás Keszthelyen: Volt barátnőjét fogva tartotta egy férfi",
+    "osszefoglalo": "Egy férfi Nagykanizsáról rabolta el volt barátnőjét, majd Keszthelyen fogva tartotta. Az eset részletei még nem ismertek, de a rendőrség gyorsan intézkedett a helyszínen. A hatóságok folytatják a nyomozást az ügyben.",
+    "kategoria": "Keszthely - Bűnügy",
+    "forras_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2twci1RcjBtUF85QTdwcnZkVmJaT19WaEJDSFgtdXdSSzNJT05SN0JVRE10Vlllc1JRUElXRzRNSjFPWVNYUlkxV3Q0ZDhlOFN0Nks3ckNoQ2ZtVkstMzZxeDVEVGVRSmo5dWh6YTY1NmcxUXNSZUtoRVlvRFpMRWR3SHRZd2NhUE5jcmNqTHoxVFVXcTIyallBdjF4Zw?oc=5"
+  },
+  {
+    "id": 113,
+    "letrehozva": "2026-12-23T06:29:51.074034+00:00",
+    "cim": "Balatonföldvár - Dráguló Horgászjegyek Komoly Gondot Jelentenek",
+    "osszefoglalo": "A Balaton közelében egyre kevesebb vízpart jut a horgászoknak, ami már most is megnehezíti a sportág űzését. Mindezek mellett a horgászjegyek áremelkedése is aggasztja a helyi közösséget, amiről az érintettek kifejezetten a horgászegyesületek elnökének hangot adva beszélnek. A helyzet súlyosbodása miatt a pecás közösség aggódik a jövőjéért.",
+    "kategoria": "Balatonföldvár - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkRnVBX3YxUEE0UnNBZGNkX3pmMm50TVNSRTBYM3ZnblQyUXJudDdPSk5PTWlwc09sbENFTXE5OXRYRjNtN3FlQ2RXVWZYZTRuZzh0RVRvTjBoQTBzaDg1WFJ6NjhKVWZxNFNIWDNfZ0tveW0ydWs5Z2s1NlhWLW8?oc=5"
+  },
+  {
+    "id": 112,
+    "letrehozva": "2026-12-23T06:29:47.049917+00:00",
+    "cim": "Kis emelkedés: Egy centit nőtt a Balaton vízszintje, de még mindig 70 centis a hiány",
+    "osszefoglalo": "Az utóbbi három hétben a Balaton vízszintje mindössze egy centimétert emelkedett, míg a normális szinthez képest még körülbelül 70 centiméter hiányzik. A csapadékos időszak ellenére a tó vízszintje továbbra is aggasztóan alacsony marad.",
+    "kategoria": "Balatonföldvár - Környezet",
+    "forras_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0cwdHpFRi0zOG1QYjZoT3hRZzZMS2lTQUtZZE83VkdXQ2pSLXpQbWRKN2JXYzNHLURVVTBKNVVxU2NLMklYQ25oRURQLVJPNXFmR0laUHhka00zbktObmxGYldsZlZzWmNGaURBdURYYXVJMU8yWTZFZDBWa0JsYjRqd081cGlZM09wZi1UaVc0NlZHeTBlVjZRU2RYRERyU1N3R1o1cnppc1J0eFM40gG0AUFVX3lxTE1oVm0zWmIxcTBFSnVTQTZ6OUR0UDJ0NGVjbGd3U1Jqd251T2czeUZ2cVpZTVlLeDdJd1A1SnUzQ18zU1IzMG5RcXFiVC1maS1nZEJXLVl5S2NpMmNmUGtkTjNUbkVZSkU5NlRiYUMyQ0FhS182R3dzSmpFX3lDelo3OVRrYmtrX0l1ZzRXWE1hZXRUWFkxMXlWbHlhajRIY2pnVldpYURjXzdYNllaT3Y0TlBfbQ?oc=5"
+  },
+  {
+    "id": 111,
+    "letrehozva": "2026-12-23T06:29:42.769464+00:00",
+    "cim": "Kedden reggel párás levegő Tapolcán – Érdemes óvatosan közlekedni!",
+    "osszefoglalo": "Szerda reggel Tapolcán a látási viszonyok mellett az útviszonyok is figyelmet érdemelnek, mivel a levegő párás, ami befolyásolhatja a közlekedést. A sofőröknek érdemes fokozott óvatossággal haladniuk.",
+    "kategoria": "Tapolca - Közlekedés",
+    "forras_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmxFQV9RLURXOVFmdHJmVlg3VVRCdjZKNXZhZndfeU11RnFyamhCQVFkWXBtX2lRMHhLQTc4b09KVGNNdk5SSnlrWEtPcVRCQXNZVFBiM2lrNzJ3VlNFakVtYk1MaTRpYXN0NXZkLXFiU0xhMFNFVjJ2X1kxVVRtRGh4aEx1bDhHbFQw?oc=5"
+  },
+  {
+    "id": 110,
+    "letrehozva": "2026-12-23T06:29:39.394088+00:00",
+    "cim": "Botrány Gödön és bérvita Győrben: Februári események összefoglalója",
+    "osszefoglalo": "Februárban jelentős események zajlottak Gödön, ahol botrány tört ki, valamint Győrben is bérviták feszítették a helyzetet. A helyi közéletben fokozott feszültségek tapasztalhatóak, amelyek mögött a munkavállalói jogok és a helyi gazdasági helyzet áll.",
+    "kategoria": "Tapolca - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWW5jdXJmVmw0R0JPQW5CVHlrWkxJU3ljR0drSWE5N0FXTE5aQ3pqem1MMTJhRG5yTkVWdzVheXdzaUcweng4c2taRW5ZQ2M5d2w4VF9QOUVBR29KZElHOHN6SkpMNVNVd091ZmNCTTlWRFdqS05wTk81LThjWXE2c1ZkS1RnQ0I0RmpEQ3NSd3JyLTVK?oc=5"
+  },
+  {
+    "id": 109,
+    "letrehozva": "2026-12-23T06:29:34.873764+00:00",
+    "cim": "Új Funkciók a Veszprémi Várfelújítás Után",
+    "osszefoglalo": "A Veszprémi Vár felújítás során több épület új funkciót kap, amely várhatóan jelentős hatással lesz a helyi közéletre és turizmusra. A tervezett változtatások célja a kulturális örökség megőrzése mellett a város vonzerejének növelése. A helyiek és látogatók érdeklődését is felkeltő részletek hamarosan napvilágot látnak.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXFjNmY1d1Z1ZVdGaFhZN2trNE9uTGJ6bFMweFltVEJ2cG1mMGdyWFhma1lGaVdhODhUNzB0SjB3QTQ0TEE5STBzQnFDUlBPV3ZMSjJycDV0M3djTm16WHM0ZjdkWnJZOHJNM0Nfang5ZmlsM2p0QjFvSHNVOWlhckJCZ2g0TDhpcVB4ZFVlcGtsNHpD?oc=5"
+  },
+  {
+    "id": 108,
+    "letrehozva": "2026-12-23T06:29:31.384653+00:00",
+    "cim": "Kis betegeknek szóló ajándék Veszprémben",
+    "osszefoglalo": "Veszprémben különleges kezdeményezés indult, amely a kórházban ápolt gyermekek számára kínál meglepetéseket. A program célja a kis betegek hangulatának javítása és a szórakoztatásuk segítése. A Veszprém Televízió támogatásával történő akció a közösség összefogását hirdeti.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZSHd0ZXpUNnNtSG1zRTBNRHRGVkx1ZndqdndWQk5VVEV4NnEza2ZYd0tDOEJhSGJVRHdkN2FmYWlhNkpMNFZVdGlEMklwdmJxMWxnMDl5b0JlRFRRZXZmaA?oc=5"
+  },
+  {
+    "id": 107,
+    "letrehozva": "2026-12-23T06:29:27.062005+00:00",
+    "cim": "Gyászhír: Elhunyt Szabadics József, Zalakaros díszpolgára",
+    "osszefoglalo": "Zalakaros városa gyászolja Szabadics Józsefet, a település díszpolgárát, aki életében jelentős hatással volt a közösség életére. Szabadics József ör legacyja tovább él a város lakóinak emlékezetében. A helyi közéletben és kultúrában betöltött szerepe példaértékű volt.",
+    "kategoria": "Zalakaros - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzhUcGNaU0pRVG92YW9JVlJPcWsxbi1CUXVKbjlQX3JLUFBHeWxKZXdvbDlmYndxTmlHdFo2dHBUWXVXa0xBMk13SnZsQjhET2ZrUndaRmRKYkQwbXQzVm9JRWgzNFAyRmZjSS04RE1MYWk1MENyNkZ4UFY4dnVDVjQyblpwMHdGN3V5NlRjSkx1Zw?oc=5"
+  },
+  {
+    "id": 106,
+    "letrehozva": "2026-12-23T06:29:23.238571+00:00",
+    "cim": "Gyászhír: Elhunyt Szabadics József",
+    "osszefoglalo": "Szomorú hírt kaptunk: elhunyt Szabadics József, a helyi közélet meghatározó alakja. Sokan tisztelték és szerették, munkássága sokak életére hatással volt. A közösség osztozik a gyászban, emlékét megőrizzük.",
+    "kategoria": "Zalakaros - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYYWpkY3RNbFJ2d1FMaWZ0Q0M2OVNHRG5IbGgyRjlkNFJGSEVCcjdjY2xWNGtnWEhZc3dRaXlydkFEbWdMLUdqRnE3ZFBiTXZKWW1lVTh5VDJpWktNV2ppSUpqbmFRdVlCeENKX0RXWQ?oc=5"
+  },
+  {
+    "id": 105,
+    "letrehozva": "2026-12-23T06:29:19.934451+00:00",
+    "cim": "Új Képanyagok Érkeztek Az Időkép Képtárba",
+    "osszefoglalo": "Az Időkép Képtár új képekkel bővült, bemutatva a magyar tájak szépségét és az időjárás változásait. A friss fotók nemcsak információt nyújtanak, hanem inspirációt is adnak a természetkedvelőknek. Fedezd fel a legújabb felvételeket és merülj el a képek varázsában!",
+    "kategoria": "Balatonfűzfő - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NTHAxSHl5ZjZQQUZxWnZHNFBaN3VVd2JUNXVoaDBIZnpONEFOZnBqX0xmUDBLNVVMMlltRjJrTDZRUG54ZVZQeFdEdFRQT05HRWpjanFKTWZGSUlvTS1aS2VB?oc=5"
+  },
+  {
+    "id": 104,
+    "letrehozva": "2026-12-23T06:29:15.073864+00:00",
+    "cim": "Ingyenes Tüdőszűrések Balatonfüreden: Érjen Ön is az egészségéért!",
+    "osszefoglalo": "Balatonfüreden ingyenes tüdőszűrést tartanak, amely több napon keresztül elérhető a lakosság számára. Az esemény célja, hogy segítse a helyiek egészségének megőrzését és a korai betegségek kiszűrését. Minden érdeklődőt szeretettel várnak.",
+    "kategoria": "Balatonfüred - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOclBWNDd1ZFNpX0llRkYxbXRNZlFjaUt0czVRM1p3Y1psX3Y4VUlUcU1PSnRyakNYYWNSYV83azdsOGx1SkE3MEZWRDVwSDU4NjVRZk9uQnItTHR5cGhDSnhrUFNLSHJ1Z3lOYTZyel9MUGRoN3pKUG5zVUNNZ0I3MUo1UmNyT0h5ZndBODlNckdkai1qWm1HVkRFREpNU2llUFFyWndWdmRlc1lw?oc=5"
+  },
+  {
+    "id": 103,
+    "letrehozva": "2026-12-23T06:29:11.496098+00:00",
+    "cim": "Különleges Ipartörténeti Emlék Eladó Balatonfüreden",
+    "osszefoglalo": "Eladó a Balatonfüreden található, több mint százéves Kubicsek-malom, amely a város ipartörténeti örökségének kiemelkedő darabja. Az ingatlan egyedi lehetőségeket kínál a potenciális vásárlók számára, akik érdeklődnek a történelmi épületek iránt. A malom nemcsak építészeti értéke miatt, hanem helyi jelentősége miatt is figyelmet érdemel.",
+    "kategoria": "Balatonfüred - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTV95VDhuWmRfSmlEcnpYSjRSWXRJckl1M19tX2U5c3ZpeWhOQWcxSkF1b09NOGRvVklPQk8xbnZuZUlqZ0VSMW5UdVIzTzBZODY2RURMM0FmcG14QlUzTTBwS1NHTm80X1JiVTR0OFlPdnY2VF9CTm1tcjVaSTJUVw?oc=5"
+  },
+  {
+    "id": 102,
+    "letrehozva": "2026-12-23T06:29:07.62293+00:00",
+    "cim": "Városi Zenei Fesztivál 2023",
+    "osszefoglalo": "Idén ismét megrendezésre kerül a Városi Zenei Fesztivál, programok és fellépők részletei a facebook eseményen elérhetőek.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#V%C3%A1rosi%20Zenei%20Fesztiv%C3%A1l%202023"
+  },
+  {
+    "id": 101,
+    "letrehozva": "2026-12-23T06:29:07.300308+00:00",
+    "cim": "Új szabályok a parkolási díjakban",
+    "osszefoglalo": "Módosult a város parkolási rendje, az új díjak és lehetőségek részleteit a hivatalos tájékoztatóban találják.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#%C3%9Aj%20szab%C3%A1lyok%20a%20parkol%C3%A1si%20d%C3%ADjakban"
+  },
+  {
+    "id": 100,
+    "letrehozva": "2026-12-23T06:29:03.134705+00:00",
+    "cim": "Új ügyfélfogadási rend",
+    "osszefoglalo": "Október 1-től változik az ügyfélfogadási rend a polgármesteri hivatalban. Kérjük ügyfeleinket, hogy a módosított időpontok szerint keressék fel hivatalunkat.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend"
+  },
+  {
+    "id": 99,
+    "letrehozva": "2026-12-23T06:29:02.808157+00:00",
+    "cim": "Fényfestés a Révfülöpi Művelődési Házban",
+    "osszefoglalo": "Szeptember 30-án esti fényfestés várja az érdeklődőket a művelődési ház előtt, ahol különleges fénytechnika és zene teremti meg a hangulatot.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#F%C3%A9nyfest%C3%A9s%20a%20R%C3%A9vf%C3%BCl%C3%B6pi%20M%C5%B1vel%C5%91d%C3%A9si%20H%C3%A1zban"
+  },
+  {
+    "id": 98,
+    "letrehozva": "2026-12-23T06:28:51.152702+00:00",
+    "cim": "Aquatica kerékpáros pihenő- és élménypont megnyitója",
+    "osszefoglalo": "Megnyílt az Aquatica kerékpáros pihenő- és élménypont, amely új lehetőségeket kínál a sportolni vágyóknak.",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#Aquatica%20ker%C3%A9kp%C3%A1ros%20pihen%C5%91-%20%C3%A9s%20%C3%A9lm%C3%A9nypon"
+  },
+  {
+    "id": 97,
+    "letrehozva": "2026-12-23T06:28:50.827036+00:00",
+    "cim": "Újdonság: Gyenesdiási kardiotanösvény az egészséges szív- és érrendszerért",
+    "osszefoglalo": "A település új, kardiotanösvénye segíti a lakosság egészségtudatosságának növelését.",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#%C3%9Ajdons%C3%A1g%3A%20Gyenesdi%C3%A1si%20kardiotan%C3%B6sv%C3%A9ny%20az"
+  },
+  {
+    "id": 96,
+    "letrehozva": "2026-12-23T06:28:43.678611+00:00",
+    "cim": "Senior torna elmarad",
+    "osszefoglalo": "A novemberre tervezett senior torna ez alkalommal elmarad, a következő időpontról később információt adunk.",
+    "kategoria": "Balatonakali - Önkormányzat",
+    "forras_url": "https://balatonakali.hu#Senior%20torna%20elmarad"
+  },
+  {
+    "id": 95,
+    "letrehozva": "2026-12-23T06:28:35.326759+00:00",
+    "cim": "Új közlekedési rend a városban",
+    "osszefoglalo": "A testület döntése értelmében módosul a város közlekedési rendje, az új szabályok pár héten belül lépnek életbe.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#%C3%9Aj%20k%C3%B6zleked%C3%A9si%20rend%20a%20v%C3%A1rosban"
+  },
+  {
+    "id": 94,
+    "letrehozva": "2026-12-23T06:28:35.015442+00:00",
+    "cim": "Fonyód városi ünnepség",
+    "osszefoglalo": "A város ünnepi rendezvényével várja a lakosságot, ahol számos program és foglalkozás kínálkozik.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#Fony%C3%B3d%20v%C3%A1rosi%20%C3%BCnneps%C3%A9g"
+  },
+  {
+    "id": 93,
+    "letrehozva": "2026-12-23T06:28:29.624356+00:00",
+    "cim": "Idősek karácsonya 2026",
+    "osszefoglalo": "A 65 év feletti Alsóörsi lakosok számára idén is megrendezésre került az idősek karácsonyi ünnepsége, ahol Ferenczy Gábor alpolgármester köszöntötte a résztvevőket.",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#Id%C5%91sek%20kar%C3%A1csonya%202026"
+  },
+  {
+    "id": 92,
+    "letrehozva": "2026-12-23T06:28:28.92716+00:00",
+    "cim": "Mendelssohn Kamarazenekar ünnepváró koncertje",
+    "osszefoglalo": "Advent harmadik hétvégéjén varázslatos zenei élménnyel gazdagodhatott az alsóörsi közönség a Mendelssohn Kamarazenekar adventi koncertjén.",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#Mendelssohn%20Kamarazenekar%20%C3%BCnnepv%C3%A1r%C3%B3%20konc"
+  },
+  {
+    "id": 91,
+    "letrehozva": "2026-12-23T06:28:16.684226+00:00",
+    "cim": "2025. évi balatongyöröki falinaptár",
+    "osszefoglalo": "Elkészült a 2025. évi balatongyöröki falinaptár, amely bemutatja a helyi eseményeket és látnivalókat, segítve a látogatók tájékozódását.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://balatongyorok.hu#2025.%20%C3%A9vi%20balatongy%C3%B6r%C3%B6ki%20falinapt%C3%A1r"
+  },
+  {
+    "id": 90,
+    "letrehozva": "2026-12-23T06:28:16.306512+00:00",
+    "cim": "Kiemelkedő fejlesztés Balatongyörökön",
+    "osszefoglalo": "Megkezdtük Balatongyörök legújabb fejlesztési projektjét, amely a közlekedési infrastruktúra javítására és a helyi turizmus elősegítésére fókuszál.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://balatongyorok.hu#Kiemelked%C5%91%20fejleszt%C3%A9s%20Balatongy%C3%B6r%C3%B6k%C3%B6n"
+  },
+  {
+    "id": 89,
+    "letrehozva": "2026-12-23T06:01:32.983836+00:00",
+    "cim": "Fűtési szezon előtti tájékoztatás",
+    "osszefoglalo": "A fűtési szezon kezdetével kapcsolatban kérjük a lakosságot, hogy ellenőrizzék a fűtési rendszereiket, és figyeljenek a szénmonoxid-riasztók használatára!",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#F%C5%B1t%C3%A9si%20szezon%20el%C5%91tti%20t%C3%A1j%C3%A9koztat%C3%A1s"
+  },
+  {
+    "id": 88,
+    "letrehozva": "2026-12-23T06:01:32.580735+00:00",
+    "cim": "Téli ügyfélfogadási időpontok",
+    "osszefoglalo": "Az önkormányzat téli ügyfélfogadási időpontjai frissítve lettek. Kérjük a lakosságot, hogy az új időpontokat vegyék figyelembe a látogatásuk során!",
+    "kategoria": "Gyenesdiás - Önkormányzat",
+    "forras_url": "https://gyenesdias.hu#T%C3%A9li%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20id%C5%91pontok"
+  },
+  {
+    "id": 87,
+    "letrehozva": "2026-12-23T06:01:25.874065+00:00",
+    "cim": "Új Ügyfélfogadási Idők",
+    "osszefoglalo": "Az önkormányzat frissítette az ügyfélfogadási időpontokat. Kérjük, ellenőrizzék a hivatalos weboldalon a módosult időpontokat.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#%C3%9Aj%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91k"
+  },
+  {
+    "id": 86,
+    "letrehozva": "2026-12-23T06:01:25.455909+00:00",
+    "cim": "Helyi Rendezvény a Tónál",
+    "osszefoglalo": "A Balatonlellei Önkormányzat szervezésében rendezvény kerül megrendezésre a Balaton parton, ahol helyi kézművesek és ételek várják az érdeklődőket.",
+    "kategoria": "Balatonlelle - Önkormányzat",
+    "forras_url": "https://balatonlelle.hu#Helyi%20Rendezv%C3%A9ny%20a%20T%C3%B3n%C3%A1l"
+  },
+  {
+    "id": 85,
+    "letrehozva": "2026-12-23T06:01:19.80621+00:00",
+    "cim": "Július 15-i Rendezvény",
+    "osszefoglalo": "Július 15-én kulturális rendezvény kerül megrendezésre a főtéren, ahol helyi művészek lépnek fel.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#J%C3%BAlius%2015-i%20Rendezv%C3%A9ny"
+  },
+  {
+    "id": 84,
+    "letrehozva": "2026-12-23T06:01:18.870644+00:00",
+    "cim": "Helyi Piac Nyitvatartása",
+    "osszefoglalo": "A helyi piac nyitvatartási ideje megváltozott, a nyári hónapokban csütörtökönként 8:00-12:00 között várja a látogatókat.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#Helyi%20Piac%20Nyitvatart%C3%A1sa"
+  },
+  {
+    "id": 83,
+    "letrehozva": "2026-12-23T06:01:13.76272+00:00",
+    "cim": "Igazgatási szünet a Közös Önkormányzati Hivatalban",
+    "osszefoglalo": "A Balatonföldvári Közös Önkormányzat képviselő-testülete igazgatási szünetet rendel el 2026. december 28-tól 2026. december 31-ig.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Igazgat%C3%A1si%20sz%C3%BCnet%20a%20K%C3%B6z%C3%B6s%20%C3%96nkorm%C3%A1nyzati%20"
+  },
+  {
+    "id": 82,
+    "letrehozva": "2026-12-23T06:01:12.762235+00:00",
+    "cim": "Ügyfélfogadás szünete",
+    "osszefoglalo": "Az adóhatóságon az ügyfélfogadás szerdán délelőttönként átmenetileg szünetel, de szerdán délután a megszokott rend szerint várják az ügyfeleket.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20sz%C3%BCnete"
+  },
+  {
+    "id": 81,
+    "letrehozva": "2026-12-23T06:01:04.45416+00:00",
+    "cim": "Helyi közlekedési változások",
+    "osszefoglalo": "A következő héten forgalmi változások lépnek életbe Szigliget területén a tervezett útkarbantartás miatt. Kérjük, figyeljék az ideiglenes táblákat és utasításokat!",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#Helyi%20k%C3%B6zleked%C3%A9si%20v%C3%A1ltoz%C3%A1sok"
+  },
+  {
+    "id": 80,
+    "letrehozva": "2026-12-23T06:01:04.019037+00:00",
+    "cim": "Új játszótér átadása Szigligeten",
+    "osszefoglalo": "Szigliget önkormányzata örömmel értesíti a lakosságot, hogy egy új játszótér kerül átadásra a helyi parkban. Az esemény időpontja: 2023. október 15. 10:00. Minden érdeklődőt szeretettel várunk!",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#%C3%9Aj%20j%C3%A1tsz%C3%B3t%C3%A9r%20%C3%A1tad%C3%A1sa%20Szigligeten"
+  },
+  {
+    "id": 79,
+    "letrehozva": "2026-12-23T06:00:56.590091+00:00",
+    "cim": "Kulturális rendezvénysorozat a városban",
+    "osszefoglalo": "Idén nyáron több kültéri kulturális rendezvény kerül megrendezésre Balatonfüreden, ahol zenei programok és kiállítások várják az érdeklődőket.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Kultur%C3%A1lis%20rendezv%C3%A9nysorozat%20a%20v%C3%A1rosban"
+  },
+  {
+    "id": 78,
+    "letrehozva": "2026-12-23T06:00:55.687163+00:00",
+    "cim": "Független Háziorvosi Központ nyitása",
+    "osszefoglalo": "Balatonfüreden új háziorvosi központ nyílik, amely a helyi lakosság egészségügyi ellátását hivatott javítani.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#F%C3%BCggetlen%20H%C3%A1ziorvosi%20K%C3%B6zpont%20nyit%C3%A1sa"
+  },
+  {
+    "id": 77,
+    "letrehozva": "2026-12-23T06:00:50.630165+00:00",
+    "cim": "Új Ügyfélfogadási Időpontok",
+    "osszefoglalo": "Az önkormányzatnál új ügyfélfogadási időpontok léptek életbe. Kérjük, ellenőrizzék az aktualizált nyitvatartást a hivatalos weboldalon.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#%C3%9Aj%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91pontok"
+  },
+  {
+    "id": 76,
+    "letrehozva": "2026-12-23T06:00:50.230077+00:00",
+    "cim": "Fonyódi Őszi Fesztivál",
+    "osszefoglalo": "Szeptember 15-én megrendezésre kerül a Fonyódi Őszi Fesztivál, ahol helyi termelők és kézművesek kínálatát élvezhetjük.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#Fony%C3%B3di%20%C5%90szi%20Fesztiv%C3%A1l"
+  },
+  {
+    "id": 75,
+    "letrehozva": "2026-12-23T06:00:42.392141+00:00",
+    "cim": "„Közösségeket Támogató Önkormányzat” díj",
+    "osszefoglalo": "Vonyarcvashegy Önkormányzata elismerést kapott a helyi civil szervezetekkel való példaértékű együttműködésért és a közösségi élet erősítése iránti elkötelezettségért.",
+    "kategoria": "Vonyarcvashegy - Önkormányzat",
+    "forras_url": "https://vonyarcvashegy.hu#%E2%80%9EK%C3%B6z%C3%B6ss%C3%A9geket%20T%C3%A1mogat%C3%B3%20%C3%96nkorm%C3%A1nyzat%E2%80%9D%20d%C3%ADj"
+  },
+  {
+    "id": 74,
+    "letrehozva": "2026-12-23T05:58:52.250951+00:00",
+    "cim": "Új parkolási szabályok Siófokon",
+    "osszefoglalo": "A Siófoki Önkormányzat bejelentette az új parkolási szabályokat, amelyek január 1-jétől lépnek életbe. A cél a parkolás rendjének javítása és a város forgalmamodernizálása.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#%C3%9Aj%20parkol%C3%A1si%20szab%C3%A1lyok%20Si%C3%B3fokon"
+  },
+  {
+    "id": 73,
+    "letrehozva": "2026-12-23T05:58:51.954321+00:00",
+    "cim": "Téli Varázs rendezvény Siófokon",
+    "osszefoglalo": "Siófok város önkormányzata idén is megrendezi a Téli Varázs nevű rendezvényt, amely a városban karácsonyi programokkal, vásárral és kulturális eseményekkel várja az érdeklődőket.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#T%C3%A9li%20Var%C3%A1zs%20rendezv%C3%A9ny%20Si%C3%B3fokon"
+  },
+  {
+    "id": 72,
+    "letrehozva": "2026-12-23T05:58:43.421154+00:00",
+    "cim": "Keszthely strandjai a Balaton legjobbjai között",
+    "osszefoglalo": "A Keszthelyi strandok ismét elnyerték a legjobbak közötti helyezést, ezzel tovább erősítve a város pozícióját a balatoni turizmusban.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Keszthely%20strandjai%20a%20Balaton%20legjobbjai"
+  },
+  {
+    "id": 71,
+    "letrehozva": "2026-12-23T05:58:43.148528+00:00",
+    "cim": "Advent és Karácsony Keszthelyen",
+    "osszefoglalo": "Az adventi programok keretében a belváros Fő terén adventi vásár, a Festetics-kastélyban pedig fénypark várja a látogatókat. A téli séták és ünnepi koncertek színesítik a keszthelyi adventi időszakot.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Advent%20%C3%A9s%20Kar%C3%A1csony%20Keszthelyen"
+  },
+  {
+    "id": 70,
+    "letrehozva": "2026-12-23T05:58:37.178611+00:00",
+    "cim": "Igazgatási szünet a hivatalokban",
+    "osszefoglalo": "A Zánkai Közös Önkormányzati Hivatal 2026. december 23. és 31. között igazgatási szünetet rendel el, az ügyfélfogadás ebben az időszakban szünetel.",
+    "kategoria": "Zánka - Önkormányzat",
+    "forras_url": "https://zanka.hu#Igazgat%C3%A1si%20sz%C3%BCnet%20a%20hivatalokban"
+  },
+  {
+    "id": 69,
+    "letrehozva": "2026-12-23T05:58:36.891863+00:00",
+    "cim": "Hulladékszállítás menetrendi változás",
+    "osszefoglalo": "Értesítjük a lakosokat, hogy a kommunális hulladékok elszállítása 2026. december 30-án, szerdán történik, a december 31-i időpont helyett.",
+    "kategoria": "Zánka - Önkormányzat",
+    "forras_url": "https://zanka.hu#Hullad%C3%A9ksz%C3%A1ll%C3%ADt%C3%A1s%20menetrendi%20v%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 68,
+    "letrehozva": "2026-12-23T05:58:31.837808+00:00",
+    "cim": "Hulladékszállítás időpontjának változása",
+    "osszefoglalo": "A Balatonfüredi Hulladékgazdálkodási Nonprofit Kft. értesítése alapján a kommunális hulladék elszállítása a településen 2026. december 25-én változatlan menetrend szerint történik. A hulladékszállítás 2027. január 1. (péntek) helyett 2026. december 30-án (szerda) lesz.",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#Hullad%C3%A9ksz%C3%A1ll%C3%ADt%C3%A1s%20id%C5%91pontj%C3%A1nak%20v%C3%A1ltoz%C3%A1sa"
+  },
+  {
+    "id": 67,
+    "letrehozva": "2026-12-23T05:58:31.181841+00:00",
+    "cim": "Téli igazgatási szünet a Csopaki Közös Önkormányzati Hivatalban",
+    "osszefoglalo": "Tájékoztatjuk Tisztelt Ügyfeleinket, hogy a Csopaki Közös Önkormányzati Hivatalban 2026. december 23. (szerda) napjától – 2027. január 1. (péntek) napjáig IGAZGATÁSI SZÜNET lesz. Az első munkanap: 2027. január 4. (hétfő).",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#T%C3%A9li%20igazgat%C3%A1si%20sz%C3%BCnet%20a%20Csopaki%20K%C3%B6z%C3%B6s%20%C3%96"
+  },
+  {
+    "id": 66,
+    "letrehozva": "2026-12-23T05:58:23.76444+00:00",
+    "cim": "Szentmise",
+    "osszefoglalo": "Különleges szentmisére kerül sor december 22-én.",
+    "kategoria": "Balatonakali - Önkormányzat",
+    "forras_url": "https://balatonakali.hu#Szentmise"
+  },
+  {
+    "id": 65,
+    "letrehozva": "2026-12-23T05:58:23.473897+00:00",
+    "cim": "Adventi kalendárium",
+    "osszefoglalo": "Az adventi kalendárium ünnepi eseményei Balatonakaliban.",
+    "kategoria": "Balatonakali - Önkormányzat",
+    "forras_url": "https://balatonakali.hu#Adventi%20kalend%C3%A1rium"
+  },
+  {
+    "id": 64,
+    "letrehozva": "2026-12-23T05:58:17.582028+00:00",
+    "cim": "Adventi vasárnapok programokkal",
+    "osszefoglalo": "Az adventi időszakban közös gyertyagyújtások és karácsonyi programok várják a lakosokat december 6-án, 13-án és 20-án.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#Adventi%20vas%C3%A1rnapok%20programokkal"
+  },
+  {
+    "id": 63,
+    "letrehozva": "2026-12-23T05:58:16.915079+00:00",
+    "cim": "Ügyfélfogadás szünetel",
+    "osszefoglalo": "Az adóhatóságon az ügyfélfogadás szerdai délelőttönként átmenetileg szünetel, este a megszokott rend szerint várják az ügyfeleket.",
+    "kategoria": "Balatonföldvár - Önkormányzat",
+    "forras_url": "https://balatonfoldvar.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20sz%C3%BCnetel"
+  },
+  {
+    "id": 62,
+    "letrehozva": "2026-12-23T05:58:10.391571+00:00",
+    "cim": "Helyi rendezvény: Borhetek 2023",
+    "osszefoglalo": "Balatonfüreden megrendezésre kerül a Borhetek fesztivál, ahol helyi borászok bemutatják legjobb boraikat. Az esemény programja különféle kulturális programokat és koncerteket is tartalmaz.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#Helyi%20rendezv%C3%A9ny%3A%20Borhetek%202023"
+  },
+  {
+    "id": 61,
+    "letrehozva": "2026-12-23T05:58:10.092259+00:00",
+    "cim": "Új játszóterek átadása Balatonfüreden",
+    "osszefoglalo": "Balatonfüred város két új játszóteret ad át a családok számára. Az új létesítmények a város központjában és a parkosított területeken találhatók, és céljuk a gyermekek szabadidős tevékenységeinek támogatása.",
+    "kategoria": "Balatonfüred - Önkormányzat",
+    "forras_url": "https://balatonfured.hu#%C3%9Aj%20j%C3%A1tsz%C3%B3terek%20%C3%A1tad%C3%A1sa%20Balatonf%C3%BCreden"
+  },
+  {
+    "id": 60,
+    "letrehozva": "2026-12-23T05:58:05.360123+00:00",
+    "cim": "Megújult a Szent Kereszt Felmagasztalása kápolna előtti kőkereszt",
+    "osszefoglalo": "Restaurálták a Szent Kereszt Felmagasztalása kápolna előtt álló kőkeresztet, amely az I. világháborúban hősi halált halt vonyarcvashegyieknek állít emléket.",
+    "kategoria": "Vonyarcvashegy - Önkormányzat",
+    "forras_url": "https://vonyarcvashegy.hu#Meg%C3%BAjult%20a%20Szent%20Kereszt%20Felmagasztal%C3%A1sa"
+  },
+  {
+    "id": 59,
+    "letrehozva": "2026-12-23T05:58:04.688886+00:00",
+    "cim": "Elektromos kisteherautó beszerzése Vonyarcvashegyen",
+    "osszefoglalo": "A projektet a Vidék- és Településfejlesztési Minisztérium és a Balaton Fejlesztési Tanács támogatta.",
+    "kategoria": "Vonyarcvashegy - Önkormányzat",
+    "forras_url": "https://vonyarcvashegy.hu#Elektromos%20kisteheraut%C3%B3%20beszerz%C3%A9se%20Vonya"
+  },
+  {
+    "id": 58,
+    "letrehozva": "2026-12-22T21:02:55.81316+00:00",
+    "cim": "VeszprémFest 2027: Zenei élmények a História Kertben",
+    "osszefoglalo": "2027. július 14–17. között ismét megrendezésre kerül a VeszprémFest, mely a város történelmi központjában, a Historia Kertben várja a látogatókat. A fesztivál különböző zenei programokkal és előadókkal ígér felejthetetlen élményeket a zene kedvelőinek.",
+    "kategoria": "Veszprém - Kultúra",
+    "forras_url": "https://csodalatosbalaton.hu/programok/fesztival-koncert/veszpremfest-2027/"
+  },
+  {
+    "id": 57,
+    "letrehozva": "2026-12-22T21:02:52.306419+00:00",
+    "cim": "Nézd meg a Babel Sound Fesztivált Balatonbogláron 2027-ben!",
+    "osszefoglalo": "2027. július 19–24. között a Babel Camp területén kerül megrendezésre a népszerű Babel Sound Fesztivál Balatonbogláron. A fesztivál izgalmas programokkal és zenekarokkal várja a látogatókat, akik a nyári szórakozás mellett a festői Balaton-part varázsát is élvezhetik.",
+    "kategoria": "Balatonboglár - Kultúra",
+    "forras_url": "https://csodalatosbalaton.hu/programok/fesztival-koncert/babel-sound-fesztival-2027-balatonboglar/"
+  },
+  {
+    "id": 56,
+    "letrehozva": "2026-12-22T21:02:48.895749+00:00",
+    "cim": "Első ízben érkezik a Tábor Fesztivál Alsóörsre 2027-ben",
+    "osszefoglalo": "2027. augusztus 25–28. között zajlik majd a Tábor Fesztivál a Balaton-parti Pelso Camping területén, Alsóörsön. A rendezvény számos programmal várja a látogatókat, akik a festői környezetben élvezhetik a nyár utolsó napjait. Már most érdemes feljegyezni a dátumot!",
+    "kategoria": "Alsóörs - Közélet",
+    "forras_url": "https://csodalatosbalaton.hu/programok/fesztival-koncert/tabor-fesztival-2027-alsoors/"
+  },
+  {
+    "id": 55,
+    "letrehozva": "2026-12-22T21:02:44.311545+00:00",
+    "cim": "FügeFeszt 2027: Gasztronómiai Ünnep Badacsonyban",
+    "osszefoglalo": "2027. október 8–10. között rendezik meg a FügeFeszt gasztronómiai és kulturális fesztivált a festői badacsonyi strandon. A fesztivál ínycsiklandó ételekkel, helyi borokkal és színes programokkal várja a látogatókat, akik a Balaton partján élvezhetik a régió ízeit és kultúráját.",
+    "kategoria": "Badacsony - Kultúra",
+    "forras_url": "https://csodalatosbalaton.hu/programok/gasztro-programok/fugefeszt-2027-badacsony/"
+  },
+  {
+    "id": 54,
+    "letrehozva": "2026-12-22T21:02:39.834463+00:00",
+    "cim": "Forraltbor-főző verseny és Újévköszöntő Lovason",
+    "osszefoglalo": "2027. január 2-án, szombaton 14 órától várják az érdeklődőket a hagyományos forraltbor-főző versenyre és újévköszöntőre Lovason, a Templom téren. Ez az esemény remek lehetőséget kínál a közösségi együttlétre és a helyi ízek felfedezésére.",
+    "kategoria": "Lovas - Közélet",
+    "forras_url": "https://csodalatosbalaton.hu/programok/gasztro-programok/forraltbor-fozo-verseny-es-ujevkoszonto-2027-lovas/"
+  },
+  {
+    "id": 53,
+    "letrehozva": "2026-12-22T21:02:36.344533+00:00",
+    "cim": "Szigorúbb építési szabályok a Balaton partján",
+    "osszefoglalo": "Az Országgyűlés megszavazta a balatoni építési szabályok szigorítását, amelynek célja a vízparti beépítés korlátozása és a nádasok védelme. Új tervtanács is létrejön, hogy garantálják a környezetbarát fejlesztéseket a térségben.",
+    "kategoria": "Balaton - Közélet",
+    "forras_url": "https://csodalatosbalaton.hu/hirek/balaton/elfogadtak-a-balatoni-epitesi-szabalyok-szigoritasat/"
+  },
+  {
+    "id": 52,
+    "letrehozva": "2026-12-22T21:02:33.319672+00:00",
+    "cim": "Hévízi Gasztrofesztivál: Hagyományos ízek és modern street food találkozása",
+    "osszefoglalo": "A Hévízi Gasztrofesztivál keretein belül a látogatók régi csárdaételekkel, zalai specialitásokkal és street food finomságokkal ismerkedhettek meg. Az esemény élő előadásokkal, kóstolókkal és népi hagyományokkal gazdagította a gasztronómiai élményt, bemutatva a helyi ízek sokszínűségét.",
+    "kategoria": "Hévíz - Gasztronómia",
+    "forras_url": "https://csodalatosbalaton.hu/hirek/heviz/regi-autentikus-etelektol-az-uj-izekig-gasztrofesztival-hevizen/"
+  },
+  {
+    "id": 51,
+    "letrehozva": "2026-12-22T21:02:29.534762+00:00",
+    "cim": "600 Millióból Újíthatják Siófok Köztereiket",
+    "osszefoglalo": "Siófokon jelentős köztérfejlesztés zajlott, melynek keretében 600 millió forint támogatást nyert a város két uniós pályázaton. A felújítások során megújult a Rózsakert, az Isztria sétány és az Orgona utcai strand, számos új lehetőséget kínálva a látogatóknak és a helybelieknek.",
+    "kategoria": "Siófok - Közélet",
+    "forras_url": "https://csodalatosbalaton.hu/hirek/balaton/a-rozsakerttol-a-szabadstrandig-ezek-a-helyek-ujultak-meg-siofokon/"
+  },
+  {
+    "id": 50,
+    "letrehozva": "2026-12-22T21:02:25.196339+00:00",
+    "cim": "Karácsonyi Feltöltődés a Balatonnál: Hévíz Varázsa",
+    "osszefoglalo": "A karácsonyi készülődés rohanásában egy pihentető nap a Balatonnál remek lehetőség. Fedezd fel Hévíz csodáit: légy részese a tanösvények, kilátók és várromok varázsának, vagy élvezd a híres hévízi tófürdőt! Az adventi vásárok és a jégpályák mellett a fényvonat is felejthetetlen élményt kínál.",
+    "kategoria": "Hévíz - Turizmus",
+    "forras_url": "https://csodalatosbalaton.hu/hirek/balaton/ha-kiszakadnal-a-karacsonyi-keszulodesbol-irany-a-balaton/"
+  },
+  {
+    "id": 49,
+    "letrehozva": "2026-12-22T21:02:20.554919+00:00",
+    "cim": "Szilveszteri Bulizás a Balatonnál: Hévíz és a Legjobb Helyszínek 2026-ban",
+    "osszefoglalo": "Fedezd fel a legizgalmasabb szilveszteri programokat 2026-ban a Balaton-parti városokban! Siófok, Keszthely, Hévíz és Balatonlelle kínálatában gazdag zenei élmények várnak, hogy felejthetetlen módon búcsúztasd az óévet. Nézd meg, hová érdemes ellátogatni az ünnepléshez!",
+    "kategoria": "Hévíz - Közélet",
+    "forras_url": "https://csodalatosbalaton.hu/hirek/balaton/varosi-szilveszterek-a-balatonnal-2026-ban-hova-menjunk-bulizni/"
+  },
+  {
+    "id": 48,
+    "letrehozva": "2026-12-22T21:02:14.507087+00:00",
+    "cim": "Fedezd Fel a Japán Ízeket a Balatonnál!",
+    "osszefoglalo": "A Balaton partján megrendezésre kerül a Tradicionális Japán Gasztronómiai Nap, ahol a látogatók autentikus japán ételek széles választékát kóstolhatják meg. Az esemény célja a japán kultúra és gasztronómia népszerűsítése, interaktív programokkal és főzőbemutatókkal fűszerezve. Ne hagyd ki ezt az egyedülálló ízbombát a nyári fesztiválok sorában!",
+    "kategoria": "Balaton - Gasztronómia",
+    "forras_url": "https://likebalaton.hu/telepules/balatonfoldvar/programok/tradicionalis-japan-gasztronomiai-nap-a-balatonnal-392436/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 47,
+    "letrehozva": "2026-12-22T21:02:09.787115+00:00",
+    "cim": "Adrenalinpumpáló élmények a Balatonnál",
+    "osszefoglalo": "Fedezd fel a Balaton legizgalmasabb programjait, melyek garantáltan megemelik a pulzusodat! A tó körüli kalandok nemcsak az adrenalinszintet növelik, hanem lehetőséget adnak arra is, hogy a Balaton festői szépségeit is csodálhasd. Ideális választás mindazoknak, akik a természet és a sport izgalmait keresik.",
+    "kategoria": "Balaton - Szabadidő",
+    "forras_url": "https://likebalaton.hu/telepules/balaton/hireink/balaton-programajanlo-adrenalin-motorcsonak-berles-392670/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 46,
+    "letrehozva": "2026-12-22T21:02:04.090129+00:00",
+    "cim": "Izgalmas ünnepi programok a Festetics-kastélyban Keszthelyen",
+    "osszefoglalo": "Karácsony után sem maradnak programok nélkül Keszthelyen! A Festetics-kastély a gyerekeknek Mikulásvonatot kínál, míg a felnőttek a gyilkossági rejtélyek megoldásában próbálhatják ki magukat. Az új év első napján pedig koncert várja a látogatókat.",
+    "kategoria": "Keszthely - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/mikulasvonat-es-kastelykrimi-ket-unnep-kozott-is-sok-programmal-var-a-keszthelyi-festetics-kastely/"
+  },
+  {
+    "id": 45,
+    "letrehozva": "2026-12-22T21:02:00.324381+00:00",
+    "cim": "Éjszakai rongálás Siófokon: Négy szemétgyűjtőt döntöttek fel",
+    "osszefoglalo": "Siófok belvárosában egy éjszaka alatt négy szemétgyűjtőt borítottak fel és tettek tönkre rongálók. A város azonnal feljelentést tett, a tettesek azonosítása érdekében a térfigyelő kamerák felvételei már a rendőrség kezében vannak.",
+    "kategoria": "Siófok - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/szemetgyujtoket-dontottek-fel-es-oszlopokat-teptek-ki-az-ejszakai-rongalok-siofokon/"
+  },
+  {
+    "id": 44,
+    "letrehozva": "2026-12-22T21:01:28.032185+00:00",
+    "cim": "Kormányablakbusz érkezik Igalba",
+    "osszefoglalo": "Kormányablakbusz érkezik Igalba, 2026. november 18-án, ügyet intézni 13:30-15:30 óra között lehet.",
+    "kategoria": "Igal - Önkormányzat",
+    "forras_url": "https://igal.hu#Korm%C3%A1nyablakbusz%20%C3%A9rkezik%20Igalba"
+  },
+  {
+    "id": 43,
+    "letrehozva": "2026-12-22T21:01:27.419878+00:00",
+    "cim": "Meghívó közmeghallgatásra",
+    "osszefoglalo": "Tisztelettel meghívjuk a lakosságot Igal Város Képviselő-testületének 2026. december 7-én, 18:00 órai kezdettel tartandó közmeghallgatására.",
+    "kategoria": "Igal - Önkormányzat",
+    "forras_url": "https://igal.hu#Megh%C3%ADv%C3%B3%20k%C3%B6zmeghallgat%C3%A1sra"
+  },
+  {
+    "id": 42,
+    "letrehozva": "2026-12-22T21:01:18.377241+00:00",
+    "cim": "Hulladékudvar nyitvatartása",
+    "osszefoglalo": "A Hulladékudvar nyitvatartási idejének frissítése, hogy a lakosok könnyebben tervezhessék a hulladék leadását.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://onkormanyzat.balatongyorok.hu#Hullad%C3%A9kudvar%20nyitvatart%C3%A1sa"
+  },
+  {
+    "id": 41,
+    "letrehozva": "2026-12-22T21:01:17.424626+00:00",
+    "cim": "2027. évi hulladéknaptár",
+    "osszefoglalo": "Az önkormányzat közzétette a 2027. évi hulladéknaptárt, amely tartalmazza a hulladékgyűjtés időpontjait.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://onkormanyzat.balatongyorok.hu#2027.%20%C3%A9vi%20hullad%C3%A9knapt%C3%A1r"
+  },
+  {
+    "id": 40,
+    "letrehozva": "2026-12-22T21:01:10.766627+00:00",
+    "cim": "2027. évi hulladéknaptár",
+    "osszefoglalo": "A 2027. évi hulladéknaptár közleménye, amely tartalmazza a hulladékszállítás időpontjait és fontos információkat a lakosság számára.",
+    "kategoria": "Balatonfűzfő - Önkormányzat",
+    "forras_url": "https://balatonfuzfo.hu#2027.%20%C3%A9vi%20hullad%C3%A9knapt%C3%A1r"
+  },
+  {
+    "id": 39,
+    "letrehozva": "2026-12-22T21:01:10.163797+00:00",
+    "cim": "Balatonfűzfő 1024/24/A hrsz-ú büfé bérletére pályázati felhívás",
+    "osszefoglalo": "A Balatonfűzfői Önkormányzat pályázatot hirdet a településen található büfé bérletére. A pályázat célja a büfé működtetése és üzemeltetése.",
+    "kategoria": "Balatonfűzfő - Önkormányzat",
+    "forras_url": "https://balatonfuzfo.hu#Balatonf%C5%B1zf%C5%91%201024/24/A%20hrsz-%C3%BA%20b%C3%BCf%C3%A9%20b%C3%A9rle"
+  },
+  {
+    "id": 38,
+    "letrehozva": "2026-12-22T21:01:02.68992+00:00",
+    "cim": "Rendezvényváró: Őszi Fesztivál",
+    "osszefoglalo": "Idén is megrendezésre kerül az őszi fesztivál, amelyre 2023. október 29-én kerül sor. Szeretettel várunk minden érdeklődőt a programokra és családi programokra!",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#Rendezv%C3%A9nyv%C3%A1r%C3%B3%3A%20%C5%90szi%20Fesztiv%C3%A1l"
+  },
+  {
+    "id": 37,
+    "letrehozva": "2026-12-22T21:01:01.752123+00:00",
+    "cim": "Áramszünet a város több pontján",
+    "osszefoglalo": "2023. október 15-én áramszünet várható Balatonkenese több területén karbantartási munkálatok miatt. Kérjük, hogy az érintettek készüljenek fel a zavarokra!",
+    "kategoria": "Balatonkenese - Önkormányzat",
+    "forras_url": "https://balatonkenese.hu#%C3%81ramsz%C3%BCnet%20a%20v%C3%A1ros%20t%C3%B6bb%20pontj%C3%A1n"
+  },
+  {
+    "id": 36,
+    "letrehozva": "2026-12-22T21:00:49.078084+00:00",
+    "cim": "Kapcsolattartás és ügyintézés az erdőgazdálkodás területén",
+    "osszefoglalo": "Az erdészeti hatóság illetékes osztályán személyesen lehet betekintetni a határozatokba. Keszei István a felelős erdőtervező elérhetőségei: E-mail: eto.veszprem@am.gov.hu, Telefon: +36-88-590-349.",
+    "kategoria": "Örvényes - Önkormányzat",
+    "forras_url": "https://orvenyes.hu#Kapcsolattart%C3%A1s%20%C3%A9s%20%C3%BCgyint%C3%A9z%C3%A9s%20az%20erd%C5%91gaz"
+  },
+  {
+    "id": 35,
+    "letrehozva": "2026-12-22T21:00:48.091136+00:00",
+    "cim": "Tájékoztatás a Balatonfüredi Erdőtervezési Körzet erdőtervezési eljárásának lezárásáról",
+    "osszefoglalo": "Az Élő Környezetért Felelős Minisztérium tájékoztatja az érintetteket, hogy a 2026. április 21-én megindított erdőtervezési eljárás befejeződött, és határozat született. Érintett települések: Tihany, Aszófő, Balatonakali, Balatonudvari, Örvényes.",
+    "kategoria": "Örvényes - Önkormányzat",
+    "forras_url": "https://orvenyes.hu#T%C3%A1j%C3%A9koztat%C3%A1s%20a%20Balatonf%C3%BCredi%20Erd%C5%91tervez%C3%A9"
+  },
+  {
+    "id": 34,
+    "letrehozva": "2026-12-22T21:00:37.433443+00:00",
+    "cim": "Hulladékszállítás tájékoztatás",
+    "osszefoglalo": "A hulladékszállítás 2026. december 24-én, változatlan menetrend szerint történik. A 2027. évi hulladéknaptár elérhető online, és a lomtalanítási igényeket 2027. március 18-ig lehet jelezni.",
+    "kategoria": "Balatonudvari - Önkormányzat",
+    "forras_url": "https://balatonudvari.hu#Hullad%C3%A9ksz%C3%A1ll%C3%ADt%C3%A1s%20t%C3%A1j%C3%A9koztat%C3%A1s"
+  },
+  {
+    "id": 33,
+    "letrehozva": "2026-12-22T21:00:36.517627+00:00",
+    "cim": "Ünnepi ügyfélfogadási rend",
+    "osszefoglalo": "A Tihanyi Közös Önkormányzati Hivatal ügyfélfogadási rendje az ünnepi időszakban 2026. december 21-23. között szünetel, 2026. december 24. és 2027. január 3. között igazgatási szünet lesz. Az első ügyfélfogadási nap 2027. január 4.",
+    "kategoria": "Balatonudvari - Önkormányzat",
+    "forras_url": "https://balatonudvari.hu#%C3%9Cnnepi%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend"
+  },
+  {
+    "id": 32,
+    "letrehozva": "2026-12-22T21:00:25.695804+00:00",
+    "cim": "Szociális célú tüzelőanyag-támogatás",
+    "osszefoglalo": "Az önkormányzat tájékoztatja a lakosságot a szociális célú tüzelőanyag-támogatásról, amely 2026. november 2-án lép életbe. Kérjük, figyeljék a helyi hirdetményeket a részletekkel kapcsolatban!",
+    "kategoria": "Ádánd - Önkormányzat",
+    "forras_url": "https://adand.hu#Szoci%C3%A1lis%20c%C3%A9l%C3%BA%20t%C3%BCzel%C5%91anyag-t%C3%A1mogat%C3%A1s"
+  },
+  {
+    "id": 31,
+    "letrehozva": "2026-12-22T21:00:25.101485+00:00",
+    "cim": "Szünidei gyermekétkeztetés",
+    "osszefoglalo": "Az önkormányzat tájékoztatja a lakosságot a szünidei gyermekétkeztetésről, amely 2026. december 15-től kezdődik. A részletekről időben tájékoztatják az érintetteket.",
+    "kategoria": "Ádánd - Önkormányzat",
+    "forras_url": "https://adand.hu#Sz%C3%BCnidei%20gyermek%C3%A9tkeztet%C3%A9s"
+  },
+  {
+    "id": 30,
+    "letrehozva": "2026-12-22T20:52:40.307083+00:00",
+    "cim": "Jótékonysági felvonulás Balatonlellén: Kivilágított traktorok és terepjárók vonulnak a kisóvodásokért",
+    "osszefoglalo": "Vasárnap délután különleges látványban lesz része a balatonlelleieknek, amikor fényfüzérekkel díszített traktorok és terepjárók vonulnak a város utcáin. A jótékonysági esemény célja, hogy támogatást nyújtsanak a helyi kisóvodások számára, így a résztvevők egy jó ügyért örvendeztetik meg a közönséget.",
+    "kategoria": "Balatonlelle - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/kivilagitott-traktorok-es-terepjarok-vonulnak-balatonlellen-a-kisovodasokert-gyujtenek/"
+  },
+  {
+    "id": 29,
+    "letrehozva": "2026-12-22T20:52:35.999527+00:00",
+    "cim": "Négyautós baleset Kéthely közelében: sérültek is vannak",
+    "osszefoglalo": "Hétfő este négy személyautó ütközött a 68-as főúton Marcali és Kéthely között. A baleset következtében az egyik gépjármű a tetejére borult, és nyolc utas közül ketten megsérültek. A tűzoltók nagyszámban vonultak ki a helyszínre a mentési munkálatokhoz.",
+    "kategoria": "Kéthely - Közlekedés",
+    "forras_url": "https://balatonkornyeke.hu/negy-auto-utkozott-marcali-es-kethely-kozott-az-egyik-a-tetejen-allt-meg/"
+  },
+  {
+    "id": 28,
+    "letrehozva": "2026-12-22T20:52:31.457446+00:00",
+    "cim": "Világsztárok a Balaton partján: Parov Stelar, Billy Ocean és Quimby érkezik 2027-re!",
+    "osszefoglalo": "Már most izgalmas programok várnak ránk 2027 nyarán a Balaton partján, hiszen világszintű előadók, köztük Parov Stelar és Billy Ocean mellett a népszerű Quimby is fellép. A fesztiválok mellett kedvezményes jegyvásárlási lehetőségek is várják a látogatókat, amelyek remek ajándékötletek lehetnek az ünnepek alatt.",
+    "kategoria": "Balaton - Zene",
+    "forras_url": "https://balatonkornyeke.hu/parov-stelar-billy-ocean-es-quimby-is-jon-ezek-2027-nagy-balatoni-fesztivaljai/"
+  },
+  {
+    "id": 27,
+    "letrehozva": "2026-12-22T20:52:26.71389+00:00",
+    "cim": "Javul a Balaton vízállása, de még mindig 70 centi hiányzik",
+    "osszefoglalo": "A Balaton vízszintje kedd reggel 41 centiméterre emelkedett, ami egy centis növekedést jelent az előző naphoz képest. A helyzet fokozatosan javul, ám az átlagos vízállás még mindig közel 70 centiméterrel elmarad a megszokott szinttől.",
+    "kategoria": "Balaton - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/harom-het-alatt-egy-centit-emelkedett-a-balaton-meg-mindig-kozel-70-centi-hianyzik/"
+  },
+  {
+    "id": 26,
+    "letrehozva": "2026-12-22T20:52:21.75536+00:00",
+    "cim": "Sportos Családi Nap Keszthelyen: Csillámfutás és Curling a Balaton-parton",
+    "osszefoglalo": "Keszthelyen a Balaton-parton különleges sportos családi nap várja az érdeklődőket, ahol pingpong, curling, zumba és világító kellékekkel felszerelt esti futás is szerepel a programban. A rendezvény végén tábortűz és családi sorsolás teszi még emlékezetesebbé az eseményt. Ne hagyja ki ezt a remek lehetőséget a két ünnep között!",
+    "kategoria": "Keszthely - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/csillamfutas-es-curling-a-balaton-parton-sportos-csaladi-nap-lesz-keszthelyen/"
+  },
+  {
+    "id": 25,
+    "letrehozva": "2026-12-22T20:52:15.074626+00:00",
+    "cim": "Balatonakarattya lemondott a jegybank üdülőjéről",
+    "osszefoglalo": "Balatonakarattya hivatalosan is lemondott elővásárlási jogáról, így az állam vagyonkezelője elérheti az ötmilliárdos üzletet, mely a jegybank balatoni luxusüdülőjének megvásárlását célozza. A döntés következtében az üdülő az állam tulajdonába kerülhet, de egy fontos kérdés még megoldásra vár.",
+    "kategoria": "Balatonakarattya - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/nem-el-elovasarlasi-jogaval-balatonakarattya-az-allame-lehet-a-jegybank-luxusuduloje/"
+  },
+  {
+    "id": 24,
+    "letrehozva": "2026-12-22T20:52:11.182093+00:00",
+    "cim": "VÉDA-kamerák Siófokon: Védjük a vasúti átjárókat!",
+    "osszefoglalo": "Siófok-Szabadifürdő is azon a hat helyszínen szerepel, ahol hamarosan telepítik a VÉDA-rendszert, hogy megfigyeljék a szabálytalanságokat a vasúti átjárókban. Tavaly 19, idén eddig pedig már 12 ember vesztette életét ilyen balesetek következtében, ezért a kamerák bevezetése elengedhetetlen. Az új rendszer célja a közlekedésbiztonság növelése és a tragédiák megelőzése.",
+    "kategoria": "Siófok - Közlekedés",
+    "forras_url": "https://balatonkornyeke.hu/a-balaton-sem-marad-ki-erkezik-a-veda-rendszer-a-legveszelyesebb-vasuti-atjarokba-minden-szabalytalansagot-latnak-majd-a-kamerak/"
+  },
+  {
+    "id": 23,
+    "letrehozva": "2026-12-22T20:52:06.198506+00:00",
+    "cim": "Adventi Koszorú: Tűzoltók Figyelmeztetése Veszprémben",
+    "osszefoglalo": "A veszprémi tűzoltók egy figyelemfelkeltő bemutatón demonstrálták, hogy mindössze húsz másodperc alatt lángra kaphat egy adventi koszorú. A gyakorlat célja, hogy felhívja a figyelmet a karácsonyi időszakban előforduló tűzveszélyekre, és hasznos tanácsokat adjanak a lakások biztonságosabbá tételéhez. A bemutató során a tűzoltók gyakorlati tapasztalatokat is megosztottak a látogatókkal.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://balatonkornyeke.hu/husz-masodperc-alatt-langra-kaphat-az-adventi-koszoru-ezt-mutattak-meg-a-veszpremi-tuzoltok/"
+  },
+  {
+    "id": 22,
+    "letrehozva": "2026-12-22T20:51:58.339654+00:00",
+    "cim": "Balaton - Vízszintválság: Remény vagy alkalmazkodás?",
+    "osszefoglalo": "A Balaton vízszintje az elmúlt évtized legnagyobb apadását szenvedte el, és a következő években várhatóan tovább romlik a helyzet. Jelenleg aggódó kérdés, hogy hogyan alkalmazkodhatunk a természeti változásokhoz, hiszen a jövő nyarán akár egy új negatív rekord is születhet. A helyzet sürgeti a cselekvést és a tudatos tervezést a jövő érdekében.",
+    "kategoria": "Balaton - Környezetvédelem",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/mi-lesz-velunk-balaton-ertelmes-alkalmazkodas-vagy-remenytelen-remenykedes/"
+  },
+  {
+    "id": 21,
+    "letrehozva": "2026-12-22T20:51:52.32864+00:00",
+    "cim": "Vízválság a Balatonon: Negatívba fordul a vízállás",
+    "osszefoglalo": "A Balaton vízállása aggasztóan csökken, már három éve tart a szárazság a Kárpát-medencében. A szakértők a klímaváltozást és a politikai döntéseket is felelőssé teszik a helyzetért, ami jelentős hatással van a helyi életre és turizmusra. Az emberek egyre kiábrándultabbak a kapcsolódó intézkedések és a várható esők hiánya miatt.",
+    "kategoria": "Balaton - Közélet",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/balatoni-elet-a-negativba-fordulo-vizallas-utan/"
+  },
+  {
+    "id": 20,
+    "letrehozva": "2026-12-22T20:51:47.899231+00:00",
+    "cim": "Tihany: Növekvő forgalom a Balatoni visszaesés közepette",
+    "osszefoglalo": "Bár a nyári időjárás kedvezett a strandolásnak, a balatoni szálláshelyek forgalma jelentősen csökkent a tavalyi évhez képest. Az általános trend ellenére, Tihany és Balatonlelle kivételt képezett, hiszen itt vendégéjszakákat tekintve növekedés tapasztalható. Az alacsony vízszint és a megemelkedett árak azonban aggodalomra adnak okot a turizmus jövője szempontjából.",
+    "kategoria": "Tihany - Turizmus",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/fogyo-viz-emelkedo-arak-kisebb-forgalom-a-balatonnal/"
+  },
+  {
+    "id": 19,
+    "letrehozva": "2026-12-22T20:51:42.913436+00:00",
+    "cim": "Simább utak várják a kerékpárosokat a Balatonnál jövőre",
+    "osszefoglalo": "Vitézy Dávid közlekedési miniszter bejelentette, hogy 2026 októberére közel 20 kilométeres szakasz felújítása kezdődik az északi parton a Balatoni Bringakörön. Az első szakaszokat már a következő nyárra ígérik, ami javítja a kerékpáros közlekedést a régióban.",
+    "kategoria": "Balaton - Közlekedés",
+    "forras_url": "https://www.balatontipp.hu/balatoni_bicikliut/vitezy-igeri-hogy-nehol-mar-jovore-simabb-uton-tekerhetunk-a-balatonnal/"
+  },
+  {
+    "id": 18,
+    "letrehozva": "2026-12-22T20:51:39.049759+00:00",
+    "cim": "Balatoni Szezonsirató: Drámai Turizmuscsökkenés",
+    "osszefoglalo": "A balatoni régió turisztikai forgalma az év első kilenc hónapjában jelentősen visszaesett, háromszor nagyobb mértékben, mint az országos átlag. A legnépszerűbb települések, közöttük Balatonfüred, Siófok, Hévíz és Zalakaros teljesítményén is érződik a csökkenés. A szezont érintő problémák okai között nem a meder kiszáradása áll, hanem más tényezők.",
+    "kategoria": "Balatonfüred - Turizmus",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/balatoni-szezonsirato/"
+  },
+  {
+    "id": 17,
+    "letrehozva": "2026-12-22T20:51:35.07386+00:00",
+    "cim": "Új Pincészet Tihanyban: Szemkápráztató Gazdasági Épület Készült El",
+    "osszefoglalo": "A Tihanyi-félsziget új ékességgel bővült, miután idén nyáron megépült egy több szintes, panorámás gazdasági épület a Cser-hegy közelében. A látványos létesítmény a szőlőtőkék és sárgabarackfák között kapott helyet, amely nemcsak funkcionális, hanem esztétikai szempontból is kiemelkedő. Tihany továbbra is a legszebb gazdasági épületek szülőhelye az országban.",
+    "kategoria": "Tihany - Közélet",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/tihanyban-szuletnek-az-orszag-legszebb-gazdasagi-epuletei/"
+  },
+  {
+    "id": 16,
+    "letrehozva": "2026-12-22T20:51:30.72734+00:00",
+    "cim": "Új Kezdeményezés: Az SOS Balaton Tihanyt is Célba Vette",
+    "osszefoglalo": "A Balaton megmentésére létrejött SOS Balaton csoport, amely több környezetvédő szervezet összefogásából jött létre, most a Tihanyi-félszigetre is kiterjeszti tevékenységét. A csoport célja, hogy felhívja a figyelmet a balatoni vasút ügyére, és parlamenti támogatást kérjen a helyi közlekedés javítására. Az akció célja a Balaton ökoszisztémájának védelme és fenntartható fejlesztése.",
+    "kategoria": "Tihany - Közélet",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/az-sos-balaton-a-tihanyi-felszigetre-is-elvitte-a-vasutat/"
+  },
+  {
+    "id": 15,
+    "letrehozva": "2026-12-22T20:51:26.253581+00:00",
+    "cim": "A Balaton északi partján a mély víz távolabb kerül a parttól",
+    "osszefoglalo": "Az idei balatoni nyár során a víz drasztikus csökkenése vált a legnagyobb témává, a hagyományos nyári problémák mellett. A Balaton északi oldalán a mély víz távolabbra kerülhet a parttól, mint a déli részen, ami új kihívások elé állítja a helyi közösségeket. A szakértők folytatják a külső vízpótlás megoldásának keresését, amely évtizedek óta napirenden van.",
+    "kategoria": "Balaton - Közélet",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/a-balaton-eszaki-oldalan-messzebbre-kerulhet-a-mely-viz-a-parttol-mint-a-delin/"
+  },
+  {
+    "id": 14,
+    "letrehozva": "2026-12-22T20:51:21.257654+00:00",
+    "cim": "Balaton vízellátása válságban: A vízcsapok kiszáradása fenyeget",
+    "osszefoglalo": "A Balaton vízellátása és szennyvízkezelése kritikusan összeomló állapotban van, ami egy titkos tájékoztatóból derült ki. A térség ivóvízrendszerét működtető állami cégek már sürgős segítséget keresnek a helyzet orvoslására. A problémák nemcsak a természet, hanem a lakosság mindennapi életére is hatással lehetnek.",
+    "kategoria": "Balaton - Közélet",
+    "forras_url": "https://www.balatontipp.hu/balatoni_hirek/nemcsak-a-balaton-a-vizcsapok-kiszaradasa-is-fenyeget/"
+  },
+  {
+    "id": 13,
+    "letrehozva": "2026-12-22T20:51:17.104871+00:00",
+    "cim": "Varázslatos Őszi Pillanatok Szigligetről – Tóti-hegy Felfedezése",
+    "osszefoglalo": "Erre az őszre a balatoni hírek között is felléphet egy kis szünet a negatívumokból: gyönyörű fotók érkeztek Szigligetről, a Tóti-hegyről. Az október végi kirándulások csodás pillanatait mindenki élvezheti, aki a természet szépségeire vágyik. A bejegyzés a balatontipp.hu-n jelent meg, így mindenki kedvére válogathat a látványos tájak között.",
+    "kategoria": "Szigliget - Közélet",
+    "forras_url": "https://www.balatontipp.hu/balatoni_latnivalok/valami-szep-a-vegere-toti-hegy-szigliget-osszel/"
+  },
+  {
+    "id": 12,
+    "letrehozva": "2026-12-22T20:51:07.645745+00:00",
+    "cim": "Lángokban a Kisteherautó Keszthelyen",
+    "osszefoglalo": "Keszthelyen, a Vaszary Kolos utcában egy kisteherautó lángra kapott, de a tűzoltók gyors beavatkozásának köszönhetően sikerült megfékezni a tüzet. Szerencsére személyi sérülés nem történt az eset során, de a jármű jelentős károkat szenvedett.",
+    "kategoria": "Keszthely - Közélet",
+    "forras_url": "https://www.zaol.hu/helyi-kek-hirek/2026/12/kisteherauto-egett-keszthelyen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 11,
+    "letrehozva": "2026-12-22T20:50:53.399355+00:00",
+    "cim": "Horgászjegy-árak emelkednek, vízparti hozzáférés csökken a Balatonnál",
+    "osszefoglalo": "A Balatoni Halgazdálkodási Nonprofit Zrt. bejelentette a jövő évi horgászrendeket és a területi jegyek új árait, amelyek drámai emelkedést mutatnak. Az elnök aggodalmát fejezte ki, hogy a horgászok számára hamarosan egyre nehezebb lesz hozzáférni a vízparthoz. A változások a helyi horgásztársadalmat és a szabadidős tevékenységeket is érinthetik.",
+    "kategoria": "Balaton - Horgászat",
+    "forras_url": "https://www.sonline.hu/helyi-kozelet/2026/12/horgaszat-jegyar-2027-balaton?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 10,
+    "letrehozva": "2026-12-22T20:50:46.629317+00:00",
+    "cim": "Műhelytűz Veszprémben: Segítség a rászoruló bakonyi családnak",
+    "osszefoglalo": "A Veszprém megyében történt műhelytűz következtében egy férfi életveszélyes sérüléseket szenvedett, és kórházba szállították. A baleset után a helyi közösség összefogott, hogy támogatást nyújtsanak a nehéz helyzetbe került bakonyi családnak.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://www.veol.hu/helyi-kozelet/2026/12/bakonyi-tuz-jotekony-gyujtes-veszprem-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 9,
+    "letrehozva": "2026-12-22T20:50:41.868234+00:00",
+    "cim": "Koccanás a Füredi úti Kereszteződésnél Veszprémben",
+    "osszefoglalo": "Kedden dél körüli időben baleset történt Veszprémben, a Füredi úti lámpás kereszteződésnél, ahol két autó ütközött. A rendőrség helyszínre érkezett, hogy felderítse az eset körülményeit, és biztosítsa a forgalmat a területen.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://www.veol.hu/helyi-kek-hirek/2026/12/baleset-furedi-uti-lampas-keresztezodesnel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 8,
+    "letrehozva": "2026-12-22T20:50:36.499181+00:00",
+    "cim": "Kötelező Maszkviselés a Veszprémi Kórházban",
+    "osszefoglalo": "December 22-től a Veszprém megyei kórházban kötelező a maszkviselés. Az intézkedés visszavonásig érvényes, és a betegellátás biztonságát szolgálja.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://www.veol.hu/helyi-kozelet/2026/12/ajkai-korhaz-maszkviseles?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 7,
+    "letrehozva": "2026-12-22T20:50:32.309793+00:00",
+    "cim": "Katonai ajándékok a veszprémi kórház kis betegeinek",
+    "osszefoglalo": "Karácsony előtt olasz és horvát katonák látogatták meg a veszprémi kórház kis betegeit, hogy személyesen adják át az ajándékokat. Az esemény célja a gyermekek és a kórház dolgozóinak ünnepi meglepetése volt, amely mosolyt csalhatott az arcokra.",
+    "kategoria": "Veszprém - Közélet",
+    "forras_url": "https://www.veol.hu/helyi-kozelet/2026/12/veszpremi-korhaz-csecsemo-es-gyermekgyogyaszati-centrum?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 6,
+    "letrehozva": "2026-12-22T20:50:25.920574+00:00",
+    "cim": "Veszprém Nehéz Gazdasági Év Előtt: Milliárdokkal Kevesebb a Költségvetés",
+    "osszefoglalo": "Veszprém városa nehéz gazdasági helyzetben van, mivel tartalékai elfogytak, és a következő év is kihívásokkal teli. A város számára a jövőbeni gazdálkodás jelentős nehézségeket jelent, ami a helyi fejlesztésekre is hatással lehet.",
+    "kategoria": "Veszprém - Gazdaság",
+    "forras_url": "https://www.veol.hu/helyi-kozelet/2026/12/gazdasagi-helyzet-veszpremben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+  },
+  {
+    "id": 5,
+    "letrehozva": "2026-12-22T19:43:49.954661+00:00",
+    "cim": "Több új VÉDA sebességmérőt is felszerelnek Balatonfüreden",
+    "osszefoglalo": "Balatonfüreden több új VÉDA sebességmérőt fognak felszerelni, hogy növeljék a közlekedésbiztonságot a városban.",
+    "kategoria": "Közlekedés",
+    "forras_url": "https://new.portfolio.hu/cimke/balatonf%C3%BCred"
+  },
+  {
+    "id": 4,
+    "letrehozva": "2026-12-22T19:43:49.515165+00:00",
+    "cim": "Műemlékmentés és zöld beruházások Balatonfüreden",
+    "osszefoglalo": "Balatonfüred városvezetése műemléképületek megvásárlását, a Görög falu parkosítását, valamint több útszakasz és közterület felújítását tervezi, stabil gazdálkodásának köszönhetően.",
+    "kategoria": "Fejlesztés",
+    "forras_url": "https://fured.info/hirek/202612/muemlekmentes_es_zold_beruhazasok_balatonfureden"
+  },
+  {
+    "id": 2,
+    "letrehozva": "2026-12-22T19:43:48.642189+00:00",
+    "cim": "A Balaton vízszintje 41 centi, a víz 4,3 fokos",
+    "osszefoglalo": "A Balaton átlagos vízállása több mint három hetes stagnálás után egy centiméterrel megemelkedett, jelenleg 41 centiméter a siófoki vízmércéhez viszonyítva. A víz hőmérséklete 4,3 fok.",
+    "kategoria": "Környezet",
+    "forras_url": "https://marcaliportal.hu/?id=2636"
+  },
+  {
+    "id": 1,
+    "letrehozva": "2026-12-22T19:43:48.149995+00:00",
+    "cim": "Pápára költözik a balatonfüredi mentőhelikopter-bázis",
+    "osszefoglalo": "A kormány tervei szerint a balatonfüredi légimentő bázist Pápára helyeznék át, hogy a nyugat-dunántúli régióban gyorsabban érhessenek el balesetekhez. Forsthoffer Ágnes házelnök és Bóka István polgármester is ellenzi a bázis áthelyezését, és a balatonfüredi bázis megtartása mellett érvelnek.",
+    "kategoria": "Egészségügy",
+    "forras_url": "https://telex.hu/belfold/2026/12/12/forsthoffer-balatonfured-legibazis-megorzese-papa"
+  }
+]
