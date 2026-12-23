@@ -144,7 +144,7 @@ def teljes_hirgyujtes(max_uj_hir: int = 35):
         mentett_darab += onkormanyzat_olvasasa(telepules, url)
 
     print("\n=== 2. FÁZIS: Google Hírek település-keresések ===")
-    google_alap = "https://news." + "https://google.com"
+    google_alap = "https://" + "news.google" + ".com/rss/search?q="
     kevert_telepulesek = random.sample(TELEPULESEK, len(TELEPULESEK))
 
     for telepules in kevert_telepulesek:
