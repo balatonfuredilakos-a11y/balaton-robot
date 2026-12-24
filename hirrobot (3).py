@@ -1,0 +1,216 @@
+import os
+import random
+import requests
+import feedparser
+from bs4 import BeautifulSoup
+from pydantic import BaseModel
+from openai import OpenAI
+from supabase import create_client
+from urllib.parse import urlparse
+from szabvany import Szabvanyosito
+
+ai_kliens = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+adatbazis = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_KEY"])
+szabvany = Szabvanyosito(adatbazis)
+
+class FeldolgozottHir(BaseModel):
+    cim: str
+    lead: str
+    osszefoglalo: str
+    torzs: str
+    kategoria: str
+
+class OnkormanyzatiHirLista(BaseModel):
+    hirek: list[FeldolgozottHir]
+
+def telepulesek_betoltese():
+    try:
+        sorok = (
+            adatbazis.table("telepulesek")
+            .select("nev,slug,hir8230")
+            .order("nev")
+            .execute()
+            .data
+            or []
+        )
+        if sorok:
+            return sorok
+    except Exception as e:
+        print(f"[HIBA] Települések betöltése sikertelen: {e}")
+    return [{"nev": "Balatonfüred", "slug": "balatonfured", "hir8230": True}]
+
+
+TELEPULES_SOROK = telepulesek_betoltese()
+TELEPULESEK = [sor["nev"] for sor in TELEPULES_SOROK]
+ONKORMANYZATI_OLDALAK = {
+    sor["nev"]: f"https://{sor['slug']}.hu" for sor in TELEPULES_SOROK
+}
+# Ismert eltérések a településnév-alapú domainhez képest
+ONKORMANYZATI_OLDALAK.update({
+    "Balatonfüred": "https://balatonfured.hu",
+    "Alsóörs": "https://alsoors.hu",
+    "Felsőörs": "https://felsoors.hu",
+})
+
+PORTAL_RSS_EK = [
+    "https://hirbalaton.hu",
+    "https://balatontipp.hu",
+    "https://likebalaton.hu",
+    "https://veol.hu",
+    "https://sonline.hu",
+    "https://zaol.hu",
+    "https://vehir.hu"
+]
+
+def mar_letezik_e(url_vagy_azonosito: str) -> bool:
+    eredmeny = adatbazis.table("hirek").select("id").eq("forras_url", url_vagy_azonosito).execute()
+    return len(eredmeny.data) > 0
+
+def cikk_feldolgozasa_ai_val(nyers_cim: str, nyers_szoveg: str, telepules_tipp: str = "") -> FeldolgozottHir:
+    valasz = ai_kliens.responses.parse(
+        model="gpt-4o-mini",
+        input=[
+            {
+                "role": "system",
+                "content": (
+                    "Te a HÍR8230.hu és a BalaNews szerkesztője vagy. Önálló, forrásalapú "
+                    "hírfeldolgozást készíts, ne cikkátírást. Először csak a tényeket "
+                    "vond ki: ki, mit, mikor, hol, miért, hogyan, milyen következménnyel. "
+                    "A cím legyen 100%-ban egyedi megfogalmazású, informatív és "
+                    "figyelemfelkeltő, de ne hasonlítson nagyon az eredeti címre, és ne "
+                    "legyen félrevezető vagy szenzációhajhász. A lead legyen saját "
+                    "megfogalmazású, 200-250 karakter. Az összefoglaló 2-3 mondat. "
+                    "A cikktörzs önálló szerkezetű és megfogalmazású legyen, ne kövesse "
+                    "az eredeti mondat- és bekezdésszerkezetét, tilos a szinonimacserés "
+                    "átírás. A lényeges tényeket, számokat, neveket, dátumokat és "
+                    "helyszíneket pontosan őrizd meg. Ne találj ki információt, "
+                    "nyilatkozatot vagy háttéradatot. Idézetet csak indokolt esetben, "
+                    "idézőjelben adj. Google Discoverre alkalmas, világos, helyi "
+                    "vonatkozást kiemelő szöveget írj. Kategóriaként add meg a település "
+                    "nevét és a témát (pl. 'Balatonfüred - Közélet')."
+                )
+            },
+            {
+                "role": "user",
+                "content": f"Település: {telepules_tipp}\nEredeti cím: {nyers_cim}\nSzöveg: {nyers_szoveg}"
+            }
+        ],
+        text_format=FeldolgozottHir,
+    )
+    return valasz.output_parsed
+
+def mentes_adatbazisba(hir: FeldolgozottHir, url: str):
+    adat = {
+        "cim": hir.cim,
+        "osszefoglalo": hir.osszefoglalo,
+        "kategoria": hir.kategoria,
+        "forras_url": url
+    }
+    adatbazis.table("hirek").upsert(adat, on_conflict="forras_url").execute()
+    telepules_nev = hir.kategoria.split(" - ")[0].strip()
+    forras_nev = urlparse(url).netloc.replace("www.", "") or "Ismeretlen forrás"
+    eredmeny = szabvany.mentes(
+        tipus="hir",
+        cim=hir.cim,
+        lead=hir.lead,
+        osszefoglalo=hir.osszefoglalo,
+        torzs=hir.torzs,
+        kategoria_szoveg=hir.kategoria,
+        telepules_nevek=[telepules_nev],
+        forras_url=url,
+        forras_nev=forras_nev,
+        forras_tipus="online",
+        automatikus_kozzetetes=True,
+    )
+    print(f"   [MENTVE] ({hir.kategoria}) {hir.cim} | szabványos: {eredmeny.get('allapot')}")
+
+def onkormanyzat_olvasasa(telepules: str, url: str) -> int:
+    mentve = 0
+    try:
+        valasz = requests.get(url, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+        soup = BeautifulSoup(valasz.text, "html.parser")
+        for elem in soup(["script", "style", "nav", "footer"]):
+            elem.decompose()
+        nyers_szoveg = " ".join(soup.get_text().split())[:6000]
+
+        ai_valasz = ai_kliens.responses.parse(
+            model="gpt-4o-mini",
+            input=[
+                {
+                    "role": "system",
+                    "content": (
+                        f"Ez {telepules} önkormányzatának hivatalos weboldala. Szedd ki belőle a "
+                        "2 legfrissebb, valódi helyi hírt, közleményt vagy programot (pl. ügyfélfogadás, "
+                        "áramszünet, pályázat, rendezvény). Általános menüpontokat NE vegyél bele! "
+                        f"A kategória legyen: '{telepules} - Önkormányzat'."
+                    )
+                },
+                {"role": "user", "content": nyers_szoveg}
+            ],
+            text_format=OnkormanyzatiHirLista,
+        )
+
+        for hir in ai_valasz.output_parsed.hirek:
+            egyedi_url = f"{url}#{requests.utils.quote(hir.cim[:40])}"
+            if not mar_letezik_e(egyedi_url):
+                mentes_adatbazisba(hir, egyedi_url)
+                mentve += 1
+    except Exception as e:
+        print(f"   [INFO] {telepules} oldala nem érhető el most ({e})")
+    return mentve
+
+def teljes_hirgyujtes(max_uj_hir: int = 35):
+    mentett_darab = 0
+
+    print("=== 1. FÁZIS: Önkormányzati weblapok ellenőrzése (8 település) ===")
+    kivalasztott_onk = random.sample(list(ONKORMANYZATI_OLDALAK.items()), min(15, len(ONKORMANYZATI_OLDALAK)))
+    for telepules, url in kivalasztott_onk:
+        if mentett_darab >= max_uj_hir:
+            break
+        print(f" -> {telepules} ({url}) vizsgálata...")
+        mentett_darab += onkormanyzat_olvasasa(telepules, url)
+
+    print("\n=== 2. FÁZIS: Google Hírek település-keresések ===")
+    google_alap = "https://" + "news.google" + ".com/rss/search?q="
+    kevert_telepulesek = random.sample(TELEPULESEK, len(TELEPULESEK))
+
+    for telepules in kevert_telepulesek:
+        if mentett_darab >= max_uj_hir:
+            break
+        kereso_szoveg = requests.utils.quote(f'"{telepules}" when:1d')
+        rss_url = f"{google_alap}{kereso_szoveg}&hl=hu&gl=HU&ceid=HU:hu"
+        feed = feedparser.parse(rss_url)
+
+        for entry in feed.entries[:2]:
+            if mentett_darab >= max_uj_hir or mar_letezik_e(entry.link):
+                continue
+            try:
+                tiszta_szoveg = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text()
+                kesz_hir = cikk_feldolgozasa_ai_val(entry.title, tiszta_szoveg, telepules)
+                mentes_adatbazisba(kesz_hir, entry.link)
+                mentett_darab += 1
+            except Exception as e:
+                print(f"   [HIBA] {entry.title}: {e}")
+
+    print("\n=== 3. FÁZIS: Balatoni és megyei portálok RSS-ei ===")
+    for portal_url in PORTAL_RSS_EK:
+        if mentett_darab >= max_uj_hir:
+            break
+        feed = feedparser.parse(portal_url)
+        for entry in feed.entries[:10]:
+            if mentett_darab >= max_uj_hir or mar_letezik_e(entry.link):
+                continue
+            tiszta_szoveg = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text()
+            teljes_tartalom = f"{entry.title} {tiszta_szoveg}".lower()
+            talalt_telepules = next((t for t in TELEPULESEK if t.lower() in teljes_tartalom), "Balaton")
+            if talalt_telepules != "Balaton" or "balaton" in teljes_tartalom:
+                try:
+                    kesz_hir = cikk_feldolgozasa_ai_val(entry.title, tiszta_szoveg, talalt_telepules)
+                    mentes_adatbazisba(kesz_hir, entry.link)
+                    mentett_darab += 1
+                except Exception as e:
+                    print(f"   [HIBA] {entry.title}: {e}")
+
+    print(f"\n=== KÉSZ! Összesen {mentett_darab} új hír került a Supabase adatbázisba. ===")
+
+teljes_hirgyujtes(max_uj_hir=35)
