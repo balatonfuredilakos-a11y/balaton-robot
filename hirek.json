@@ -1,5 +1,245 @@
 [
   {
+    "id": 436,
+    "letrehozva": "2026-12-24T10:02:53.327551+00:00",
+    "cim": "Korai kezdetét veszi a 2027-es holdújévi vásárlási láz az online térben",
+    "osszefoglalo": "A 2027-es holdújévi vásárlási időszak már most megkezdődött az online kereskedelemben. Az e-kereskedelmi szolgáltatók különböző kampányokkal igyekeznek vonzóbbá tenni az ünnepi vásárlást.",
+    "kategoria": "Som - Gazdaság",
+    "forras_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTQ3SzZ4dEctZFdhS0JmMENBTEY3RHF2Z1ZZU1hQVWxTOF8yenQ4NXhhOE41c0hUNEljdmRhMXNCenMwQnpaZlZKQTQtNFpaRDF5TWpHUEUzZENNLU5nTy1aRGpKUXB6RGcwZU1oOThoOWkwODJKaGx5UG9oZUw4ZERWc1hienhPSmc2cw?oc=5"
+  },
+  {
+    "id": 435,
+    "letrehozva": "2026-12-24T10:02:30.134114+00:00",
+    "cim": "Változás a hulladékszállítási menetrendben",
+    "osszefoglalo": "A Zánka Önkormányzata tájékoztatja a lakosokat, hogy az ünnepek alkalmából a hulladék elszállítása előre hozva történik, így az előzetesen meghirdetett napon nem történik szolgáltatás.",
+    "kategoria": "Zánka - Önkormányzat",
+    "forras_url": "https://zanka.hu#V%C3%A1ltoz%C3%A1s%20a%20hullad%C3%A9ksz%C3%A1ll%C3%ADt%C3%A1si%20menetrendb"
+  },
+  {
+    "id": 434,
+    "letrehozva": "2026-12-24T10:02:29.112542+00:00",
+    "cim": "Bursa Hungarica Ösztöndíjpályázat 2027. évi eredmények",
+    "osszefoglalo": "A Zánkai Önkormányzat tájékoztatja a lakosságot a Bursa Hungarica pályázat eredményeiről, amely segítheti a helyi fiatalok tanulmányait. A támogatás mértéke és a nyertesek nevei hamarosan elérhetőek lesznek a hivatalos weboldalon.",
+    "kategoria": "Zánka - Önkormányzat",
+    "forras_url": "https://zanka.hu/bursa-hungarica-osztondijpalyazat-2027-evi-palyazat-eredmenyeinek-kozzetetele-14773/"
+  },
+  {
+    "id": 433,
+    "letrehozva": "2026-12-24T10:02:15.796496+00:00",
+    "cim": "Posta ünnepi nyitvatartás",
+    "osszefoglalo": "Szántód postája a decemberi ünnepek alatt átmeneti nyitvatartási idővel működik. Fontos, hogy a lakosok figyeljenek a módosított időpontokra.",
+    "kategoria": "Szántód - Önkormányzat",
+    "forras_url": "https://szantod.hu/2026/12/15/posta-unnepi-nyitvatartas/"
+  },
+  {
+    "id": 432,
+    "letrehozva": "2026-12-24T10:02:14.769343+00:00",
+    "cim": "Igazgatási szünet decemberben",
+    "osszefoglalo": "A szántódi önkormányzat értesíti a lakosságot, hogy 2026. december 18-án igazgatási szünetet tart. Kérjük, hogy ügyeiket ennek figyelembevételével intézzék.",
+    "kategoria": "Szántód - Önkormányzat",
+    "forras_url": "https://szantod.hu/2026/12/18/igazgatasi-szunet-2/"
+  },
+  {
+    "id": 431,
+    "letrehozva": "2026-12-24T10:02:02.850905+00:00",
+    "cim": "Kocsonya és Töpörtyű Fesztivál Balatongyörökön",
+    "osszefoglalo": "A Balatongyöröki falu ünnepe várja a gasztronómák és szórakozni vágyók sokaságát a hónap elején. A fesztivál célja a helyi hagyományok ápolása és a közösségi élmény megteremtése.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://balatongyorok.hu/programok/a-masodik-elso-balatongyoroki-kocsonya-es-toportyu-fesztival/"
+  },
+  {
+    "id": 430,
+    "letrehozva": "2026-12-24T10:02:01.970228+00:00",
+    "cim": "Újévi programok Balatongyörökön",
+    "osszefoglalo": "Az új évet pezsgős sétával indíthatják el a helyiek és vendégek Balatongyörökön. A rendezvény célja a közösségi összetartozás erősítése, és szórakoztató programokkal várják az érdeklődőket.",
+    "kategoria": "Balatongyörök - Önkormányzat",
+    "forras_url": "https://balatongyorok.hu#%C3%9Aj%C3%A9vi%20programok%20Balatongy%C3%B6r%C3%B6k%C3%B6n"
+  },
+  {
+    "id": 429,
+    "letrehozva": "2026-12-24T10:01:49.470591+00:00",
+    "cim": "Behajtási Engedély Kérelem 2026. Június 15-től",
+    "osszefoglalo": "A Balatonőszöd Önkormányzat értesíti a lakosságot, hogy június 15-től elérhetővé válik a behajtási engedély iránti kérelem új formanyomtatványa. Kérjük, hogy a kérelmeket ennek megfelelően nyújtsák be.",
+    "kategoria": "Balatonőszöd - Önkormányzat",
+    "forras_url": "https://balatonoszod.hu/index.php/dokumentumtar/hirdetmenyek/behajtasi-engedely-kerelem"
+  },
+  {
+    "id": 428,
+    "letrehozva": "2026-12-24T10:01:32.617147+00:00",
+    "cim": "Bursa Hungarica Pályázati Kiírás",
+    "osszefoglalo": "A pályázat célja a hátrányos helyzetű fiatalok támogatása a felsőoktatásban. A jelentkezési határidők és a pályázati feltételek részletei a helyi önkormányzat honlapján találhatóak.",
+    "kategoria": "Nemesbük - Önkormányzat",
+    "forras_url": "https://nemesbuk.hu/hu/hirdetmenyek/2027-evi-bursa-hungarica-palyazati-kiiras/"
+  },
+  {
+    "id": 427,
+    "letrehozva": "2026-12-24T10:01:31.489708+00:00",
+    "cim": "Régi Személyigazolványok Kivonása",
+    "osszefoglalo": "A régi könyvecske formátumú igazolványok 2026. augusztus 3. után érvényüket vesztik. Az új, chippel ellátott igazolványt térítésmentesen igényelhetik a kormányablakokban.",
+    "kategoria": "Nemesbük - Önkormányzat",
+    "forras_url": "https://nemesbuk.hu#R%C3%A9gi%20Szem%C3%A9lyigazolv%C3%A1nyok%20Kivon%C3%A1sa"
+  },
+  {
+    "id": 426,
+    "letrehozva": "2026-12-24T10:01:17.762127+00:00",
+    "cim": "Ügyfélfogadási rend változás",
+    "osszefoglalo": "A Somogybabodi Önkormányzat tájékoztatja a lakosságot, hogy a jövő héttől módosul az ügyfélfogadási idő.",
+    "kategoria": "Somogybabod - Önkormányzat",
+    "forras_url": "https://somogybabod.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20rend%20v%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 425,
+    "letrehozva": "2026-12-24T10:01:16.707918+00:00",
+    "cim": "Helyi rendezvény a községházán",
+    "osszefoglalo": "Az önkormányzat a közeljövőben várja a helyi lakosokat egy közösségi rendezvényre, ahol bemutatkoznak a helyi kézművesek és ínycsiklandó ételek várják az érdeklődőket.",
+    "kategoria": "Somogybabod - Önkormányzat",
+    "forras_url": "https://somogybabod.hu#Helyi%20rendezv%C3%A9ny%20a%20k%C3%B6zs%C3%A9gh%C3%A1z%C3%A1n"
+  },
+  {
+    "id": 424,
+    "letrehozva": "2026-12-24T10:01:05.329615+00:00",
+    "cim": "Közmeghallgatás Kővágóörsön",
+    "osszefoglalo": "Az esemény célja, hogy a lakosság megismerje a település környezeti állapotáról és az önkormányzat munkájáról szóló beszámolót, valamint lehetőséget kapjanak a közérdekű kérdések és javaslatok megvitatására.",
+    "kategoria": "Kővágóörs - Önkormányzat",
+    "forras_url": "https://kovagoors.hu#K%C3%B6zmeghallgat%C3%A1s%20K%C5%91v%C3%A1g%C3%B3%C3%B6rs%C3%B6n"
+  },
+  {
+    "id": 423,
+    "letrehozva": "2026-12-24T10:01:04.253237+00:00",
+    "cim": "Igazgatási szünet a Kővágóörsi Közös Önkormányzat Hivatalában",
+    "osszefoglalo": "Az igazgatási szünet ideje alatt halaszthatatlan anyakönyvi feladatokat ügyeletes munkarendben látják el. Fontos, hogy a szünet nem befolyásolja folyamatban lévő eljárások határidejét.",
+    "kategoria": "Kővágóörs - Önkormányzat",
+    "forras_url": "https://kovagoors.hu#Igazgat%C3%A1si%20sz%C3%BCnet%20a%20K%C5%91v%C3%A1g%C3%B3%C3%B6rsi%20K%C3%B6z%C3%B6s%20%C3%96nk"
+  },
+  {
+    "id": 422,
+    "letrehozva": "2026-12-24T10:00:52.216926+00:00",
+    "cim": "Új ügyfélfogadási rend Vöröstón",
+    "osszefoglalo": "A Vöröstói Önkormányzat friss ügyfélfogadási rendje értelmében a lakosok kedden és csütörtökön 8:00-16:00 között intézhetik ügyeiket. Ez a változás a gördülékenyebb ügyintézés érdekében lépett érvénybe.",
+    "kategoria": "Vöröstó - Önkormányzat",
+    "forras_url": "https://vorosto.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20V%C3%B6r%C3%B6st%C3%B3n"
+  },
+  {
+    "id": 421,
+    "letrehozva": "2026-12-24T10:00:50.935148+00:00",
+    "cim": "Varázslatos Vöröstó: Értéknapok a Közösség Szolgálatában",
+    "osszefoglalo": "A Vöröstó önkormányzata meghívja az érdeklődőket a \"Varázslatos Vöröstó\" eseményre, amely 2026. április 18-19. között kerül megrendezésre a Faluházban. A program célja a helyi hagyományok és szokások bemutatása, a közösség összekovácsolása.",
+    "kategoria": "Vöröstó - Önkormányzat",
+    "forras_url": "https://vorosto.hu#Var%C3%A1zslatos%20V%C3%B6r%C3%B6st%C3%B3%3A%20%C3%89rt%C3%A9knapok%20a%20K%C3%B6z%C3%B6ss"
+  },
+  {
+    "id": 420,
+    "letrehozva": "2026-12-24T10:00:37.216159+00:00",
+    "cim": "Ügyfélfogadás időpontok megváltozása",
+    "osszefoglalo": "Az új ügyfélfogadási rend célja, hogy gördülékenyebb és gyorsabb szolgáltatást nyújthassanak a lakóknak. Kérjük, hogy az új időpontok szerint érkezzenek a kérdéseikkel.",
+    "kategoria": "Balatonszőlős - Önkormányzat",
+    "forras_url": "https://balatonszolos.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20id%C5%91pontok%20megv%C3%A1ltoz%C3%A1sa"
+  },
+  {
+    "id": 419,
+    "letrehozva": "2026-12-24T10:00:35.750796+00:00",
+    "cim": "Helyi Rendezvény: Szőlőszüret a Balatonnál",
+    "osszefoglalo": "A rendezvény célja, hogy bemutassa a helyi borászatok munkáját és erősítse a közösségi összefogást. A látogatók megkóstolhatják a helyi borokat, részt vehetnek a szüretelésben, valamint különböző gasztronómiai élményeket is átélhetnek.",
+    "kategoria": "Balatonszőlős - Önkormányzat",
+    "forras_url": "https://balatonszolos.hu#Helyi%20Rendezv%C3%A9ny%3A%20Sz%C5%91l%C5%91sz%C3%BCret%20a%20Balatonn"
+  },
+  {
+    "id": 418,
+    "letrehozva": "2026-12-24T10:00:18.853559+00:00",
+    "cim": "Adventi Ünnepségsorozat Polgárdon",
+    "osszefoglalo": "A rendezvény során különféle kulturális programok, vásári események és közösségi programok várják az érdeklődőket, a közösség aktiválásáért.",
+    "kategoria": "Polgárdi - Önkormányzat",
+    "forras_url": "https://polgardi.hu/node/292"
+  },
+  {
+    "id": 417,
+    "letrehozva": "2026-12-24T10:00:17.664335+00:00",
+    "cim": "Téli szünet a polgármesteri hivatalban",
+    "osszefoglalo": "A hivatal a téli ünnepek alatt nem üzemel, így az ügyintézést kérjük ezek után tervezni. Mindenkinek kellemes ünnepeket kívánunk!",
+    "kategoria": "Polgárdi - Önkormányzat",
+    "forras_url": "https://polgardi.hu/node/293"
+  },
+  {
+    "id": 416,
+    "letrehozva": "2026-12-24T10:00:00.467156+00:00",
+    "cim": "Helyi Építési Szabályzat módosításának bejelentése",
+    "osszefoglalo": "A módosítás célja a vízellátás és szennyvízelvezetés reális megoldásának keresése, amely elősegíti a kisebb szálláshelyek kialakítását.",
+    "kategoria": "Zalacsány - Önkormányzat",
+    "forras_url": "https://zalacsany.hu#Helyi%20%C3%89p%C3%ADt%C3%A9si%20Szab%C3%A1lyzat%20m%C3%B3dos%C3%ADt%C3%A1s%C3%A1nak%20b"
+  },
+  {
+    "id": 415,
+    "letrehozva": "2026-12-24T09:59:59.230304+00:00",
+    "cim": "Zalacsány új közösségi tér fejlesztésének bejelentése",
+    "osszefoglalo": "A támogatásnak köszönhetően a Zalacsány 21 hrsz.-on található közösségi tér környezettudatos elemekkel gazdagodik, mint például egy közösségi kemence és több árusító pavilon.",
+    "kategoria": "Zalacsány - Önkormányzat",
+    "forras_url": "https://zalacsany.hu#Zalacs%C3%A1ny%20%C3%BAj%20k%C3%B6z%C3%B6ss%C3%A9gi%20t%C3%A9r%20fejleszt%C3%A9s%C3%A9ne"
+  },
+  {
+    "id": 414,
+    "letrehozva": "2026-12-24T09:59:43.904605+00:00",
+    "cim": "Ügyfélfogadási rend módosítása!",
+    "osszefoglalo": "A helyi önkormányzat tájékoztatja a lakosságot, hogy az ügyfélfogadási rend az ünnepek közeledtével megváltozik.",
+    "kategoria": "Szentkirályszabadja - Önkormányzat",
+    "forras_url": "https://szentkiralyszabadja.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20rend%20m%C3%B3dos%C3%ADt%C3%A1sa%21"
+  },
+  {
+    "id": 413,
+    "letrehozva": "2026-12-24T09:59:42.719297+00:00",
+    "cim": "Új játszótér avatása Szentkirályszabadján",
+    "osszefoglalo": "Az új játszótér különböző korosztályok számára kínál szórakozási lehetőségeket, és a helyi közösség összefogásával valósult meg.",
+    "kategoria": "Szentkirályszabadja - Önkormányzat",
+    "forras_url": "https://szentkiralyszabadja.hu#%C3%9Aj%20j%C3%A1tsz%C3%B3t%C3%A9r%20avat%C3%A1sa%20Szentkir%C3%A1lyszabadj%C3%A1"
+  },
+  {
+    "id": 412,
+    "letrehozva": "2026-12-24T09:59:33.747044+00:00",
+    "cim": "Karácsonyi üdvözlet és ünnepi programok 2026",
+    "osszefoglalo": "Az önkormányzat eseményeket szervez a karácsonyi ünnepkörhöz kapcsolódóan, beleértve a közösségi találkozókat és ünnepi rendezvényeket. Minden lakost szeretettel várnak!",
+    "kategoria": "Kőröshegy - Önkormányzat",
+    "forras_url": "https://koroshegy.hu/karacsonyi-udvozlet-2/"
+  },
+  {
+    "id": 411,
+    "letrehozva": "2026-12-24T09:59:32.582749+00:00",
+    "cim": "Ingyenes padlásfödém-szigetelés a lakosság számára",
+    "osszefoglalo": "Az önkormányzat értesíti a lakókat, hogy ingyenes padlásfödém-szigetelés érhető el a településen. A részletekért és a jelentkezéshez szükséges űrlap letöltéséhez látogassanak el az önkormányzati weboldalra.",
+    "kategoria": "Kőröshegy - Önkormányzat",
+    "forras_url": "https://koroshegy.hu/ingyenes-padlasfodem-szigeteles-a-lakossag-szamara/"
+  },
+  {
+    "id": 410,
+    "letrehozva": "2026-12-24T09:59:19.104993+00:00",
+    "cim": "Pályázati lehetőségek helyi vállalkozások számára",
+    "osszefoglalo": "A cél a település gazdasági fejlődésének ösztönzése és a helyi vállalkozások támogatása. Az érdeklődők részletes információkat kaphatnak az önkormányzati hivatalban.",
+    "kategoria": "Paloznak - Önkormányzat",
+    "forras_url": "https://paloznak.hu#P%C3%A1ly%C3%A1zati%20lehet%C5%91s%C3%A9gek%20helyi%20v%C3%A1llalkoz%C3%A1so"
+  },
+  {
+    "id": 409,
+    "letrehozva": "2026-12-24T09:59:17.016835+00:00",
+    "cim": "Új közösségi programok Paloznakon",
+    "osszefoglalo": "Az önkormányzat célja, hogy a helyi közösség aktív részvételét támogassa a rendezvényeken. Ezek a programok célzottan a fiatalokat, családokat és az idősebb generációt szólítják meg.",
+    "kategoria": "Paloznak - Önkormányzat",
+    "forras_url": "https://paloznak.hu#%C3%9Aj%20k%C3%B6z%C3%B6ss%C3%A9gi%20programok%20Paloznakon"
+  },
+  {
+    "id": 408,
+    "letrehozva": "2026-12-24T09:59:06.917146+00:00",
+    "cim": "Új ügyfélfogadási rend lép életbe",
+    "osszefoglalo": "A megújult ügyfélfogadási rend értelmében hétfőtől péntekig 8:00-16:00 között várják az ügyfeleket az önkormányzat hivatalában. A változtatás elsődleges célja a gördülékeny ügyintézés elősegítése.",
+    "kategoria": "Cserszegtomaj - Önkormányzat",
+    "forras_url": "https://cserszegtomaj.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20l%C3%A9p%20%C3%A9letbe"
+  },
+  {
+    "id": 407,
+    "letrehozva": "2026-12-24T09:59:05.635962+00:00",
+    "cim": "Cserszegtomaj Fall Fesztivál",
+    "osszefoglalo": "Október 14-én, szombaton várja a látogatókat a Cserszegtomaji Fall Fesztivál, mely a helyi közösség összefogásával valósul meg. Programok, gasztronómiai különlegességek és szórakoztató műsorok színesítik a rendezvényt!",
+    "kategoria": "Cserszegtomaj - Önkormányzat",
+    "forras_url": "https://cserszegtomaj.hu#Cserszegtomaj%20Fall%20Fesztiv%C3%A1l"
+  },
+  {
     "id": 406,
     "letrehozva": "2026-12-24T09:47:47.988481+00:00",
     "cim": "Ősi Közösségi Ház: Egyedülálló Nagykorúvá Válási Ünnepség",
