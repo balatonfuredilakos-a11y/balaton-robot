@@ -4,7 +4,9 @@ on:
   schedule:
     - cron: '0 */3 * * *' # Minden 3. órában elindul
   workflow_dispatch: # Kézi indítás gomb engedélyezése
-
+concurrency:
+  group: balaton-robot
+  cancel-in-progress: false
 permissions:
   contents: write
 
