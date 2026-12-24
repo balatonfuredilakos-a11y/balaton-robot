@@ -6,6 +6,7 @@ import json
 import time
 from openai import OpenAI
 from supabase import create_client
+from szabvany import Szabvanyosito
 
 OPENAI_API_KEY = os.environ["OPENAI_API_KEY"]
 SUPABASE_URL = os.environ["SUPABASE_URL"]
@@ -13,6 +14,7 @@ SUPABASE_KEY = os.environ["SUPABASE_KEY"]
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
+szabvany = Szabvanyosito(supabase)
 
 BALATON_KULCSSZAVAK = [
     "balaton", "füred", "siófok", "keszthely", "tihany", "badacsony", 
@@ -61,7 +63,11 @@ def programok_kinyerese_ai(forras_nev, url, telepules_alap, szoveg, gyerek_fokus
           "datum": "Dátum és időpont (ha nincs pontos vagy állandó helyszín, írd: Állandó / Aktuális)",
           "telepules": "Település neve (pl. Balatonfüred)",
           "kategoria": "Válassz egyet: Gyerekprogram, Koncert, Fesztivál, Gasztronómia, Családi, Kultúra, Sport, Túra, Egyéb",
-          "leiras": "Rövid, 1-2 mondatos kedvcsináló összefoglaló magyarul."
+          "leiras": "Rövid, 1-2 mondatos kedvcsináló összefoglaló magyarul.",
+          "kezdes": "Kezdés ISO formátumban, pl. 2026-12-24T18:00:00+01:00, ha nem ismert: null",
+          "vege": "Befejezés ISO formátumban, ha nem ismert: null",
+          "helyszin": "Pontos helyszín, ha ismert, különben üres",
+          "szervezo": "Szervező, ha ismert, különben üres"
         }}
       ]
     }}
@@ -127,9 +133,26 @@ def excel_feldolgozasa(fajlnev, gyerek_fokusz=False):
                 }
                 try:
                     supabase.table("programok").upsert(adat, on_conflict="forras_url").execute()
+                    eredmeny = szabvany.mentes(
+                        tipus="program",
+                        cim=prog["cim"],
+                        osszefoglalo=prog["leiras"],
+                        kategoria_szoveg=kategoria,
+                        telepules_nevek=[adat["telepules"]],
+                        forras_url=url,
+                        forras_nev=nev or url,
+                        forras_tipus="programforras",
+                        esemeny_kezdes=prog.get("kezdes"),
+                        esemeny_vege=prog.get("vege"),
+                        helyszin=prog.get("helyszin") or None,
+                        szervezo=prog.get("szervezo") or None,
+                        nyers={"regi_datum": prog["datum"], "regi_kategoria": kategoria},
+                        automatikus_kozzetetes=False,
+                    )
+                    print(f"   [PROGRAM] {prog['cim']} | szabványos: {eredmeny.get('allapot')}")
                     osszes_uj += 1
-                except Exception:
-                    pass
+                except Exception as e:
+                    print(f"   [HIBA] Program mentése sikertelen: {prog.get('cim')} | {e}")
             time.sleep(0.4)
     return osszes_uj
 
