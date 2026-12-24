@@ -1,5 +1,165 @@
 [
   {
+    "id": 301,
+    "letrehozva": "2026-12-24T06:51:07.874852+00:00",
+    "cim": "Ügyfélfogadási időpont változás",
+    "osszefoglalo": "A lakosság tájékoztatása érdekében az ügyfélfogadás ideje új időpontokra módosul.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91pont%20v%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 300,
+    "letrehozva": "2026-12-24T06:51:06.472409+00:00",
+    "cim": "Téli rendezvények Zamárdiban",
+    "osszefoglalo": "Az önkormányzat téli rendezvénysorozatot indít, amelyben különböző kulturális és szabadidős programok várják a lakosságot.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#T%C3%A9li%20rendezv%C3%A9nyek%20Zam%C3%A1rdiban"
+  },
+  {
+    "id": 299,
+    "letrehozva": "2026-12-24T06:50:59.114285+00:00",
+    "cim": "Karácsonyi Vásár 2023",
+    "osszefoglalo": "A vásár programjaira mindenkit szeretettel várnak.",
+    "kategoria": "Balatonalmádi - Önkormányzat",
+    "forras_url": "https://balatonalmadi.hu#Kar%C3%A1csonyi%20V%C3%A1s%C3%A1r%202023"
+  },
+  {
+    "id": 298,
+    "letrehozva": "2026-12-24T06:50:56.011315+00:00",
+    "cim": "Téliesítés a középületeken",
+    "osszefoglalo": "A középületek felkészítése a téli hónapokra elkezdődött.",
+    "kategoria": "Balatonalmádi - Önkormányzat",
+    "forras_url": "https://balatonalmadi.hu#T%C3%A9lies%C3%ADt%C3%A9s%20a%20k%C3%B6z%C3%A9p%C3%BCleteken"
+  },
+  {
+    "id": 297,
+    "letrehozva": "2026-12-24T06:50:44.617338+00:00",
+    "cim": "Szilveszteri csobbanás Keszthelyen",
+    "osszefoglalo": "Csobbanj egyet a városi strandon az új év beköszöntében!",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Szilveszteri%20csobban%C3%A1s%20Keszthelyen"
+  },
+  {
+    "id": 296,
+    "letrehozva": "2026-12-24T06:50:41.925298+00:00",
+    "cim": "Advent és karácsony 2026 Keszthelyen",
+    "osszefoglalo": "Adventi vásár, fénypark és ünnepi koncertek várják az érdeklődőket.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Advent%20%C3%A9s%20kar%C3%A1csony%202026%20Keszthelyen"
+  },
+  {
+    "id": 295,
+    "letrehozva": "2026-12-24T06:50:33.996213+00:00",
+    "cim": "Idősek karácsonya 2026.",
+    "osszefoglalo": "Az esemény keretében az idősebb lakosokat Ferenczy Gábor alpolgármester köszöntötte.",
+    "kategoria": "Alsóörs - Önkormányzat",
+    "forras_url": "https://alsoors.hu#Id%C5%91sek%20kar%C3%A1csonya%202026."
+  },
+  {
+    "id": 294,
+    "letrehozva": "2026-12-24T06:50:31.363608+00:00",
+    "cim": "Négy napos szilveszteri fesztivál Siófokon: Karthago, Edda és Guns N’ Roses várja a bulizni vágyókat",
+    "osszefoglalo": "Siófok tradicionális szilveszteri bulijára készül, amely négy napon keresztül gazdag zenei kínálattal várja az érdeklődőket. A programban neves magyar zenekarok mellett a Guns N' Roses is színpadra lép.",
+    "kategoria": "Siófok - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHpKdHB1R0pkRzZIZUg0b2NZMGdwYktIWGhWZUlLbE54N1JFS1RQNlR3bUJsYTVPM3VuTkZmMW5VdVNmUmlqUUxfbWxXanpRa0ZVZXRESFlCSER5cmR6VjJUaVIycGs4V3VuQm0zOUJ2b01XWWhvYktsUDZYWlVtQnoyZlFDdDNaVmd5YTQ3Vlhsb2hUTmk1bkpKS1pIUWFtQmxMSS15YTVuTEnSAbABQVVfeXFMTzhYS0JDakozUXZMSnFuTkpaX0dvd1dZV3BDQ3l5RndjR2RQT3BvaHBfcTBHTGlWbXJxOHdoSzBUMkFHblNCUFJNUHpJV25RZHN4RGtFUS1RRjFaZ3JoUXRQazhKWVlId1NaUWc5UDdDRjJXdTF3U3F3ZXk3S2szTXRyX19PWVZ2eU1QaFk4VnBwVjEtR1F3TENXQlVEbndRTE9oZnlURHcwU2ZyaWZCc2I?oc=5"
+  },
+  {
+    "id": 293,
+    "letrehozva": "2026-12-24T06:50:08.58754+00:00",
+    "cim": "Tűzeset Keszthelyen: Centrifuga gyulladt ki egy lakóházban, tűzoltói figyelmeztetés a biztonság érdekében",
+    "osszefoglalo": "Egy lakóházban, Keszthely városában, tűz keletkezett, amit egy centrifuga okozott. A tűzoltók figyelmeztetést tettek közzé, hogy az ünnepek előtt fokozottan ügyeljünk a tűzmegelőzésre.",
+    "kategoria": "Keszthely - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkxwc3dfTEQzMlY4dFNPRVlhUUkwWk1RR2ZacERNNnNPY1VHMDY3VVFaTEsyNGFyeDhMSkIwTGhRN0ZXWDlyTmpZSmZGS1EtcERfWnFxcXVTeER4YXhpc0xKcG1FV2ZIdXh2YXoydlhKUlNNU2Q5akd1TVpRcm43M0ZKVjNlSmhhX2hEaG1YT2I4YjctM0tSbW1mNmstM0ltR18zQjh1WF92enJDM2pPX3ZkUzIyZzVwc1HSAb8BQVVfeXFMTjlJWC02MUR6R0ZxZ1B0RGVKUXdKUzdXWGd0aE41Z1Uxa0VZVklNOHRXYXhuRjlMRmRlTkpSYUx0RTJXWDdvM012c0lqdDhUamp1SUFHZERPY1M2d3MtU3ZXWWxnR2NZMV96dVpudUlQOTNraVZTcXVWU1FOcGVsZXM1OGhyUkd2ZmlsYVZ2R3pqamlzNUQ4MVdYS2J4RlJWOVhGNzZ0ZFNtNWNFMnBaeTFiejgybmJ1ckphMWdRaG8?oc=5"
+  },
+  {
+    "id": 292,
+    "letrehozva": "2026-12-24T06:50:06.429846+00:00",
+    "cim": "Pályázati lehetőség helyi vállalkozóknak",
+    "osszefoglalo": "Siófok Önkormányzata pályázatot hirdet helyi vállalkozások támogatására, amely segíthet fejleszteni szolgáltatásaikat.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#P%C3%A1ly%C3%A1zati%20lehet%C5%91s%C3%A9g%20helyi%20v%C3%A1llalkoz%C3%B3knak"
+  },
+  {
+    "id": 291,
+    "letrehozva": "2026-12-24T06:50:04.578862+00:00",
+    "cim": "Siófoki Családi Nap",
+    "osszefoglalo": "A város egy különleges programot szervez, ahol számos családi program és szórakozási lehetőség várja a látogatókat.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#Si%C3%B3foki%20Csal%C3%A1di%20Nap"
+  },
+  {
+    "id": 290,
+    "letrehozva": "2026-12-24T06:49:50.832561+00:00",
+    "cim": "Ügyfélfogadás változások",
+    "osszefoglalo": "A községi ügyfélfogadás időpontjai megváltoztak, kérjük, figyeljen a módosításokra!",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20v%C3%A1ltoz%C3%A1sok"
+  },
+  {
+    "id": 289,
+    "letrehozva": "2026-12-24T06:49:48.48276+00:00",
+    "cim": "Közmeghallgatás a Csopaki Fejlesztési Tervről",
+    "osszefoglalo": "Az önkormányzat közmeghallgatást tart a Csopaki Fejlesztési Tervről, ahol az érdeklődők részletes tájékoztatást kaphatnak a jövőbeni projektekről és tervekről.",
+    "kategoria": "Csopak - Önkormányzat",
+    "forras_url": "https://csopak.hu#K%C3%B6zmeghallgat%C3%A1s%20a%20Csopaki%20Fejleszt%C3%A9si%20Te"
+  },
+  {
+    "id": 288,
+    "letrehozva": "2026-12-24T06:49:41.95717+00:00",
+    "cim": "Szigligeti Fesztivál 2023",
+    "osszefoglalo": "A fesztivál időpontja: 2023. augusztus 12-13. Színes programokkal és koncertekkel várjuk a látogatókat.",
+    "kategoria": "Szigliget - Önkormányzat",
+    "forras_url": "https://szigliget.hu#Szigligeti%20Fesztiv%C3%A1l%202023"
+  },
+  {
+    "id": 287,
+    "letrehozva": "2026-12-24T06:49:31.804018+00:00",
+    "cim": "Keszthely strandjai ismét a Balaton legjobbjai között",
+    "osszefoglalo": "A város strandjait a nyári szezon végén értékelték, és az idei év során újabb fejlesztések is várhatóak a látogatói élmény fokozására.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Keszthely%20strandjai%20ism%C3%A9t%20a%20Balaton%20legj"
+  },
+  {
+    "id": 286,
+    "letrehozva": "2026-12-24T06:49:29.237569+00:00",
+    "cim": "Advent és tél Keszthelyen",
+    "osszefoglalo": "Keszthelyen különleges eseményekkel készül az adventi időszakra, melyek középpontjában a Fő téren megrendezésre kerülő adventi vásár áll. A programok között ünnepi koncertek és esti séták is szerepelnek a Balaton-parton.",
+    "kategoria": "Keszthely - Önkormányzat",
+    "forras_url": "https://keszthely.hu#Advent%20%C3%A9s%20t%C3%A9l%20Keszthelyen"
+  },
+  {
+    "id": 285,
+    "letrehozva": "2026-12-24T06:49:16.732392+00:00",
+    "cim": "Változások a Helyi Rendezvényprogramban",
+    "osszefoglalo": "A nyári programkínálat bővült, több új esemény található a naptárban.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#V%C3%A1ltoz%C3%A1sok%20a%20Helyi%20Rendezv%C3%A9nyprogramban"
+  },
+  {
+    "id": 284,
+    "letrehozva": "2026-12-24T06:49:12.744209+00:00",
+    "cim": "Zamárdi Önkormányzatának Ügyfélfogadási Rendje Frissült",
+    "osszefoglalo": "Frissítettük a Zamárdi Önkormányzat ügyfélfogadási rendjét. Kérjük, figyelmesen olvassák el az új időpontokat.",
+    "kategoria": "Zamárdi - Önkormányzat",
+    "forras_url": "https://zamardi.hu#Zam%C3%A1rdi%20%C3%96nkorm%C3%A1nyzat%C3%A1nak%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20"
+  },
+  {
+    "id": 283,
+    "letrehozva": "2026-12-24T06:48:31.85485+00:00",
+    "cim": "Civilbarát Önkormányzat Díj",
+    "osszefoglalo": "A helyi civil szervezetek támogatásáért és a közösségi élet erősítéséért kapott elismerést az önkormányzat.",
+    "kategoria": "Vonyarcvashegy - Önkormányzat",
+    "forras_url": "https://vonyarcvashegy.hu#Civilbar%C3%A1t%20%C3%96nkorm%C3%A1nyzat%20D%C3%ADj"
+  },
+  {
+    "id": 282,
+    "letrehozva": "2026-12-24T06:48:26.911077+00:00",
+    "cim": "Vonyarcvashegyen elektromos kisteherautó beszerzése",
+    "osszefoglalo": "A projektet a Vidék- és Településfejlesztési Minisztérium és a Balaton Fejlesztési Tanács támogatta, a cél a környezetbarát közlekedés fejlesztése.",
+    "kategoria": "Vonyarcvashegy - Önkormányzat",
+    "forras_url": "https://vonyarcvashegy.hu#Vonyarcvashegyen%20elektromos%20kisteheraut%C3%B3"
+  },
+  {
     "id": 281,
     "letrehozva": "2026-12-24T05:47:37.051083+00:00",
     "cim": "Szenteste Keszthelyen: Rajzfilm és Pásztorjáték a Várakozás Szellemében",
