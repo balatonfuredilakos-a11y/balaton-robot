@@ -1,5 +1,397 @@
 [
   {
+    "id": 823,
+    "letrehozva": "2026-12-25T19:00:26.145175+00:00",
+    "cim": "Vezető hidegfront érkezik hétvégén Fonyódra",
+    "osszefoglalo": "Fonyódon a hétvégén fagyos időjárásra készülhetnek a lakosok, a csípős szél tovább fokozza a hideg érzetet. A Balaton déli partján az alacsonyabb hőmérsékletek mellett a szél is meghatározó tényező lesz.",
+    "kategoria": "Fonyód - Időjárás",
+    "forras_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODdQUXdHakl3WDJRSXE1QTJMemN6N29mdlVCVzhUenZXZmJ3UU54TlBlQVEzVGtaWk9QZVItNTgyeU9ZaVVPT19NbEk0b21HcnNSR3NXU1oxTWNDaFdkTlFTWktrUE04SzlESDZ6X0o3Q3ZyZ2NPdTd3Zm4wYTJlMWk3NmdLMmF3Y1B2YjVldmFDX0dHTG1jTdIBngFBVV95cUxPN2prM29UTF9UQlRNYTNLR3VuVHNkaGNwMUhydzJrRVdOT1R0UjllOXR6dzNaSUR5THE3bVBlRXE5YjZJaUQ5ZmRENmpJYk5sRXVsNHpZazB2eDZ2c0hDem5iYmJzSXV5WGszVFdfbFp3V1QxbGRoY2ZSeE93a0MydVlVNEpQQVdpZjVnSWhDdHlKRVQ3RUN5Xy02a2E3UQ?oc=5"
+  },
+  {
+    "id": 822,
+    "letrehozva": "2026-12-25T19:00:01.972057+00:00",
+    "cim": "Közmeghallgatás meghívója",
+    "osszefoglalo": "A közmeghallgatásra 2026. november 30-án kerül sor a Faluházban. Tisztelettel várják a lakosokat, hogy megismerjék véleményüket helyi ügyekben.",
+    "kategoria": "Tagyon - Önkormányzat",
+    "forras_url": "https://tagyon.hu#K%C3%B6zmeghallgat%C3%A1s%20megh%C3%ADv%C3%B3ja"
+  },
+  {
+    "id": 821,
+    "letrehozva": "2026-12-25T18:59:50.935781+00:00",
+    "cim": "Karácsonyi Rendezvények Szereplői és Programjai Pétfürdőn",
+    "osszefoglalo": "Pénteken, december 30-án adventi fények kíséretében ünnepelhetnek a helyiek. Különféle programok, mint gyerekfoglalkoztató és zenés műsorok szórakoztatják az érkezőket.",
+    "kategoria": "Pétfürdő - Önkormányzat",
+    "forras_url": "https://petfurdo.hu#Kar%C3%A1csonyi%20Rendezv%C3%A9nyek%20Szerepl%C5%91i%20%C3%A9s%20Pro"
+  },
+  {
+    "id": 820,
+    "letrehozva": "2026-12-25T18:59:49.925632+00:00",
+    "cim": "Közelgő Ügyfélfogadási Időpontok Pétfürdőn",
+    "osszefoglalo": "Az ügyfélfogadás december 28-án és 30-án lesz a megszokott helyen. Kérjük, hogy időpontot foglaljanak az érkezés előtt.",
+    "kategoria": "Pétfürdő - Önkormányzat",
+    "forras_url": "https://petfurdo.hu#K%C3%B6zelg%C5%91%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91pontok%20P%C3%A9tf%C3%BCrd"
+  },
+  {
+    "id": 819,
+    "letrehozva": "2026-12-25T18:59:40.434288+00:00",
+    "cim": "Új programok a Som Községben",
+    "osszefoglalo": "A településen számos izgalmas program várja a lakosokat, hogy közösségi élményt nyújtson. Az események során a hagyományokat szeretnék ápolni és a közösségi összetartást erősíteni.",
+    "kategoria": "Som - Önkormányzat",
+    "forras_url": "https://som.hu#%C3%9Aj%20programok%20a%20Som%20K%C3%B6zs%C3%A9gben"
+  },
+  {
+    "id": 818,
+    "letrehozva": "2026-12-25T18:59:39.426728+00:00",
+    "cim": "Közmeghallgatás a település jövőjéről",
+    "osszefoglalo": "A közmeghallgatás célja, hogy a lakosság véleményét figyelembe vehessék a település fejlődése érdekében. Minden érdeklődőt szeretettel várunk az eseményen.",
+    "kategoria": "Som - Önkormányzat",
+    "forras_url": "https://som.hu#K%C3%B6zmeghallgat%C3%A1s%20a%20telep%C3%BCl%C3%A9s%20j%C3%B6v%C5%91j%C3%A9r%C5%91l"
+  },
+  {
+    "id": 817,
+    "letrehozva": "2026-12-25T18:59:23.662973+00:00",
+    "cim": "Karácsonyi rendezvény Küngösön",
+    "osszefoglalo": "Az esemény helyszíne a főtér lesz, ahol ünnepi programok és közös gyertyagyújtás várja a résztvevőket.",
+    "kategoria": "Küngös - Önkormányzat",
+    "forras_url": "https://kungos.hu#Kar%C3%A1csonyi%20rendezv%C3%A9ny%20K%C3%BCng%C3%B6s%C3%B6n"
+  },
+  {
+    "id": 816,
+    "letrehozva": "2026-12-25T18:59:22.790433+00:00",
+    "cim": "Ügyfélfogadási rend változása az ünnepek alatt",
+    "osszefoglalo": "Az ügyfélfogadás december 26-án és 27-én szünetel, míg december 28-án és 29-én 9:00-12:00 között tart nyitva.",
+    "kategoria": "Küngös - Önkormányzat",
+    "forras_url": "https://kungos.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20rend%20v%C3%A1ltoz%C3%A1sa%20az%20%C3%BCnnepek"
+  },
+  {
+    "id": 815,
+    "letrehozva": "2026-12-25T18:58:59.231926+00:00",
+    "cim": "Újévi Köszöntő a Polgármestertől",
+    "osszefoglalo": "Az új esztendő minden lakos számára különleges üzeneteket hoz, és a polgármester külön köszöntéssel készül az ünneplésre.",
+    "kategoria": "Mindszentkálla - Önkormányzat",
+    "forras_url": "https://mindszentkalla.hu#%C3%9Aj%C3%A9vi%20K%C3%B6sz%C3%B6nt%C5%91%20a%20Polg%C3%A1rmestert%C5%91l"
+  },
+  {
+    "id": 814,
+    "letrehozva": "2026-12-25T18:58:58.373248+00:00",
+    "cim": "Karácsonyi Ünnepség Mindszentkállán",
+    "osszefoglalo": "A karácsonyi ünnepség idén is megrendezésre kerül Mindszentkállán. A program során karácsonyi dallamok, kézműves foglalkozások és forró italok várják a résztvevőket.",
+    "kategoria": "Mindszentkálla - Önkormányzat",
+    "forras_url": "https://mindszentkalla.hu#Kar%C3%A1csonyi%20%C3%9Cnneps%C3%A9g%20Mindszentk%C3%A1ll%C3%A1n"
+  },
+  {
+    "id": 813,
+    "letrehozva": "2026-12-25T18:58:47.074767+00:00",
+    "cim": "Határidők a helyi erdőtervezési eljárásban",
+    "osszefoglalo": "A Balatonfüredi Erdőtervezési Körzet tervezési eljárása a közeljövőben befejeződik, ezért fontos az összes érintett ügyfél figyelme.",
+    "kategoria": "Örvényes - Önkormányzat",
+    "forras_url": "https://orvenyes.hu#Hat%C3%A1rid%C5%91k%20a%20helyi%20erd%C5%91tervez%C3%A9si%20elj%C3%A1r%C3%A1sb"
+  },
+  {
+    "id": 812,
+    "letrehozva": "2026-12-25T18:58:46.764883+00:00",
+    "cim": "Új tájékoztatás érkezett az erdőtervezési eljárásokról",
+    "osszefoglalo": "Az Élő Környezetért Felelős Minisztérium befejezte a Balatonfüredi Erdőtervezési Körzet erdőtervezési eljárását. A határozatról és a térképi adatok elérhetőségéről fontos információk állnak rendelkezésre.",
+    "kategoria": "Örvényes - Önkormányzat",
+    "forras_url": "https://orvenyes.hu#%C3%9Aj%20t%C3%A1j%C3%A9koztat%C3%A1s%20%C3%A9rkezett%20az%20erd%C5%91tervez%C3%A9s"
+  },
+  {
+    "id": 811,
+    "letrehozva": "2026-12-25T18:58:34.764678+00:00",
+    "cim": "Kéményseprés időpontok frissítése",
+    "osszefoglalo": "Az önkormányzat felhívja a lakosság figyelmét a közelgő kéményseprési időpontokra, amelyek elengedhetetlenek a biztonságos használat érdekében.",
+    "kategoria": "Balatonszárszó - Önkormányzat",
+    "forras_url": "https://balatonszarszo.hu#K%C3%A9m%C3%A9nysepr%C3%A9s%20id%C5%91pontok%20friss%C3%ADt%C3%A9se"
+  },
+  {
+    "id": 810,
+    "letrehozva": "2026-12-25T18:58:33.288147+00:00",
+    "cim": "Új év végi programok Balatonszárszón",
+    "osszefoglalo": "Az önkormányzat különleges rendezvényeket szervez, hogy mindenki kellemesen tölthesse a szilveszteri időszakot.",
+    "kategoria": "Balatonszárszó - Önkormányzat",
+    "forras_url": "https://balatonszarszo.hu#%C3%9Aj%20%C3%A9v%20v%C3%A9gi%20programok%20Balatonsz%C3%A1rsz%C3%B3n"
+  },
+  {
+    "id": 809,
+    "letrehozva": "2026-12-25T18:58:21.906232+00:00",
+    "cim": "Helyi piaci napok: Értékes friss termények várnak!",
+    "osszefoglalo": "A helyi termelők összegyűlnek, hogy bemutassák portékáikat, és mindenki találhat magának friss és ízletes élelmiszereket.",
+    "kategoria": "Szentbékkálla - Önkormányzat",
+    "forras_url": "https://szentbekkalla.hu#Helyi%20piaci%20napok%3A%20%C3%89rt%C3%A9kes%20friss%20term%C3%A9ny"
+  },
+  {
+    "id": 808,
+    "letrehozva": "2026-12-25T18:58:20.779531+00:00",
+    "cim": "Káli Napok 2026 - Ünnepeld velünk a hagyományokat!",
+    "osszefoglalo": "Az eseménysorozat a helyi népi hagyományok megőrzését szolgálja, a hét végén különböző bemutatók, vásárok és szórakoztató programok várják a látogatókat.",
+    "kategoria": "Szentbékkálla - Önkormányzat",
+    "forras_url": "https://szentbekkalla.hu#K%C3%A1li%20Napok%202026%20-%20%C3%9Cnnepeld%20vel%C3%BCnk%20a%20hagy"
+  },
+  {
+    "id": 807,
+    "letrehozva": "2026-12-25T18:58:09.675862+00:00",
+    "cim": "Pályázati kiírás módosítása",
+    "osszefoglalo": "A Tapolca Környéki Önkormányzati Társulás Tanácsa ingatlanának értékesítésére vonatkozó pályázati kiírás módosult, a részletekről és a jelentkezési határidőről az önkormányzat honlapján tájékozódhat.",
+    "kategoria": "Kapolcs - Önkormányzat",
+    "forras_url": "https://www.kapolcs-onkormanyzat.hu/2026/palyazati-kiiras-a-tapolca-kornyeki-onkormanyzati-tarsulas-tanacsa-tulajdonat-kepezo-ingatlan-ertekesitesere-modositas/"
+  },
+  {
+    "id": 806,
+    "letrehozva": "2026-12-25T18:57:55.806268+00:00",
+    "cim": "Ügyfélfogadási Időpontok",
+    "osszefoglalo": "A következő hetekben az önkormányzati ügyfélfogadás rendje módosul, érdemes előre tájékozódni!",
+    "kategoria": "Eplény - Önkormányzat",
+    "forras_url": "https://epleny.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91pontok"
+  },
+  {
+    "id": 805,
+    "letrehozva": "2026-12-25T18:57:54.695439+00:00",
+    "cim": "Karácsonyi Vásár Eplényben",
+    "osszefoglalo": "A vásár december 28-án kerül megrendezésre. Színes programok, kézműves termékek és helyi ízek várják a látogatókat.",
+    "kategoria": "Eplény - Önkormányzat",
+    "forras_url": "https://epleny.hu#Kar%C3%A1csonyi%20V%C3%A1s%C3%A1r%20Epl%C3%A9nyben"
+  },
+  {
+    "id": 804,
+    "letrehozva": "2026-12-25T18:57:45.88518+00:00",
+    "cim": "Fenyőfa-ültetési akció Fonyódon",
+    "osszefoglalo": "A városban fenyőfa-ültetést szerveznek január első hétvégéjén a közparkban, ahol minden érdeklődőt szeretettel várnak.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#Feny%C5%91fa-%C3%BCltet%C3%A9si%20akci%C3%B3%20Fony%C3%B3don"
+  },
+  {
+    "id": 803,
+    "letrehozva": "2026-12-25T18:57:44.777991+00:00",
+    "cim": "Ügyfélfogadási időpontok az ünnepek alatt",
+    "osszefoglalo": "Az ügyfélfogadási rend a következő hetekben módosul az ünnepek miatt. Kérjük, figyeljen a változásokra.",
+    "kategoria": "Fonyód - Önkormányzat",
+    "forras_url": "https://fonyod.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91pontok%20az%20%C3%BCnnepek%20alat"
+  },
+  {
+    "id": 802,
+    "letrehozva": "2026-12-25T18:57:33.277003+00:00",
+    "cim": "Ügyfélfogadási időpontváltozás az ünnepek miatt",
+    "osszefoglalo": "A hivatal az ünnepek alatt eltérő nyitvatartással várja a lakosokat. Fontos, hogy mindenki tájékozódjon a megváltozott időpontokról.",
+    "kategoria": "Öcs - Önkormányzat",
+    "forras_url": "https://ocs.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91pontv%C3%A1ltoz%C3%A1s%20az%20%C3%BCnnepe"
+  },
+  {
+    "id": 801,
+    "letrehozva": "2026-12-25T18:57:31.697886+00:00",
+    "cim": "Különféle ünnepi rendezvények a településen",
+    "osszefoglalo": "A közelgő ünnepekre való tekintettel a helyi önkormányzat több rendezvényt is szervezett. A programok között szerepel gyerekeknek szóló karácsonyi műsor és közös ünnepi gyújtás.",
+    "kategoria": "Öcs - Önkormányzat",
+    "forras_url": "https://ocs.hu#K%C3%BCl%C3%B6nf%C3%A9le%20%C3%BCnnepi%20rendezv%C3%A9nyek%20a%20telep%C3%BCl%C3%A9"
+  },
+  {
+    "id": 800,
+    "letrehozva": "2026-12-25T18:43:57.818376+00:00",
+    "cim": "Felsőörs: Karácsonyi Teltház a Balatonnál, Szilveszterre Kihirdették a Hiányt",
+    "osszefoglalo": "Felsőörs és a környező települések szálláshelyei már Karácsonyra telítettek, és Szilveszterre is csak limitált számú szoba érhető el. Az érdeklődés az ünnepi időszak iránt kiemelkedően magas.",
+    "kategoria": "Felsőörs - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIUXZoMXZtNXYyVkdrb3UxV1lURHVCa2lVdVBvS3dKbUJ0TEZWZkpNUHhZUjhZY25od3ZmeFBuczgwckRfSm1WMDUtMzFTTzV4ZjVreTM1Ty1zclAwZENRYVNoNWNkRDJpbUNpUV9NYVhCZVE?oc=5"
+  },
+  {
+    "id": 799,
+    "letrehozva": "2026-12-25T18:43:48.122989+00:00",
+    "cim": "Karácsonyi Hatos Lottó Nyertesek: 16 Játékos Összesen 850 Ezer Forintot Nyert",
+    "osszefoglalo": "A Hatos Lottó legutóbbi húzásán 16 játékos nyert, mindannyian 850 ezer forintot kaptak. A nyeremény különösen örömteli a karácsonyi időszakban.",
+    "kategoria": "Dörgicse - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0Z2Q05WWTg4TlNIUjdZaWFTb2t4emxrZFFyd3g2QVVfaDAzYXk2R0NIQjN2Sm5VUVhQSEJ1VGZrOFBTTnlzMFNRUjdIamtXaDlfY0RMUWlyMFBvek9GNWJIWDltTTBIWlV4QWtuNFVJTmNITl9LUENRR2lySG9wbVlZTk10RDZKWDdnaXNSU0REb05IaDhJU2s5M2VvSzNibkxfVjNRX043MXJkRUs5Zg?oc=5"
+  },
+  {
+    "id": 798,
+    "letrehozva": "2026-12-25T18:43:27.563053+00:00",
+    "cim": "Új Tartalmakkal Bővült Az Időkép Képtár Polgárdon",
+    "osszefoglalo": "Az Időkép Képtár Polgárdon friss tartalmakkal kínál új lehetőségeket a látogatók számára, kiemelve az időjárás és a természet szépségeit. A bővítés célja, hogy még vonzóbbá tegye a kiállítást a közönség számára.",
+    "kategoria": "Polgárdi - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FaTVwRGJaWjRjUGJKVDlvTTFud3EyTFdUUjNYRUlIRkdVWjdZaEhlOVhiZ3g0akpnc09pUTE0ZEZLY2tRc0tZbWFHN1UzN25GZEt2UHFmcE9tQ3hFaXVrbXNR?oc=5"
+  },
+  {
+    "id": 797,
+    "letrehozva": "2026-12-25T18:43:14.546706+00:00",
+    "cim": "125 Milliárd Forint a Balaton Felfrissítésére: Kiemelkedő Projektek Füreden",
+    "osszefoglalo": "A Kisfaludy-program segítségével a Balaton szinte egész térsége jelentős támogatásban részesült. A legnagyobb projektek a Balatonfüred területén valósulnak meg, amelyek várhatóan pozitív hatással lesznek a helyi gazdaságra.",
+    "kategoria": "Zamárdi - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaV9RRng2UWY3ejFkS3lCTFBpWTNRdzBSNW0tbXdLaHpFVnRUSWFkRHd6OGItZk1MSGpUd0x6NV9BVEdmdGg0UEJfTUZMYk1vRU5pcWp1NnZJTURJdkQycUdQQUdJTmYxckNOalZKQUJSMjlwcXRWUUhNaks5NEp5TDJ1c25zWFFtMnNqNDFWX3dTX0xrRjlQa21ydzVGZFZBVjRtMGpNbzZwczBnd2R3bWo4LVpJLWdreGozcVY4MEZOREI2MGNwcnFkYlRzUdIB0wFBVV95cUxOZXpSaWExZDBCc0JvdllJLWRqWm1ZclhYdDRaWjVKSzl6d0RpN0cwUFdkNkJOVnFOeHg3eVQ2amVLdkJxWGluY185ZkNnV3J4RTdtaENXOFNGbEJ3OXVOdTQ2SDRHQl9Ha2pmd0pZSkZZeUZwXy11VEpRUzZaZmJLbnJMZG9ISG0zUWpsa0MwMWZOQ04xajlySllGa2Z2NFJadUtwMm9remF6aTY4ZHYyXzRJb3dONGxCUmlWX1ZGWmNDQlY4azNLbzliWDhkT0RNbU0w?oc=5"
+  },
+  {
+    "id": 796,
+    "letrehozva": "2026-12-25T18:43:03.018283+00:00",
+    "cim": "Hévíz Szívhez Szóló Jótékonysági Akciója Segít a Rászorulóknak",
+    "osszefoglalo": "A Hévízen zajló jótékonysági akció célja a rászorulók, idősek és kutyák támogatása. Az esemény során különféle adományokat gyűjtenek, hogy segítsenek a helyi közösség tagjain.",
+    "kategoria": "Hévíz - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWEyRmNqUlBaSVF1VERHeHdlT3BLcFFKQ3dfZDFZdlRRT3FZMFJZRGVnOV85cVRCSmQyeWYwLW9hcUxVWXo4Y09wNGkyNVNnNElzdUNaTUN6WnFoSjh0MzF0bHdlZy04Ql81QlpoZHVxUVFrWXVvNERZX3N2bDE1Y3BiRnFCNkpx?oc=5"
+  },
+  {
+    "id": 795,
+    "letrehozva": "2026-12-25T18:42:55.893095+00:00",
+    "cim": "Hévízi Iskola Kiugró Teljesítménye: 200 Ezer Forint Díjban Részesült",
+    "osszefoglalo": "Hévíz iskolája kiemelkedő aktivitásának köszönhetően 200 ezer forintot nyert. Ez a támogatás lehetőséget ad a helyi oktatási célok elérésére.",
+    "kategoria": "Hévíz - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12MnVSY1FJak01TzNzY2FKdU9DWHdJeng0NkxLdkJ4QnBWM1EzeE9rZ0ZSeTJmZTRQek9wYVlUWG5aVUxJcHI4VFNGY0p3Snk4UGxSOFZlbk05UlFoVnlBcnczUHhGZW96Zy1zam9BanlGcGVKdFBFYQ?oc=5"
+  },
+  {
+    "id": 794,
+    "letrehozva": "2026-12-25T18:42:39.927548+00:00",
+    "cim": "Posta Ünnepi Nyitvatartás 2026",
+    "osszefoglalo": "A posta ünnepi nyitvatartása szerint a lakosok az ünnepek alatt is hozzáférhetnek a szükséges szolgáltatásokhoz. Kérjük, figyeljék a nyitvatartás külön tájékoztatását.",
+    "kategoria": "Kőröshegy - Önkormányzat",
+    "forras_url": "https://koroshegy.hu/posta-unnepi-nyitvatartas/"
+  },
+  {
+    "id": 793,
+    "letrehozva": "2026-12-25T18:42:39.344518+00:00",
+    "cim": "Új Hulladékszállítási Naptár 2027",
+    "osszefoglalo": "A 2027-es hulladékszállítási naptár tartalmazza a gyűjtési időpontokat, így minden lakó időben felkészülhet a hulladékok elszállítására.",
+    "kategoria": "Kőröshegy - Önkormányzat",
+    "forras_url": "https://koroshegy.hu/hulladekszallitasi-naptar-2027/"
+  },
+  {
+    "id": 792,
+    "letrehozva": "2026-12-25T18:42:25.815532+00:00",
+    "cim": "Hivatalos Zárva Tartás November 9-11.",
+    "osszefoglalo": "Az önkormányzat értesíti a lakosságot, hogy 2026. november 9-11. között áramszünet miatt a kirendeltség nem fogad ügyfeleket. Kérjük, hogy intézéseiket más időpontban végezzék.",
+    "kategoria": "Óbudavár - Önkormányzat",
+    "forras_url": "https://obudavar.hu/hivatali-zarva-tartas-11-09-es-11-11"
+  },
+  {
+    "id": 791,
+    "letrehozva": "2026-12-25T18:42:14.848117+00:00",
+    "cim": "Ügyfélfogadás szünetel Ábrahámhegyen",
+    "osszefoglalo": "A hivatal az év végén ügyfélfogadási szünetet hirdetett, amely alatt sürgős anyakönyvi ügyekben ügyeletet tartanak.",
+    "kategoria": "Ábrahámhegy - Önkormányzat",
+    "forras_url": "https://abrahamhegy.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20sz%C3%BCnetel%20%C3%81brah%C3%A1mhegyen"
+  },
+  {
+    "id": 790,
+    "letrehozva": "2026-12-25T18:42:02.466361+00:00",
+    "cim": "Lakossági tájékoztató a régi személyazonosító igazolványokról",
+    "osszefoglalo": "Felhívjuk a lakosság figyelmét, hogy a régi típusú, könyvecske formátumú személyi igazolványokat az Európai Uniónak megfelelően kivonják a forgalomból. 2026. augusztus 4-től az ilyen okmány már nem használható ügyintézésre.",
+    "kategoria": "Nemesbük - Önkormányzat",
+    "forras_url": "https://nemesbuk.hu#Lakoss%C3%A1gi%20t%C3%A1j%C3%A9koztat%C3%B3%20a%20r%C3%A9gi%20szem%C3%A9lyazon"
+  },
+  {
+    "id": 789,
+    "letrehozva": "2026-12-25T18:41:48.135183+00:00",
+    "cim": "Karácsonyi rendezvény Barnagon",
+    "osszefoglalo": "A település idén is megrendezi hagyományos karácsonyi rendezvényét, amely programkínálatával minden korosztály számára kellemes időtöltést biztosít.",
+    "kategoria": "Barnag - Önkormányzat",
+    "forras_url": "https://barnag.hu#Kar%C3%A1csonyi%20rendezv%C3%A9ny%20Barnagon"
+  },
+  {
+    "id": 788,
+    "letrehozva": "2026-12-25T18:41:45.865269+00:00",
+    "cim": "Ügyfélfogadási időpont változás",
+    "osszefoglalo": "A Barnagi Önkormányzat tájékoztatja a lakosságot, hogy az ügyfélfogadási időpontja változott. Kérjük, figyeljenek a részletekre!",
+    "kategoria": "Barnag - Önkormányzat",
+    "forras_url": "https://barnag.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91pont%20v%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 787,
+    "letrehozva": "2026-12-25T18:41:35.339997+00:00",
+    "cim": "Hulladékszállítás ünnepi menetrendje",
+    "osszefoglalo": "A hulladékszállítás 2026. december 24-én változatlan menetrend szerint történik. Kérjük, hogy reggel 5:00 óráig helyezzék ki az edényeket.",
+    "kategoria": "Balatonudvari - Önkormányzat",
+    "forras_url": "https://www.balatonudvari.hu/wp-content/uploads/2026/12/Unnepi-hull.szall_.-67160.pdf"
+  },
+  {
+    "id": 786,
+    "letrehozva": "2026-12-25T18:41:19.314824+00:00",
+    "cim": "Képviselő-testületi ülés – December 14.",
+    "osszefoglalo": "A képviselő-testületi ülés célja a helyi ügyek áttekintése és fontos döntések meghozatala volt. Tisztelettel várják a lakosság aktív részvételét.",
+    "kategoria": "Balatoncsicsó - Önkormányzat",
+    "forras_url": "https://balatoncsicso.hu/kepviselo-testuleti-ules-2026-december-14-10693/"
+  },
+  {
+    "id": 785,
+    "letrehozva": "2026-12-25T18:41:17.852737+00:00",
+    "cim": "Igazgatási szünet a hivatalokban",
+    "osszefoglalo": "Az önkormányzat tájékoztatása szerint az ügyfélfogadás a megadott időszakban szünetel, ezért kérjük a lakosságot, hogy előre tervezze meg ügyeit.",
+    "kategoria": "Balatoncsicsó - Önkormányzat",
+    "forras_url": "https://balatoncsicso.hu/igazgatasi-szunet-a-hivatalokban-9014/"
+  },
+  {
+    "id": 784,
+    "letrehozva": "2026-12-25T18:40:58.133542+00:00",
+    "cim": "Ügyfélfogadás a Községházán",
+    "osszefoglalo": "A községháza ügyfélfogadási rendje a következő hetekben változik. Kérjük, ügyfeleinket, hogy a legfrissebb időpontokat figyeljék.",
+    "kategoria": "Balatonszőlős - Önkormányzat",
+    "forras_url": "https://balatonszolos.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20a%20K%C3%B6zs%C3%A9gh%C3%A1z%C3%A1n"
+  },
+  {
+    "id": 783,
+    "letrehozva": "2026-12-25T18:40:57.21153+00:00",
+    "cim": "Karácsonyi Kézműves Vásár Balatonszőlősön",
+    "osszefoglalo": "December 28-án 10:00-18:00 között látogasson el a Balatonszőlősi Kézműves Vásárra, ahol helyi alkotók kínálják portékáikat. Az ünnepi hangulatot kísérő zenei programok színesítik az eseményt.",
+    "kategoria": "Balatonszőlős - Önkormányzat",
+    "forras_url": "https://balatonszolos.hu#Kar%C3%A1csonyi%20K%C3%A9zm%C5%B1ves%20V%C3%A1s%C3%A1r%20Balatonsz%C5%91l%C5%91s%C3%B6"
+  },
+  {
+    "id": 782,
+    "letrehozva": "2026-12-25T18:40:45.32551+00:00",
+    "cim": "Ügyfélfogadás időpontváltozás",
+    "osszefoglalo": "A következő héten az ügyfélfogadási időpontok módosultak, kérjük, figyeljenek a változásokra.",
+    "kategoria": "Szőkedencs - Önkormányzat",
+    "forras_url": "https://szokedencs.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20id%C5%91pontv%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 781,
+    "letrehozva": "2026-12-25T18:40:42.64778+00:00",
+    "cim": "Karácsonyi ünnepség Szőkedencsen",
+    "osszefoglalo": "A rendezvényre minden helybélit és érdeklődőt szeretettel várunk. Gyermekprogramok, zene és finom sütemények várják a látogatókat.",
+    "kategoria": "Szőkedencs - Önkormányzat",
+    "forras_url": "https://szokedencs.hu#Kar%C3%A1csonyi%20%C3%BCnneps%C3%A9g%20Sz%C5%91kedencsen"
+  },
+  {
+    "id": 780,
+    "letrehozva": "2026-12-25T18:40:32.165515+00:00",
+    "cim": "Ügyfélfogadási Időpontok az Ünnepek Idején",
+    "osszefoglalo": "A lakosok számára fontos, hogy az ünnepek alatt is elérhessék az önkormányzatot, ezért a fiókban módosított ügyfélfogadási idő változások lépnek életbe.",
+    "kategoria": "Balatonakarattya - Önkormányzat",
+    "forras_url": "https://balatonakarattya.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91pontok%20az%20%C3%9Cnnepek%20Idej"
+  },
+  {
+    "id": 779,
+    "letrehozva": "2026-12-25T18:40:31.528224+00:00",
+    "cim": "Közelgő Karácsonyi Rendezvény a Község Házában",
+    "osszefoglalo": "A község házában megrendezésre kerülő karácsonyi rendezvény keretében a helyi művészeti csoportok fellépése mellett lehetőség nyílik a közösségi összefogásra és ünneplésre.",
+    "kategoria": "Balatonakarattya - Önkormányzat",
+    "forras_url": "https://balatonakarattya.hu#K%C3%B6zelg%C5%91%20Kar%C3%A1csonyi%20Rendezv%C3%A9ny%20a%20K%C3%B6zs%C3%A9g%20H"
+  },
+  {
+    "id": 778,
+    "letrehozva": "2026-12-25T18:40:19.29455+00:00",
+    "cim": "Ügyfélfogadási időváltozás az ünnepek alatt",
+    "osszefoglalo": "A Szentkirályszabadjai Önkormányzat az ünnepek alatt módosítja ügyfélfogadási idejét, hogy mindenki számára elérhető legyen a szolgáltatás.",
+    "kategoria": "Szentkirályszabadja - Önkormányzat",
+    "forras_url": "https://szentkiralyszabadja.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1si%20id%C5%91v%C3%A1ltoz%C3%A1s%20az%20%C3%BCnnepek%20al"
+  },
+  {
+    "id": 777,
+    "letrehozva": "2026-12-25T18:40:16.448635+00:00",
+    "cim": "Hóeltakarítási és téli karbantartási tájékoztató",
+    "osszefoglalo": "A Szentkirályszabadjai Önkormányzat, a téli időszakra való tekintettel, felhívja a lakosok figyelmét a hóeltakarítási szabályokra és szolgáltatásaik rendelkezésre állására.",
+    "kategoria": "Szentkirályszabadja - Önkormányzat",
+    "forras_url": "https://szentkiralyszabadja.hu#H%C3%B3eltakar%C3%ADt%C3%A1si%20%C3%A9s%20t%C3%A9li%20karbantart%C3%A1si%20t%C3%A1j"
+  },
+  {
+    "id": 776,
+    "letrehozva": "2026-12-25T18:40:03.76885+00:00",
+    "cim": "Téli igazgatási szünet bevezetése",
+    "osszefoglalo": "A Balatonmáriafürdői önkormányzat idén téli igazgatási szünetet hirdetett, amely ideáltal fontos információkkal szolgál a lakosoknak.",
+    "kategoria": "Balatonmáriafürdő - Önkormányzat",
+    "forras_url": "https://www.balatonmariafurdo.hu/2026/12/12/teli-igazgatasi-szunet/"
+  },
+  {
+    "id": 775,
+    "letrehozva": "2026-12-25T18:40:02.779517+00:00",
+    "cim": "Községháza zárva tartása",
+    "osszefoglalo": "A Balatonmáriafürdői Községháza zárva tartási időszaka a következő időszakra vonatkozik. Kérjük, hogy az ügyintézést időben tervezze meg!",
+    "kategoria": "Balatonmáriafürdő - Önkormányzat",
+    "forras_url": "https://www.balatonmariafurdo.hu/2026/12/12/balatonmariafurdoi-kozseghaza-zarva-tartasa/"
+  },
+  {
     "id": 774,
     "letrehozva": "2026-12-25T15:43:02.125651+00:00",
     "cim": "Hatalmas népszerűségnek örvend a Karácsonyra megjövök című film, melyet Tóth Rózával készítettek",
