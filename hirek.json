@@ -1,5 +1,221 @@
 [
   {
+    "id": 674,
+    "letrehozva": "2026-12-25T07:00:27.015354+00:00",
+    "cim": "Karácsonyi dallamok Lovason: A Jingle Bells ünnepi élményei",
+    "osszefoglalo": "A Jingle Bells című dal hagyományosan része a karácsonyi időszaknak Lovason. Az ünnepi dallamok a település varázslatos atmoszféráját fokozzák, így a látogatók idén is magukba szívhatják az ünnepi hangulatot.",
+    "kategoria": "Lovas - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsRGV4cFNnTXIxQUllbk1HYUpZQVp1VGRUX1paZUtuUjN1aHNPc2xFRXVmWlBqQmptd3gydE9xbTVELWNUVExfeEl5ejlQWmxpcW9GZmlWVzl4NkdKdGI2MnVyUDM5TVVhUUQwRW50N0RnRTFyd3pSSU5IdTEwQQ?oc=5"
+  },
+  {
+    "id": 673,
+    "letrehozva": "2026-12-25T06:59:50.727655+00:00",
+    "cim": "Pálmaerdők gazdasági potenciálja Ősiben: új turizmusfejlesztési lehetőségek",
+    "osszefoglalo": "Ű Ősi település pálmaerdői nagy lehetőségeket rejtenek a gazdasági fejlődés terén. A helyi hatóságok aktívan dolgoznak ezen természeti értékek turisztikai hasznosításán.",
+    "kategoria": "Ősi - Gazdaság",
+    "forras_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk9yLWhXXzJCNmQ3cVd5Y1Mxd2dEN1Q4cUdhZzdMM2FRdU9Jd3ZIbzdDZ0dBeGtjQzJTNUxRUkswOWhWbFc0SWt3YVlyZXNFRkNRekwtZm1pY2ttc2F5S184bzdKeFFZTzlZb3RVOTVJUktfMVVTOXAzYjQ5VWpiU25qSGx5cEFOZUVUSmRxekRWbVJqZUE?oc=5"
+  },
+  {
+    "id": 672,
+    "letrehozva": "2026-12-25T06:59:39.315074+00:00",
+    "cim": "Évszázados Karácsonyi Tradíció Továbbélése: Christkindlspiel Herenden",
+    "osszefoglalo": "Herend a Christkindlspiel keretein belül életben tartja a több száz éves karácsonyi hagyományait. Az esemény nemcsak a helyiek, hanem a látogatók számára is különleges élményt nyújt, összekötve a múltat a jelennel.",
+    "kategoria": "Herend - Helyi kultúra",
+    "forras_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yQjBmNVc2NjVYaDg1dWZJNWxBaHI4ano1Y01iaGVXbS1GSGc1eWNuMDNFOWl2WXh2OVhXSGlKdEl1SHdudjdMTFotdm13ZG81dFduS0haT09fQXFhVnMtV19IMWNEODUzWE1ySElSQmo?oc=5"
+  },
+  {
+    "id": 671,
+    "letrehozva": "2026-12-25T06:59:20.849388+00:00",
+    "cim": "Új pályázati lehetőség kulturális programok támogatására",
+    "osszefoglalo": "A pályázat célja a helyi kulturális élet fellendítése, melyre szeptember 15-ig lehet jelentkezni.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu/helyi-hirek/advent-harmadik-hetvegejen-is-unnepi-varazslat-var-siofokon-hangolodj-velunk"
+  },
+  {
+    "id": 670,
+    "letrehozva": "2026-12-25T06:59:20.108744+00:00",
+    "cim": "Közlekedési módosítások Siófokon",
+    "osszefoglalo": "A helyi önkormányzat tájékoztatja a lakosságot, hogy a közlekedési https://tarkabi_siofok_uralmakbol. A módosítások részletei az érintett útszakaszoknál lesznek elérhetőek.",
+    "kategoria": "Siófok - Önkormányzat",
+    "forras_url": "https://siofok.hu#K%C3%B6zleked%C3%A9si%20m%C3%B3dos%C3%ADt%C3%A1sok%20Si%C3%B3fokon"
+  },
+  {
+    "id": 669,
+    "letrehozva": "2026-12-25T06:59:06.082457+00:00",
+    "cim": "Helyi Építési Szabályzat Módosítása",
+    "osszefoglalo": "A módosítás célja, hogy lehetővé tegye a kisebb szálláshelyek kialakítását a nehezen közművesíthető Örvényeshegy térségében, miközben a környezetet kíméli.",
+    "kategoria": "Zalacsány - Önkormányzat",
+    "forras_url": "https://zalacsany.hu#Helyi%20%C3%89p%C3%ADt%C3%A9si%20Szab%C3%A1lyzat%20M%C3%B3dos%C3%ADt%C3%A1sa"
+  },
+  {
+    "id": 668,
+    "letrehozva": "2026-12-25T06:59:05.26451+00:00",
+    "cim": "Új Közösségi Tér Fejlesztés a Balaton Partján",
+    "osszefoglalo": "A támogatás révén megújult a Zalacsányi közösségi tér, ahol új közösségi kemence és pavilonok épültek. A fejlesztések célja a község programjainak színvonalasabbá tétele és a fenntarthatóság növelése.",
+    "kategoria": "Zalacsány - Önkormányzat",
+    "forras_url": "https://zalacsany.hu#%C3%9Aj%20K%C3%B6z%C3%B6ss%C3%A9gi%20T%C3%A9r%20Fejleszt%C3%A9s%20a%20Balaton%20Pa"
+  },
+  {
+    "id": 667,
+    "letrehozva": "2026-12-25T06:58:50.388046+00:00",
+    "cim": "Álláshirdetés a Balatonkeresztúri Alapszolgáltatási Központban",
+    "osszefoglalo": "A Balatonkeresztúri Alapszolgáltatási Központ a helyi közösség támogatására keres új munkatársat. Kérjük, hogy az érdeklődők a szükséges végzettséggel jelentkezzenek.",
+    "kategoria": "Hollád - Önkormányzat",
+    "forras_url": "https://hollad.hu#%C3%81ll%C3%A1shirdet%C3%A9s%20a%20Balatonkereszt%C3%BAri%20Alapsz"
+  },
+  {
+    "id": 666,
+    "letrehozva": "2026-12-25T06:58:48.875861+00:00",
+    "cim": "Háziorvosi Rendelés Szünetel August 24-28",
+    "osszefoglalo": "A háziorvosi rendelés augusztus 24-től 28-ig szünetel. Kérjük a lakosságot, hogy a helyettes háziorvos, Dr. Belina Csaba elérhetőségét figyelembe vegyék.",
+    "kategoria": "Hollád - Önkormányzat",
+    "forras_url": "https://hollad.hu/nem-lesz-haziorvosi-rendeles/"
+  },
+  {
+    "id": 665,
+    "letrehozva": "2026-12-25T06:58:37.690478+00:00",
+    "cim": "Fenntarthatósági rendezvény Gyulakeszin",
+    "osszefoglalo": "A helyi önkormányzat fenntarthatósági rendezvényt szervez, ahol a lakosok hasznos információkat szerezhetnek a zöld életmódról és a környezetvédelemről.",
+    "kategoria": "Gyulakeszi - Önkormányzat",
+    "forras_url": "https://gyulakeszi.hu#Fenntarthat%C3%B3s%C3%A1gi%20rendezv%C3%A9ny%20Gyulakeszin"
+  },
+  {
+    "id": 664,
+    "letrehozva": "2026-12-25T06:58:36.609187+00:00",
+    "cim": "Új ügyfélfogadási rend Gyulakeszin",
+    "osszefoglalo": "A gyulakeszi önkormányzat megújítja ügyfélfogadási rendjét, hogy gyorsabb és hatékonyabb ügyintézést biztosítson a lakosság számára.",
+    "kategoria": "Gyulakeszi - Önkormányzat",
+    "forras_url": "https://gyulakeszi.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20Gyulakeszin"
+  },
+  {
+    "id": 663,
+    "letrehozva": "2026-12-25T06:58:27.154466+00:00",
+    "cim": "Lakossági fórum meghívó",
+    "osszefoglalo": "Meghívót nyújt Dörgicse Önkormányzata a közelgő lakossági fórumra, ahol a település aktuális ügyeit vitathatják meg a helyiek.",
+    "kategoria": "Dörgicse - Önkormányzat",
+    "forras_url": "https://www.dorgicse.hu/wp-content/uploads/2026/08/meghivo-partnersegi-lakossagi-20260819.pdf"
+  },
+  {
+    "id": 662,
+    "letrehozva": "2026-12-25T06:58:25.084069+00:00",
+    "cim": "Bursa Hungarica 2026. évi Ösztöndíjpályázat",
+    "osszefoglalo": "A Dörgicse Önkormányzata ezúton hirdeti meg a Bursa Hungarica ösztöndíjpályázatot, amelynek célja a fiatal felsőoktatási hallgatók támogatása.",
+    "kategoria": "Dörgicse - Önkormányzat",
+    "forras_url": "https://www.dorgicse.hu/bursa-hungarica-2026-evi-osztondijpalyazat-2/"
+  },
+  {
+    "id": 661,
+    "letrehozva": "2026-12-25T06:58:03.950229+00:00",
+    "cim": "Új Ügyfélfogadási Rend",
+    "osszefoglalo": "Az ügyfélfogadási időpontok módosultak, új lehetőségekkel várjuk a lakosokat!",
+    "kategoria": "Balatonkeresztúr - Önkormányzat",
+    "forras_url": "https://balatonkeresztur.hu#%C3%9Aj%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Rend"
+  },
+  {
+    "id": 660,
+    "letrehozva": "2026-12-25T06:58:01.877142+00:00",
+    "cim": "Közelgő Családi Nap Balatonkeresztúron",
+    "osszefoglalo": "A Családi Napra minden érdeklődőt szeretettel várunk! Színes programok és szórakoztató események várják a családokat.",
+    "kategoria": "Balatonkeresztúr - Önkormányzat",
+    "forras_url": "https://balatonkeresztur.hu#K%C3%B6zelg%C5%91%20Csal%C3%A1di%20Nap%20Balatonkereszt%C3%BAron"
+  },
+  {
+    "id": 659,
+    "letrehozva": "2026-12-25T06:57:46.862697+00:00",
+    "cim": "Fényvarázs a Tihanyi Rege Udvarban",
+    "osszefoglalo": "DJ Schneiderrel a Rege Udvarban rendezett Retro Jazzmas Partyra várják a műfaj szerelmeseit 2026. december 27-én.",
+    "kategoria": "Tihany - Önkormányzat",
+    "forras_url": "https://fb.me/e/62x8qrpIj"
+  },
+  {
+    "id": 658,
+    "letrehozva": "2026-12-25T06:57:35.346618+00:00",
+    "cim": "Ügyfélfogadás a Kővágóörsi Önkormányzatban",
+    "osszefoglalo": "Az ügyfélfogadás ideje változatlan: hétfőn 08:00-12:00 és 13:00-15:30, szerdán és pénteken 08:00-12:00. Az igazgatási szünet 2026. december 28-31. között tart, az ügyfelek ezeken a napokon nem tudják intézni ügyeiket.",
+    "kategoria": "Kővágóörs - Önkormányzat",
+    "forras_url": "https://kovagoors.hu#%C3%9Cgyf%C3%A9lfogad%C3%A1s%20a%20K%C5%91v%C3%A1g%C3%B3%C3%B6rsi%20%C3%96nkorm%C3%A1nyzatb"
+  },
+  {
+    "id": 657,
+    "letrehozva": "2026-12-25T06:57:20.136242+00:00",
+    "cim": "Mobil Posta Kiállási Időpont Változás",
+    "osszefoglalo": "A településen közlekedő mobil posta új tartózkodási ideje kényelmesebb szolgáltatásokat kínál a lakóknak, például bankkártyás pénzfelvételt is.",
+    "kategoria": "Pula - Önkormányzat",
+    "forras_url": "https://pula.hu#Mobil%20Posta%20Ki%C3%A1ll%C3%A1si%20Id%C5%91pont%20V%C3%A1ltoz%C3%A1s"
+  },
+  {
+    "id": 656,
+    "letrehozva": "2026-12-25T06:57:18.437505+00:00",
+    "cim": "Vastagbélszűrési Vizsgálat a Háziorvosi Rendelőben",
+    "osszefoglalo": "A 50-70 év közötti pulai lakosok vastagbélszűrési vizsgálatra kapnak meghívót, amelyhez mintavételi csomagot vehetnek át a háziorvosi rendelőben. A szűrés célja a betegségek korai felismerése.",
+    "kategoria": "Pula - Önkormányzat",
+    "forras_url": "https://pula.hu#Vastagb%C3%A9lsz%C5%B1r%C3%A9si%20Vizsg%C3%A1lat%20a%20H%C3%A1ziorvosi%20"
+  },
+  {
+    "id": 655,
+    "letrehozva": "2026-12-25T06:57:05.79401+00:00",
+    "cim": "Urgent: Áramszünet tervezett időpontja",
+    "osszefoglalo": "A község lakóit tájékoztatták a tervezett áramszünet időpontjáról. Érintett területek és időpontok: az érintett utcákban reggel 8-tól 16 óráig nem lesz áram.",
+    "kategoria": "Öcs - Önkormányzat",
+    "forras_url": "https://ocs.hu#Urgent%3A%20%C3%81ramsz%C3%BCnet%20tervezett%20id%C5%91pontja"
+  },
+  {
+    "id": 654,
+    "letrehozva": "2026-12-25T06:57:03.144588+00:00",
+    "cim": "Öcs község zöldprogramjának megvalósítása",
+    "osszefoglalo": "A község vezetése célul tűzte ki a zöldterületek növelését és a helyi közlekedés fenntarthatóbbá tételét. A program keretében több fásítási akcióra és kerékpárutak kialakítására kerül sor.",
+    "kategoria": "Öcs - Önkormányzat",
+    "forras_url": "https://ocs.hu#%C3%96cs%20k%C3%B6zs%C3%A9g%20z%C3%B6ldprogramj%C3%A1nak%20megval%C3%B3s%C3%ADt%C3%A1s"
+  },
+  {
+    "id": 653,
+    "letrehozva": "2026-12-25T06:56:54.294364+00:00",
+    "cim": "Helyi rendezvények a nyári hónapokra",
+    "osszefoglalo": "A nyári hónapokban tervezett programok között lesz szabadtéri mozi, falunap és kézműves vásár. Ezek a rendezvények remek alkalmat kínálnak a közösségépítésre és a szórakozásra.",
+    "kategoria": "Somogybabod - Önkormányzat",
+    "forras_url": "https://somogybabod.hu#Helyi%20rendezv%C3%A9nyek%20a%20ny%C3%A1ri%20h%C3%B3napokra"
+  },
+  {
+    "id": 652,
+    "letrehozva": "2026-12-25T06:56:52.925209+00:00",
+    "cim": "Új ügyfélfogadási rend lép életbe Somogybabodon",
+    "osszefoglalo": "Az új ügyfélfogadási idő a következő hónaptól lép életbe, ahol a lakosok hétfőn és szerdán reggel 8-tól 12-ig, valamint csütörtökön 14-től 18-ig intézhetik ügyeiket. Ezzel a változtatással az önkormányzat célja a szolgáltatások elérhetőségének javítása.",
+    "kategoria": "Somogybabod - Önkormányzat",
+    "forras_url": "https://somogybabod.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20l%C3%A9p%20%C3%A9letbe%20Somogy"
+  },
+  {
+    "id": 651,
+    "letrehozva": "2026-12-25T06:56:40.809069+00:00",
+    "cim": "Önkormányzati Ügyfélfogadási Idők",
+    "osszefoglalo": "Az új ügyfélfogadási idők célja, hogy a lakosság számára kényelmesebb legyen az ügyintézés. Kérjük a lakókat, figyeljenek a módosításokra.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#%C3%96nkorm%C3%A1nyzati%20%C3%9Cgyf%C3%A9lfogad%C3%A1si%20Id%C5%91k"
+  },
+  {
+    "id": 650,
+    "letrehozva": "2026-12-25T06:56:39.400264+00:00",
+    "cim": "Helyi Rendezvény a Révfülöpi Strandon",
+    "osszefoglalo": "A rendezvény során számos szórakoztató attrakció, zenei előadások és gyerekprogramok várják az érdeklődőket. A strandon minden korosztály számára biztosított a szórakozás, így egy remek családi program lehet az esemény.",
+    "kategoria": "Révfülöp - Önkormányzat",
+    "forras_url": "https://revfulop.hu#Helyi%20Rendezv%C3%A9ny%20a%20R%C3%A9vf%C3%BCl%C3%B6pi%20Strandon"
+  },
+  {
+    "id": 649,
+    "letrehozva": "2026-12-25T06:56:28.622836+00:00",
+    "cim": "Helyi rendezvények a közeljövőben",
+    "osszefoglalo": "A település gazdag kulturális programokat kínál az itt élőknek és a látogatóknak. A rendezvények célja, hogy erősítsék a közösségi kapcsolatokat és bemutassák a helyi értékeket.",
+    "kategoria": "Tótvázsony - Önkormányzat",
+    "forras_url": "https://totvazsony.hu#Helyi%20rendezv%C3%A9nyek%20a%20k%C3%B6zelj%C3%B6v%C5%91ben"
+  },
+  {
+    "id": 648,
+    "letrehozva": "2026-12-25T06:56:26.095706+00:00",
+    "cim": "Új ügyfélfogadási időpontok Tótvázsonyban",
+    "osszefoglalo": "A helyi önkormányzat tájékoztatja a lakosságot, hogy új ügyfélfogadási időpontokat hirdetett meg, hogy jobban illeszkedjenek a közönség igényeihez. Az új időpontokat a hivatalos weboldalon találják.",
+    "kategoria": "Tótvázsony - Önkormányzat",
+    "forras_url": "https://totvazsony.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20id%C5%91pontok%20T%C3%B3tv%C3%A1zsonyba"
+  },
+  {
     "id": 647,
     "letrehozva": "2026-12-25T05:21:48.925681+00:00",
     "cim": "Rejtélyes csontvázak és ezeréves festmények felfedezése Ősiben",
