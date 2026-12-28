@@ -1,5 +1,37 @@
 [
   {
+    "id": 1440,
+    "letrehozva": "2026-12-28T12:52:41.074259+00:00",
+    "cim": "Balatongyörökről szóló Időkép-bejegyzéshez nem társulnak részletek a forrásban",
+    "osszefoglalo": "A megadott forrás csak az Időkép Képtár megnevezést tartalmazza, Balatongyörök említésével a településmegadásban. Konkrét esemény, időpont, nyilatkozat vagy egyéb ellenőrizhető részlet a szövegből nem derül ki, ezért további tény nem közölhető megbízhatóan.",
+    "kategoria": "Balatongyörök - Közélet",
+    "forras_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uS2dCdFNOSGNiYzFVMU5nUXJRNGRORjVVOEZONmtyVFZxZkhHNlNmVnRrWHNBY3UwR0JwSl8wN2tNREtVSDVsZzBwRHh3MzJtUlZ2RkRzOHViUWU4SlhFX0Zn?oc=5"
+  },
+  {
+    "id": 1439,
+    "letrehozva": "2026-12-28T12:52:15.106665+00:00",
+    "cim": "Veszprémi rendőrsport: eredményes időszak után búcsúzik az évtől az egyesület",
+    "osszefoglalo": "A Veszprémi Rendőr Sportegyesület sikeresnek értékelt évet zár Veszprémben. A közlés szerint a helyi rendőrsport számára ez az időszak meghatározó volt a település sportéletében.",
+    "kategoria": "Veszprém - Sport",
+    "forras_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3IzVG1PWG5tMFB6V1d6bm1RS29vdGZNYXpOeWpRWmlBZm91dEN2R19YMTY2Z2o0MHRpRE9KQlpteTVzcGltREQxSmViVTB5WmxINFdOM1FzanA2czIwZHFuRWVabUwwTzRpR0xnai1MbVA3eExKSzVqSjROQkxha04wZmJPNVpCSzI1a0xUX3M?oc=5"
+  },
+  {
+    "id": 1438,
+    "letrehozva": "2026-12-28T12:52:03.36786+00:00",
+    "cim": "Százéves tisztelet övezi Tran Bang nevét a hagyományos operában",
+    "osszefoglalo": "Tran Bangot a hagyományos opera mesterének nevezik, a cím pedig egy évszázados hagyományhoz kapcsolja a nevét. A Vietnam.vn rövid közleménye szerint ennyit tudni róla, további részletek a forrásban nem szerepelnek.",
+    "kategoria": "Ősi - Kultúra",
+    "forras_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VSExKUzZKQVAtMGhHMTVhZDB2QWRYeVpXS1JQTy1ObFE4SjNOaW5HUVB5dkR3MXhGV3NrMlRXS2xvUlpDeHFxMnJYSllsOTJCc3FERW5hLW9sZXE3VU5RaENoWQ?oc=5"
+  },
+  {
+    "id": 1437,
+    "letrehozva": "2026-12-28T12:51:19.023058+00:00",
+    "cim": "Januári hulladékszállítás Jenőn – tájékoztató érkezett a szolgáltatótól",
+    "osszefoglalo": "A Depónia Nonprofit Kft. tájékoztatást adott ki a 2027. januári hulladékszállításról Jenő lakosai számára. A közlemény a települési hulladékszolgáltatás januári rendjével kapcsolatos információkat tartalmazza, ezért az érintetteknek érdemes figyelniük a hivatalos részletekre.",
+    "kategoria": "Jenő - Önkormányzat",
+    "forras_url": "https://jeno.hu/tajekoztato-2027-januari-hulladekszallitasrol"
+  },
+  {
     "id": 1436,
     "letrehozva": "2026-12-28T11:08:01.407705+00:00",
     "cim": "Boricajárással kelt életre a csángó múlt Tatrangon",
@@ -7966,37 +7998,5 @@
     "osszefoglalo": "December 10-ig igényelhető az ajándékcsomag minden 65 év feletti lakos számára. A csomagokkal szeretnénk kifejezni megbecsülésünket az idősek iránt.",
     "kategoria": "Öskü - Önkormányzat",
     "forras_url": "https://osku.hu#Aj%C3%A1nd%C3%A9kcsomagok%20a%2065%20%C3%A9v%20feletti%20%C3%B6sk%C3%BCiekn"
-  },
-  {
-    "id": 440,
-    "letrehozva": "2026-12-24T12:44:44.954421+00:00",
-    "cim": "Értesítés áramszünetről a következő héten",
-    "osszefoglalo": "Október 3-án, kedden, reggel 8 és délután 4 óra között több utcában áramszünet várható a karbantartási munkálatok miatt.",
-    "kategoria": "Visz - Önkormányzat",
-    "forras_url": "https://visz.hu#%C3%89rtes%C3%ADt%C3%A9s%20%C3%A1ramsz%C3%BCnetr%C5%91l%20a%20k%C3%B6vetkez%C5%91%20h%C3%A9te"
-  },
-  {
-    "id": 439,
-    "letrehozva": "2026-12-24T12:44:43.807059+00:00",
-    "cim": "Új program indítása a helyi közösségért",
-    "osszefoglalo": "A következő hónapban indítjuk el a közösségi találkozók sorozatát, amelynek célja a lakosság közti kapcsolatok erősítése és a helyi ügyek megvitatása.",
-    "kategoria": "Visz - Önkormányzat",
-    "forras_url": "https://visz.hu#%C3%9Aj%20program%20ind%C3%ADt%C3%A1sa%20a%20helyi%20k%C3%B6z%C3%B6ss%C3%A9g%C3%A9rt"
-  },
-  {
-    "id": 438,
-    "letrehozva": "2026-12-24T12:44:32.989855+00:00",
-    "cim": "Fényfestés a községi ünnepségen",
-    "osszefoglalo": "A program célja, hogy bemutassa Veszprémfajsz kulturális sokszínűségét és közösségi összefogását.",
-    "kategoria": "Veszprémfajsz - Önkormányzat",
-    "forras_url": "https://veszpremfajsz.hu#F%C3%A9nyfest%C3%A9s%20a%20k%C3%B6zs%C3%A9gi%20%C3%BCnneps%C3%A9gen"
-  },
-  {
-    "id": 437,
-    "letrehozva": "2026-12-24T12:44:29.971003+00:00",
-    "cim": "Új ügyfélfogadási rend Veszprémfajszon",
-    "osszefoglalo": "Az ügyfélfogadás során a lakosok könnyebben intézhetik ügyeiket, ezzel is támogatva a közvetlen kapcsolatot.",
-    "kategoria": "Veszprémfajsz - Önkormányzat",
-    "forras_url": "https://veszpremfajsz.hu#%C3%9Aj%20%C3%BCgyf%C3%A9lfogad%C3%A1si%20rend%20Veszpr%C3%A9mfajszon"
   }
 ]
