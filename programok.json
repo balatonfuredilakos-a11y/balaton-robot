@@ -63,10 +63,10 @@
     "id": 1821,
     "letrehozva": "2026-12-27T15:34:00.073873+00:00",
     "cim": "Óévbúcsúztató szilveszteri pancsolás",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Ábrahámhegy",
     "kategoria": "Szabadidő",
-    "leiras": "Pancsoljon az óév búcsúztatásakor Ábrahámhegyen.",
+    "leiras": "Élvezd a szilveszteri pancsolást Ábrahámhegyen.",
     "forras_url": "https://welovebalaton.hu/programok/#Óévbúcsúztató_szilveszteri_pan"
   },
   {
@@ -76,7 +76,7 @@
     "datum": "2026. december 29. - 2027. január 2.",
     "telepules": "Hévíz",
     "kategoria": "Gyerekprogram",
-    "leiras": "Fergeteges évbúcsúztató és újévköszöntő programok, retro sztárok, élő zenekarok, hagyományőrző regölés és gasztronómiai vásár várja a látogatókat.",
+    "leiras": "Fergeteges évbúcsúztató és újévköszöntő programok várják a látogatókat retro sztárokkal, élő zenekarokkal és hagyományőrző regöléssel.",
     "forras_url": "https://heviz.hu/#Hévíz_Újév_Váró"
   },
   {
@@ -85,18 +85,18 @@
     "cim": "Hévíz Ünnepi Fényvarázs",
     "datum": "2026. november 28. - 2027. január 3.",
     "telepules": "Hévíz",
-    "kategoria": "Családi",
-    "leiras": "Fedezd fel a Hévízi Ünnepi Fényvarázst.",
+    "kategoria": "Szabadidő",
+    "leiras": "Éld át a Hévíz Ünnepi Fényvarázs varázslatos hangulatát.",
     "forras_url": "https://welovebalaton.hu/programok/#Hévíz_Ünnepi_Fényvarázs"
   },
   {
     "id": 1794,
     "letrehozva": "2026-12-27T12:47:58.967326+00:00",
     "cim": "Újévi csobbanás Szigligeten",
-    "datum": "2027. január 1.",
+    "datum": "2027. január 1., péntek",
     "telepules": "Szigliget",
     "kategoria": "Szabadidő",
-    "leiras": "Kezdje az évet egy frissítő csobbanással Szigligeten.",
+    "leiras": "Kezdd az évet egy frissítő csobbanással Szigligeten.",
     "forras_url": "https://welovebalaton.hu/programok/#Újévi_csobbanás_Szigligeten"
   },
   {
@@ -133,17 +133,17 @@
     "id": 1786,
     "letrehozva": "2026-12-27T12:47:52.145355+00:00",
     "cim": "Szilveszteri gálaest",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Vonyarcvashegy",
     "kategoria": "Gasztronómia",
-    "leiras": "Élvezd a szilveszteri gálaestet a Zenit Balaton Étterem & Bárban.",
+    "leiras": "Ünnepelj a szilveszteri gálaesten a vonyarcvashegyi Zenit Balaton Étterem & Bárban.",
     "forras_url": "https://welovebalaton.hu/programok/#Szilveszteri_gálaest"
   },
   {
     "id": 1784,
     "letrehozva": "2026-12-27T12:47:49.80233+00:00",
     "cim": "Dánielfy koncert",
-    "datum": "2026. december 30.",
+    "datum": "2026. december 30., szerda",
     "telepules": "Balatonakarattya",
     "kategoria": "Koncert",
     "leiras": "December 30-án Dánielfy koncertjével hangolódhatunk a szilveszterre a balatonakarattyai Peter’s Teraszon.",
@@ -174,9 +174,9 @@
     "letrehozva": "2026-12-27T03:49:55.510958+00:00",
     "cim": "A pacal ideje",
     "datum": "2027-01-24T18:00:00+01:00",
-    "telepules": "Boglár",
+    "telepules": "Balatonboglár",
     "kategoria": "Gyerekprogram",
-    "leiras": "Szórakoztató színházi előadás, amely a gyerekek és családok számára készült.",
+    "leiras": "Szórakoztató színházi előadás, amely a gyerekek számára is élvezetes élményt nyújt.",
     "forras_url": "https://kultkikoto.hu/#A_pacal_ideje"
   },
   {
@@ -323,10 +323,10 @@
     "id": 1227,
     "letrehozva": "2026-12-26T00:53:40.667535+00:00",
     "cim": "SZILVESZTERI FUTÁS",
-    "datum": "2026. december 31.",
+    "datum": "2026-12-31T00:00:00+01:00",
     "telepules": "Veszprém",
     "kategoria": "Sport",
-    "leiras": "Ünnepeld az új évet egy izgalmas futással Veszprémben, ahol több táv közül választhatsz!",
+    "leiras": "Csatlakozz a szilveszteri futáshoz Veszprémben, ahol különböző távok közül választhatsz!",
     "forras_url": "https://futonaptar.hu#SZILVESZTERI_FUTÁS"
   },
   {
@@ -336,7 +336,7 @@
     "datum": "Aktuális",
     "telepules": "Balatonszentgyörgy",
     "kategoria": "Gyerekprogram",
-    "leiras": "Fedezd fel a népi mesterségeket és élvezd a hagyományos bemutatókat a Csillagvár területén!",
+    "leiras": "Fedezd fel a népi mesterségeket és élvezd a hagyományos bemutatókat a Csillagvárban!",
     "forras_url": "https://www.heviz.hu/hu/turisztikai-szolgaltato/csillagvar#Hétvégente_nyáron_népi_mesters"
   },
   {
@@ -413,10 +413,10 @@
     "id": 1109,
     "letrehozva": "2026-12-25T18:46:53.252967+00:00",
     "cim": "Balatonboglári Platán Strand",
-    "datum": "Állandó / Aktuális",
+    "datum": "Aktuális",
     "telepules": "Balatonboglár",
     "kategoria": "Gyerekprogram",
-    "leiras": "A Platán Strandon egész nyáron különböző gyerekbarát programok és játékok várják a családokat.",
+    "leiras": "A balatonboglári Platán Strandon egész nyáron különböző gyerekbarát programok és játékok várják a családokat.",
     "forras_url": "https://buriankalandpark.hu/#Balatonboglári_Platán_Strand"
   },
   {
@@ -433,10 +433,10 @@
     "id": 1092,
     "letrehozva": "2026-12-25T18:45:52.756667+00:00",
     "cim": "10 KM-ES ÉS KIMARATONI BAJNOKSÁG",
-    "datum": "2027-03-13",
+    "datum": "2027-03-13T00:00:00+01:00",
     "telepules": "Balatonfüred",
     "kategoria": "Sport",
-    "leiras": "Vegyél részt a Balatonfüreden megrendezett 10 km-es és kimaraton versenyen!",
+    "leiras": "Vegyél részt a 10 km-es és kimaraton bajnokságon Balatonfüreden!",
     "forras_url": "https://futonaptar.hu#10_KM-ES_ÉS_KIMARATONI_BAJNOKS"
   },
   {
@@ -643,10 +643,10 @@
     "id": 379,
     "letrehozva": "2026-12-24T10:05:55.925762+00:00",
     "cim": "Szilveszter sportcipőben – sportprogramok Veszprémben",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Veszprém",
     "kategoria": "Sport",
-    "leiras": "Aktív szilveszteri programok várják a sportkedvelőket Veszprémben.",
+    "leiras": "Aktív szilveszteri programok Veszprémben sportcipőben.",
     "forras_url": "https://welovebalaton.hu/programok/#Szilveszter_sportcipőben_–_spo"
   },
   {
@@ -693,10 +693,10 @@
     "id": 313,
     "letrehozva": "2026-12-24T09:49:11.588433+00:00",
     "cim": "SZERELMES FÜRED – páros futóverseny",
-    "datum": "2027-02-13",
+    "datum": "2027-02-13T00:00:00+01:00",
     "telepules": "Balatonfüred",
     "kategoria": "Sport",
-    "leiras": "Vegyél részt a Szerelmes Füred páros futóversenyen Balatonfüreden!",
+    "leiras": "Fuss párosban Balatonfüreden a Szerelmes Füred futóversenyen, ahol különböző távok közül választhatsz!",
     "forras_url": "https://futonaptar.hu#SZERELMES_FÜRED_–_páros_futóve"
   },
   {
@@ -743,20 +743,20 @@
     "id": 254,
     "letrehozva": "2026-12-24T07:41:54.649+00:00",
     "cim": "HÚSVÉTI LOCSOLÓ FUTÁS",
-    "datum": "2027. március 29.",
+    "datum": "2027-03-29T00:00:00+01:00",
     "telepules": "Veszprém",
     "kategoria": "Sport",
-    "leiras": "Húsvéti locsoló futás Veszprémben, ahol a hagyományok és a sport találkoznak.",
+    "leiras": "Csatlakozz a Húsvéti Locsoló Futáshoz Veszprémben, ahol szórakoztató távok várnak!",
     "forras_url": "https://futonaptar.hu#HÚSVÉTI_LOCSOLÓ_FUTÁS"
   },
   {
     "id": 253,
     "letrehozva": "2026-12-24T07:41:54.020991+00:00",
     "cim": "KOKÁRDÁS FUTÁS",
-    "datum": "2027. március 15.",
+    "datum": "2027-03-15T00:00:00+01:00",
     "telepules": "Veszprém",
     "kategoria": "Sport",
-    "leiras": "Csatlakozz a kokárdás futáshoz Veszprémben, ahol különböző távok várnak rád!",
+    "leiras": "Fuss Veszprémben a Kokárdás Futáson, ahol különböző távok várnak rád!",
     "forras_url": "https://futonaptar.hu#KOKÁRDÁS_FUTÁS"
   },
   {
@@ -803,17 +803,17 @@
     "id": 213,
     "letrehozva": "2026-12-24T07:26:46.396889+00:00",
     "cim": "Balatonlelle Vidámpark",
-    "datum": "Állandó",
+    "datum": "Aktuális",
     "telepules": "Balatonlelle",
     "kategoria": "Gyerekprogram",
-    "leiras": "Nyári hónapokban a legnagyobb magánkézben lévő vidámpark várja a gyerekeket Balatonlellén, ahol számos játék és szórakozási lehetőség közül választhatnak.",
+    "leiras": "Nyári hónapokban a Balatonlelle Vidámparkban különböző játékok és szórakozási lehetőségek várják a gyerekeket.",
     "forras_url": "https://buriankalandpark.hu/#Balatonlelle_Vidámpark"
   },
   {
     "id": 178,
     "letrehozva": "2026-12-24T06:54:55.052508+00:00",
     "cim": "Karácsonyváró",
-    "datum": "2026. november 28. – 2026. december 30.",
+    "datum": "2026. december 1. – 2026. december 30.",
     "telepules": "Keszthely",
     "kategoria": "Gyerekprogram",
     "leiras": "Folyamatosan változó adventi könyvkiállítás a Gyermekkönyvtárban.",
@@ -903,10 +903,10 @@
     "id": 56,
     "letrehozva": "2026-12-24T05:32:45.620461+00:00",
     "cim": "Karácsonyi zsákbamacska",
-    "datum": "2026. december 01. – 2026. december 30.",
+    "datum": "2026. december 1. – 2026. december 30.",
     "telepules": "Keszthely",
     "kategoria": "Gyerekprogram",
-    "leiras": "Ments meg egy könyvet! Karácsonyi zsákbamacska a Gyermekkönyvtárban.",
+    "leiras": "Ments meg egy könyvet! Izgalmas karácsonyi program a Gyermekkönyvtárban.",
     "forras_url": "http://www.fgyvk.hu/#Karácsonyi_zsákbamacska"
   },
   {
@@ -933,10 +933,10 @@
     "id": 53,
     "letrehozva": "2026-12-24T05:32:33.852051+00:00",
     "cim": "Balatoni Madárkert látogatás",
-    "datum": "Aktuális",
+    "datum": "Állandó",
     "telepules": "Kereki",
     "kategoria": "Gyerekprogram",
-    "leiras": "A Balatoni Madárkertben több mint 130 madárfaj és kisállat várja a látogatókat, ahol a gyerekek simogathatják a törpenyuszikat és etethetik a kengurukat.",
+    "leiras": "Fedezd fel a Balatoni Madárkert varázslatos világát, ahol több mint 130 madárfaj és számos kisállat várja a látogatókat, köztük kenguruk és törpenyuszik.",
     "forras_url": "https://www.madarkert.hu/#Balatoni_Madárkert_látogatás"
   },
   {
@@ -946,7 +946,7 @@
     "datum": "Állandó",
     "telepules": "Hévíz",
     "kategoria": "Gyerekprogram",
-    "leiras": "Élvezd a természetet és a vízi élményeket a Hévíz-patakon.",
+    "leiras": "Kalandos vízitúra a Hévíz-patakon, ahol a gyerekek és a családok együtt fedezhetik fel a természet szépségeit.",
     "forras_url": "https://heviz.hu/#Vízitúra_a_Hévíz-patakon"
   },
   {
@@ -956,7 +956,7 @@
     "datum": "Állandó",
     "telepules": "Hévíz",
     "kategoria": "Gyerekprogram",
-    "leiras": "Fedezd fel Hévíz csodás tájait egy izgalmas SEGWAY túrán!",
+    "leiras": "Fedezd fel Hévíz csodás tájait egy izgalmas SEGWAY túrán, amely a család minden tagja számára élvezetes.",
     "forras_url": "https://heviz.hu/#SEGWAY_túrák"
   },
   {
@@ -986,7 +986,7 @@
     "datum": "Aktuális",
     "telepules": "Balatonszentgyörgy",
     "kategoria": "Gyerekprogram",
-    "leiras": "Próbáld ki a hagyományőrző íjászatot, ahol a gyerekek is megtanulhatják az íjászat alapjait!",
+    "leiras": "Próbáld ki a hagyományőrző íjászatot, amely izgalmas élményt nyújt a gyerekeknek!",
     "forras_url": "https://www.heviz.hu/hu/turisztikai-szolgaltato/csillagvar#Hagyományőrző_íjászat"
   },
   {
@@ -996,7 +996,7 @@
     "datum": "Aktuális",
     "telepules": "Balatonszentgyörgy",
     "kategoria": "Gyerekprogram",
-    "leiras": "Látogass el a Huszár Babamúzeumba és az állatsimogatóba, ahol a gyerekek közelről megismerhetik a babák és az állatok világát.",
+    "leiras": "Látogass el a Huszár Babamúzeumba és az állatsimogatóba, ahol a gyerekek közelről megismerhetik az állatokat!",
     "forras_url": "https://www.heviz.hu/hu/turisztikai-szolgaltato/csillagvar#Huszár_Babamúzeum_és_Állatsimo"
   },
   {
@@ -1153,10 +1153,10 @@
     "id": 31,
     "letrehozva": "2026-12-24T05:30:52.768143+00:00",
     "cim": "Adventi vasárnapok – közös gyertyagyújtás, műsorok és családi programok",
-    "datum": "2026. december 28.",
+    "datum": "2026. december 28. - 2026. december 31.",
     "telepules": "Balatonföldvár",
     "kategoria": "Gyerekprogram",
-    "leiras": "Balatonföldvár az adventi időszakban ünnepi hangulattal várja a helyieket és az érdeklődőket. Közös gyertyagyújtás és változatos karácsonyi programok várják a családokat.",
+    "leiras": "Balatonföldvár az adventi időszakban ünnepi hangulattal várja a helyieket és az érdeklődőket, változatos karácsonyi programokkal.",
     "forras_url": "https://balatonfoldvar.hu/#Adventi_vasárnapok_–_közös_gye"
   },
   {
@@ -1186,7 +1186,7 @@
     "datum": "Állandó",
     "telepules": "Balatonboglár",
     "kategoria": "Gyerekprogram",
-    "leiras": "A Magyar Tenger Mesekert egy különleges játszótér, ahol a Balaton körvonalát mintázó homokos rész és a balatoni legendák ihlette játékok várják a gyerekeket.",
+    "leiras": "A Magyar Tenger Mesekert egy különleges játszótér, ahol a Balaton legendáira épülő játékok várják a gyerekeket. A játszótér ingyenesen látogatható és szabadon használható.",
     "forras_url": "https://welovebalaton.hu/hely/magyar-tenger-mesekert/#Magyar_Tenger_Mesekert"
   },
   {
@@ -1275,8 +1275,8 @@
     "cim": "Veszprémi Advent és Karácsony",
     "datum": "2026. november 27. - 2027. január 3.",
     "telepules": "Veszprém",
-    "kategoria": "Családi",
-    "leiras": "Éld át a Veszprémi Advent és Karácsony varázsát.",
+    "kategoria": "Szabadidő",
+    "leiras": "Fedezd fel a Veszprémi Advent és Karácsony csodáit.",
     "forras_url": "https://welovebalaton.hu/programok/#Veszprémi_Advent_és_Karácsony"
   },
   {
@@ -1285,8 +1285,8 @@
     "cim": "Téli Part Balaton",
     "datum": "2026. december 30. - 2027. január 3.",
     "telepules": "Balaton",
-    "kategoria": "Családi",
-    "leiras": "Élvezd a téli programokat a Balaton partján.",
+    "kategoria": "Szabadidő",
+    "leiras": "Fedezd fel a Téli Part Balaton programjait az ünnepek alatt.",
     "forras_url": "https://welovebalaton.hu/programok/#Téli_Part_Balaton"
   },
   {
@@ -1295,7 +1295,7 @@
     "cim": "Siófoki Puncs Party és Szilveszter",
     "datum": "2026. december 28. - 2026. december 31.",
     "telepules": "Siófok",
-    "kategoria": "Családi",
+    "kategoria": "Szabadidő",
     "leiras": "Csatlakozz a Siófoki Puncs Partyhoz és ünnepeld a szilvesztert.",
     "forras_url": "https://welovebalaton.hu/programok/#Siófoki_Puncs_Party_és_Szilves"
   },
@@ -1303,10 +1303,10 @@
     "id": 16,
     "letrehozva": "2026-12-24T05:29:56.355591+00:00",
     "cim": "Veszprémi Szilveszteri Utcaünnep",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Veszprém",
-    "kategoria": "Családi",
-    "leiras": "Ünnepeld az új évet a Veszprémi Szilveszteri Utcaünnepen.",
+    "kategoria": "Szabadidő",
+    "leiras": "Ünnepeld a szilvesztert a Veszprémi Utcaünnepen.",
     "forras_url": "https://welovebalaton.hu/programok/#Veszprémi_Szilveszteri_Utcaünn"
   },
   {
@@ -1323,30 +1323,30 @@
     "id": 14,
     "letrehozva": "2026-12-24T05:29:55.034249+00:00",
     "cim": "Városi szilveszter a balatonfüredi jégpályán és jégfolyosón",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Balatonfüred",
-    "kategoria": "Családi",
-    "leiras": "Csatlakozzon a városi szilveszteri rendezvényhez Balatonfüreden.",
+    "kategoria": "Szabadidő",
+    "leiras": "Csatlakozz a városi szilveszteri ünnepléshez Balatonfüreden.",
     "forras_url": "https://welovebalaton.hu/programok/#Városi_szilveszter_a_balatonfü"
   },
   {
     "id": 12,
     "letrehozva": "2026-12-24T05:29:53.685442+00:00",
     "cim": "Szilveszteri vacsoraest a tihanyi Echo Restaurant & Caféban",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Tihany",
     "kategoria": "Gasztronómia",
-    "leiras": "Élvezze a szilveszteri vacsorát a tihanyi Echo Restaurant & Caféban.",
+    "leiras": "Ünnepeld az új évet egy ínycsiklandó vacsorával a tihanyi Echo Restaurant & Caféban.",
     "forras_url": "https://welovebalaton.hu/programok/#Szilveszteri_vacsoraest_a_tiha"
   },
   {
     "id": 11,
     "letrehozva": "2026-12-24T05:29:53.009318+00:00",
     "cim": "Szilveszteri vacsoraest a balatonszőlősi Casa Christában",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Balatonszőlős",
     "kategoria": "Gasztronómia",
-    "leiras": "Különleges szilveszteri vacsoraest várja a vendégeket a Casa Christában.",
+    "leiras": "Különleges szilveszteri vacsoraest a Casa Christában.",
     "forras_url": "https://welovebalaton.hu/programok/#Szilveszteri_vacsoraest_a_bala"
   },
   {
@@ -1363,7 +1363,7 @@
     "id": 9,
     "letrehozva": "2026-12-24T05:29:51.5493+00:00",
     "cim": "Óévbúcsúztató túra a Badacsonyban",
-    "datum": "2026. december 31.",
+    "datum": "2026. december 31., csütörtök",
     "telepules": "Badacsony",
     "kategoria": "Túra",
     "leiras": "Fedezd fel a Badacsony csodás tájait az óévbúcsúztató túrán.",
@@ -1373,10 +1373,10 @@
     "id": 8,
     "letrehozva": "2026-12-24T05:29:15.937372+00:00",
     "cim": "BALATON100 SZUPERMARATON",
-    "datum": "2027-03-13",
+    "datum": "2027-03-13T00:00:00+01:00",
     "telepules": "Balatonfüred",
     "kategoria": "Sport",
-    "leiras": "A Balaton körüli szupermaraton, ahol a résztvevők különböző távokon mérhetik össze tudásukat.",
+    "leiras": "Próbáld ki a Balaton100 szupermaratont Balatonfüreden, ahol különböző távok várnak!",
     "forras_url": "https://futonaptar.hu#BALATON100_SZUPERMARATON"
   },
   {
@@ -1423,10 +1423,10 @@
     "id": 3,
     "letrehozva": "2026-12-24T05:28:48.160093+00:00",
     "cim": "Szilveszter a Balatonnál",
-    "datum": "Aktuális",
+    "datum": "2026-12-31",
     "telepules": "Balaton",
-    "kategoria": "Családi",
-    "leiras": "Fedezd fel a Balaton körüli szenzációs évbúcsúztató programokat 2026-ban!",
+    "kategoria": "Egyéb",
+    "leiras": "Év búcsúztató programok a magyar tengernél, ahol különböző események várják a látogatókat.",
     "forras_url": "https://funzine.hu#Szilveszter_a_Balatonnál"
   },
   {
@@ -1443,10 +1443,10 @@
     "id": 1,
     "letrehozva": "2026-12-24T05:28:01.419565+00:00",
     "cim": "Siófoki Szilveszter",
-    "datum": "2026-12-31T00:00:00+01:00",
+    "datum": "2026-12-31T20:00:00+01:00",
     "telepules": "Siófok",
     "kategoria": "Egyéb",
-    "leiras": "Búcsúztassuk együtt az óévet, és köszöntsük Siófokon az újat! Ünnepelj az év legutolsó és legnagyobb bulijában Siófokon, a Fő téren!",
+    "leiras": "Búcsúztassuk együtt az óévet, és köszöntsük Siófokon az újat! Ünnepelj az év legutolsó és legnagyobb bulijában a Fő téren!",
     "forras_url": "https://programturizmus.hu#Siófoki_Szilveszter"
   }
 ]
