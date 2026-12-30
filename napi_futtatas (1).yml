@@ -1,0 +1,63 @@
+name: Balaton Hír- és Programrobot
+
+on:
+  schedule:
+    - cron: '0 */3 * * *' # Minden 3. órában elindul
+  workflow_dispatch: # Kézi indítás gomb engedélyezése
+concurrency:
+  group: balaton-robot
+  cancel-in-progress: false
+permissions:
+  contents: write
+
+jobs:
+  idoszaki_gyujtes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fajlok letoltese
+        uses: actions/checkout@v4
+
+      - name: Python beallitasa
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Csomagok telepitese
+        run: pip install openai supabase requests beautifulsoup4 pandas openpyxl feedparser pydantic googlenewsdecoder
+
+      - name: Hirrobot inditasa
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python hirrobot.py
+
+      - name: Programrobot inditasa
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python programrobot.py
+
+      - name: Automatikus JSON export
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python json_export.py
+
+      - name: Automatikus Word export
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python word_export.py
+
+      - name: JSON fajlok mentese a GitHubra
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add hirek.json programok.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Automatikus JSON frissites"
+          git pull --rebase -X theirs origin main
+          git push
