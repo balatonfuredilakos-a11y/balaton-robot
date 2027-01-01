@@ -1,0 +1,82 @@
+[
+  {
+    "id": "CH-0031",
+    "url": "https://somogy.katasztrofavedelem.hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "CH-0032",
+    "url": "https://zala.katasztrofavedelem.hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "CH-0033",
+    "url": "https://fejer.katasztrofavedelem.hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "CH-0036",
+    "url": "https://www.mentok.hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "CH-0061",
+    "url": "https://www.met.hu/idojaras/veszelyjelzes/index.php",
+    "kind": "HTML"
+  },
+  {
+    "id": "CH-0066",
+    "url": "https://www.ovf.hu/hireink",
+    "kind": "HTML"
+  },
+  {
+    "id": "MAVINFORM",
+    "url": "https://www.mavcsoport.hu/mavinform",
+    "kind": "HTML"
+  },
+  {
+    "id": "BAHART",
+    "url": "https://bahart.hu/hu",
+    "kind": "HTML"
+  },
+  {
+    "id": "NNGYK",
+    "url": "https://nngyk.gov.hu/hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "EGESZSEGVONAL",
+    "url": "https://egeszsegvonal.gov.hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "VESZPREM_KATVED",
+    "url": "https://veszprem.katasztrofavedelem.hu/",
+    "kind": "HTML"
+  },
+  {
+    "id": "Baleseti hírek",
+    "url": "https://www.police.hu/hu/rss/Baleseti%20h%C3%ADrek",
+    "kind": "RSS"
+  },
+  {
+    "id": "Veszprém Megyei Rendőr-főkapitányság",
+    "url": "https://www.police.hu/hu/rss/Veszpr%C3%A9m%20Megyei%20Rend%C5%91r-f%C5%91kapit%C3%A1nys%C3%A1g",
+    "kind": "RSS"
+  },
+  {
+    "id": "Somogy Megyei Rendőr-főkapitányság",
+    "url": "https://www.police.hu/hu/rss/Somogy%20Megyei%20Rend%C5%91r-f%C5%91kapit%C3%A1nys%C3%A1g",
+    "kind": "RSS"
+  },
+  {
+    "id": "Zala Megyei Rendőr-főkapitányság",
+    "url": "https://www.police.hu/hu/rss/Zala%20Megyei%20Rend%C5%91r-f%C5%91kapit%C3%A1nys%C3%A1g",
+    "kind": "RSS"
+  },
+  {
+    "id": "Fejér Megyei Rendőr-főkapitányság",
+    "url": "https://www.police.hu/hu/rss/Fej%C3%A9r%20Megyei%20Rend%C5%91r-f%C5%91kapit%C3%A1nys%C3%A1g",
+    "kind": "RSS"
+  }
+]
