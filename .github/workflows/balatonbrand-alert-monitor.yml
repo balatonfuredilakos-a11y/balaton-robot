@@ -1,0 +1,41 @@
+name: BalatonBrand Alert Monitor
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: balatonbrand-alert-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    defaults:
+      run:
+        working-directory: alert-monitor-live
+
+    steps:
+      - name: Repository checkout
+        uses: actions/checkout@v4
+
+      - name: Python setup
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run source monitor
+        run: python monitor.py --live
+
+      - name: Check output
+        run: |
+          test -s result/report.json
+          test -s result/staging.json
+          echo "MONITOR TEST OK"
