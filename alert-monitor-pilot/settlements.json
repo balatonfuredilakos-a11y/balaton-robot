@@ -1,0 +1,1115 @@
+[
+  {
+    "settlement_ref_id": "TEL-001",
+    "settlement": "Ábrahámhegy",
+    "postal_code": "8256",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-002",
+    "settlement": "Ádánd",
+    "postal_code": "8653",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-003",
+    "settlement": "Alsóörs",
+    "postal_code": "8226",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-004",
+    "settlement": "Alsópáhok",
+    "postal_code": "8394",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-005",
+    "settlement": "Aszófő",
+    "postal_code": "8241",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-006",
+    "settlement": "Badacsonytomaj",
+    "postal_code": "8257",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-007",
+    "settlement": "Badacsonytördemic",
+    "postal_code": "8263",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-008",
+    "settlement": "Balatonakali",
+    "postal_code": "8243",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-009",
+    "settlement": "Balatonakarattya",
+    "postal_code": "8172",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-010",
+    "settlement": "Balatonalmádi",
+    "postal_code": "8220",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-011",
+    "settlement": "Balatonberény",
+    "postal_code": "8649",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-012",
+    "settlement": "Balatonboglár",
+    "postal_code": "8630",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-013",
+    "settlement": "Balatoncsicsó",
+    "postal_code": "8272",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-014",
+    "settlement": "Balatonederics",
+    "postal_code": "8312",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-015",
+    "settlement": "Balatonendréd",
+    "postal_code": "8613",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-016",
+    "settlement": "Balatonfenyves",
+    "postal_code": "8646",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-017",
+    "settlement": "Balatonfőkajár",
+    "postal_code": "8164",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-018",
+    "settlement": "Balatonföldvár",
+    "postal_code": "8623",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-019",
+    "settlement": "Balatonfüred",
+    "postal_code": "8230",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-020",
+    "settlement": "Balatonfűzfő",
+    "postal_code": "8175",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-021",
+    "settlement": "Balatongyörök",
+    "postal_code": "8313",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-022",
+    "settlement": "Balatonhenye",
+    "postal_code": "8275",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-023",
+    "settlement": "Balatonkenese",
+    "postal_code": "8174",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-024",
+    "settlement": "Balatonkeresztúr",
+    "postal_code": "8648",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-025",
+    "settlement": "Balatonlelle",
+    "postal_code": "8638",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-026",
+    "settlement": "Balatonmáriafürdő",
+    "postal_code": "8647",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-027",
+    "settlement": "Balatonőszöd",
+    "postal_code": "8637",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-028",
+    "settlement": "Balatonrendes",
+    "postal_code": "8255",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-029",
+    "settlement": "Balatonszabadi",
+    "postal_code": "8651",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-030",
+    "settlement": "Balatonszárszó",
+    "postal_code": "8624",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-031",
+    "settlement": "Balatonszemes",
+    "postal_code": "8636",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-032",
+    "settlement": "Balatonszentgyörgy",
+    "postal_code": "8710",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-033",
+    "settlement": "Balatonszepezd",
+    "postal_code": "8252",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-034",
+    "settlement": "Balatonszőlős",
+    "postal_code": "8233",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-035",
+    "settlement": "Balatonudvari",
+    "postal_code": "8242",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-036",
+    "settlement": "Balatonvilágos",
+    "postal_code": "8171",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-037",
+    "settlement": "Barnag",
+    "postal_code": "8291",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-038",
+    "settlement": "Berhida",
+    "postal_code": "8181",
+    "county": "Veszprém",
+    "district": "Várpalotai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-039",
+    "settlement": "Bókaháza",
+    "postal_code": "8741",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-040",
+    "settlement": "Buzsák",
+    "postal_code": "8695",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-041",
+    "settlement": "Csajág",
+    "postal_code": "8163",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-042",
+    "settlement": "Csákány",
+    "postal_code": "8735",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-043",
+    "settlement": "Cserszegtomaj",
+    "postal_code": "8372",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-044",
+    "settlement": "Csopak",
+    "postal_code": "8229",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-045",
+    "settlement": "Dörgicse",
+    "postal_code": "8244",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-046",
+    "settlement": "Enying",
+    "postal_code": "8130",
+    "county": "Fejér",
+    "district": "Enyingi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-047",
+    "settlement": "Eplény",
+    "postal_code": "8413",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-048",
+    "settlement": "Felsőörs",
+    "postal_code": "8227",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-049",
+    "settlement": "Fonyód",
+    "postal_code": "8640",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-050",
+    "settlement": "Füle",
+    "postal_code": "8157",
+    "county": "Fejér",
+    "district": "Székesfehérvári járás"
+  },
+  {
+    "settlement_ref_id": "TEL-051",
+    "settlement": "Gyenesdiás",
+    "postal_code": "8315",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-052",
+    "settlement": "Gyugy",
+    "postal_code": "8692",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-053",
+    "settlement": "Gyulakeszi",
+    "postal_code": "8286",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-054",
+    "settlement": "Hács",
+    "postal_code": "8694",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-055",
+    "settlement": "Hajmáskér",
+    "postal_code": "8192",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-056",
+    "settlement": "Hegyesd",
+    "postal_code": "8296",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-057",
+    "settlement": "Hegymagas",
+    "postal_code": "8265",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-058",
+    "settlement": "Herend",
+    "postal_code": "8440",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-059",
+    "settlement": "Hévíz",
+    "postal_code": "8380",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-060",
+    "settlement": "Hidegkút",
+    "postal_code": "8247",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-061",
+    "settlement": "Hollád",
+    "postal_code": "8731",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-062",
+    "settlement": "Igal",
+    "postal_code": "7275",
+    "county": "Somogy",
+    "district": "Kaposvári járás"
+  },
+  {
+    "settlement_ref_id": "TEL-063",
+    "settlement": "Jenő",
+    "postal_code": "8146",
+    "county": "Fejér",
+    "district": "Székesfehérvári járás"
+  },
+  {
+    "settlement_ref_id": "TEL-064",
+    "settlement": "Kapolcs",
+    "postal_code": "8294",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-065",
+    "settlement": "Káptalantóti",
+    "postal_code": "8283",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-066",
+    "settlement": "Karmacs",
+    "postal_code": "8354",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-067",
+    "settlement": "Kereki",
+    "postal_code": "8618",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-068",
+    "settlement": "Keszthely",
+    "postal_code": "8360",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-069",
+    "settlement": "Kéthely",
+    "postal_code": "8713",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-070",
+    "settlement": "Királyszentistván",
+    "postal_code": "8195",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-071",
+    "settlement": "Kisapáti",
+    "postal_code": "8284",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-072",
+    "settlement": "Kisberény",
+    "postal_code": "8693",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-073",
+    "settlement": "Kisláng",
+    "postal_code": "8156",
+    "county": "Fejér",
+    "district": "Enyingi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-074",
+    "settlement": "Kőröshegy",
+    "postal_code": "8617",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-075",
+    "settlement": "Kötcse",
+    "postal_code": "8627",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-076",
+    "settlement": "Kővágóörs",
+    "postal_code": "8254",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-077",
+    "settlement": "Köveskál",
+    "postal_code": "8274",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-078",
+    "settlement": "Küngös",
+    "postal_code": "8162",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-079",
+    "settlement": "Látrány",
+    "postal_code": "8681",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-080",
+    "settlement": "Lengyeltóti",
+    "postal_code": "8693",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-081",
+    "settlement": "Lepsény",
+    "postal_code": "8132",
+    "county": "Fejér",
+    "district": "Enyingi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-082",
+    "settlement": "Lesenceistvánd",
+    "postal_code": "8319",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-083",
+    "settlement": "Litér",
+    "postal_code": "8196",
+    "county": "Veszprém",
+    "district": "Balatonalmádi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-084",
+    "settlement": "Lovas",
+    "postal_code": "8228",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-085",
+    "settlement": "Lulla",
+    "postal_code": "8660",
+    "county": "Somogy",
+    "district": "Tabi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-086",
+    "settlement": "Marcali",
+    "postal_code": "8700",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-087",
+    "settlement": "Mátyásdomb",
+    "postal_code": "8134",
+    "county": "Fejér",
+    "district": "Enyingi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-088",
+    "settlement": "Mencshely",
+    "postal_code": "8271",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-089",
+    "settlement": "Mindszentkálla",
+    "postal_code": "8282",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-090",
+    "settlement": "Monostorapáti",
+    "postal_code": "8296",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-091",
+    "settlement": "Nádasdladány",
+    "postal_code": "8145",
+    "county": "Fejér",
+    "district": "Székesfehérvári járás"
+  },
+  {
+    "settlement_ref_id": "TEL-092",
+    "settlement": "Nagyberény",
+    "postal_code": "8656",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-093",
+    "settlement": "Nagyvázsony",
+    "postal_code": "8291",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-094",
+    "settlement": "Nemesbük",
+    "postal_code": "8371",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-095",
+    "settlement": "Nemesgulács",
+    "postal_code": "8284",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-096",
+    "settlement": "Nemesvámos",
+    "postal_code": "8248",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-097",
+    "settlement": "Nemesvita",
+    "postal_code": "8311",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-098",
+    "settlement": "Nikla",
+    "postal_code": "8706",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-099",
+    "settlement": "Nyim",
+    "postal_code": "8612",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-100",
+    "settlement": "Óbudavár",
+    "postal_code": "8272",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-101",
+    "settlement": "Ordacsehi",
+    "postal_code": "8635",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-102",
+    "settlement": "Öcs",
+    "postal_code": "8292",
+    "county": "Veszprém",
+    "district": "Ajkai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-103",
+    "settlement": "Örvényes",
+    "postal_code": "8242",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-104",
+    "settlement": "Ősi",
+    "postal_code": "8161",
+    "county": "Veszprém",
+    "district": "Várpalotai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-105",
+    "settlement": "Öskü",
+    "postal_code": "8191",
+    "county": "Veszprém",
+    "district": "Várpalotai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-106",
+    "settlement": "Paloznak",
+    "postal_code": "8229",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-107",
+    "settlement": "Pécsely",
+    "postal_code": "8245",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-108",
+    "settlement": "Pétfürdő",
+    "postal_code": "8105",
+    "county": "Veszprém",
+    "district": "Várpalotai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-109",
+    "settlement": "Polgárdi",
+    "postal_code": "8154",
+    "county": "Fejér",
+    "district": "Székesfehérvári járás"
+  },
+  {
+    "settlement_ref_id": "TEL-110",
+    "settlement": "Pula",
+    "postal_code": "8291",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-111",
+    "settlement": "Pusztaszemes",
+    "postal_code": "8619",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-112",
+    "settlement": "Révfülöp",
+    "postal_code": "8253",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-113",
+    "settlement": "Rezi",
+    "postal_code": "8373",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-114",
+    "settlement": "Ságvár",
+    "postal_code": "8654",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-115",
+    "settlement": "Salföld",
+    "postal_code": "8256",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-116",
+    "settlement": "Sármellék",
+    "postal_code": "8391",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-117",
+    "settlement": "Sáska",
+    "postal_code": "8308",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-118",
+    "settlement": "Siófok",
+    "postal_code": "8600",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-119",
+    "settlement": "Siójut",
+    "postal_code": "8652",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-120",
+    "settlement": "Sóly",
+    "postal_code": "8193",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-121",
+    "settlement": "Som",
+    "postal_code": "8655",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-122",
+    "settlement": "Somogybabod",
+    "postal_code": "8684",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-123",
+    "settlement": "Somogymeggyes",
+    "postal_code": "8673",
+    "county": "Somogy",
+    "district": "Tabi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-124",
+    "settlement": "Somogysámson",
+    "postal_code": "8733",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-125",
+    "settlement": "Somogyszentpál",
+    "postal_code": "8705",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-126",
+    "settlement": "Somogytúr",
+    "postal_code": "8683",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-127",
+    "settlement": "Szántód",
+    "postal_code": "8622",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-128",
+    "settlement": "Szentantalfa",
+    "postal_code": "8272",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-129",
+    "settlement": "Szentbékkálla",
+    "postal_code": "8281",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-130",
+    "settlement": "Szentjakabfa",
+    "postal_code": "8272",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-131",
+    "settlement": "Szentkirályszabadja",
+    "postal_code": "8225",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-132",
+    "settlement": "Szigliget",
+    "postal_code": "8264",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-133",
+    "settlement": "Szólád",
+    "postal_code": "8625",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-134",
+    "settlement": "Szőkedencs",
+    "postal_code": "8736",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-135",
+    "settlement": "Tagyon",
+    "postal_code": "8272",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-136",
+    "settlement": "Taliándörögd",
+    "postal_code": "8295",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-137",
+    "settlement": "Tapolca",
+    "postal_code": "8297",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-138",
+    "settlement": "Táska",
+    "postal_code": "8696",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-139",
+    "settlement": "Tihany",
+    "postal_code": "8237",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-140",
+    "settlement": "Tótvázsony",
+    "postal_code": "8246",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-141",
+    "settlement": "Vállus",
+    "postal_code": "8316",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-142",
+    "settlement": "Várpalota",
+    "postal_code": "8100",
+    "county": "Veszprém",
+    "district": "Várpalotai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-143",
+    "settlement": "Várvölgy",
+    "postal_code": "8316",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-144",
+    "settlement": "Vászoly",
+    "postal_code": "8245",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-145",
+    "settlement": "Veszprém",
+    "postal_code": "8200",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-146",
+    "settlement": "Veszprémfajsz",
+    "postal_code": "8248",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-147",
+    "settlement": "Vigántpetend",
+    "postal_code": "8294",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-148",
+    "settlement": "Visz",
+    "postal_code": "8681",
+    "county": "Somogy",
+    "district": "Fonyódi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-149",
+    "settlement": "Vonyarcvashegy",
+    "postal_code": "8314",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-150",
+    "settlement": "Vöröstó",
+    "postal_code": "8291",
+    "county": "Veszprém",
+    "district": "Veszprémi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-151",
+    "settlement": "Vörs",
+    "postal_code": "8711",
+    "county": "Somogy",
+    "district": "Marcali járás"
+  },
+  {
+    "settlement_ref_id": "TEL-152",
+    "settlement": "Zalaapáti",
+    "postal_code": "8741",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-153",
+    "settlement": "Zalacsány",
+    "postal_code": "8782",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-154",
+    "settlement": "Zalahaláp",
+    "postal_code": "8308",
+    "county": "Veszprém",
+    "district": "Tapolcai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-155",
+    "settlement": "Zalakaros",
+    "postal_code": "8749",
+    "county": "Zala",
+    "district": "Nagykanizsai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-156",
+    "settlement": "Zalakomár",
+    "postal_code": "8751",
+    "county": "Zala",
+    "district": "Nagykanizsai járás"
+  },
+  {
+    "settlement_ref_id": "TEL-157",
+    "settlement": "Zalavár",
+    "postal_code": "8392",
+    "county": "Zala",
+    "district": "Keszthelyi járás"
+  },
+  {
+    "settlement_ref_id": "TEL-158",
+    "settlement": "Zamárdi",
+    "postal_code": "8621",
+    "county": "Somogy",
+    "district": "Siófoki járás"
+  },
+  {
+    "settlement_ref_id": "TEL-159",
+    "settlement": "Zánka",
+    "postal_code": "8251",
+    "county": "Veszprém",
+    "district": "Balatonfüredi járás"
+  }
+]

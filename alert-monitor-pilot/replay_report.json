@@ -1,0 +1,24 @@
+{
+  "mode": "ARCHIVED_REPLAY_TEST_ONLY",
+  "sources": [
+    {
+      "file": "poweroutage.json",
+      "raw": 655,
+      "matched": 82
+    },
+    {
+      "file": "gasoutage.json",
+      "raw": 0,
+      "matched": 0
+    },
+    {
+      "file": "unexpectedoutage.json",
+      "raw": 5,
+      "matched": 0
+    }
+  ],
+  "candidates": 82,
+  "settlements": 37,
+  "live": false,
+  "import_allowed": false
+}

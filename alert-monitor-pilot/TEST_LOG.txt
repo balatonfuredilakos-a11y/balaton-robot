@@ -1,0 +1,23 @@
+test_outside (test_eon.EonTests.test_outside) ... ok
+test_postcode_conflict (test_eon.EonTests.test_postcode_conflict) ... ok
+test_unexpected (test_eon.EonTests.test_unexpected) ... ok
+test_dates (test_live.LiveTests.test_dates) ... ok
+test_rss (test_live.LiveTests.test_rss) ... ok
+test_unknown_url (test_live.LiveTests.test_unknown_url) ... ok
+test_cancel_reference (test_meteo.MeteoTests.test_cancel_reference) ... ok
+test_exercise (test_meteo.MeteoTests.test_exercise) ... ok
+test_expired (test_meteo.MeteoTests.test_expired) ... ok
+test_outside (test_meteo.MeteoTests.test_outside) ... ok
+test_region (test_meteo.MeteoTests.test_region) ... ok
+test_update_requires_reference (test_meteo.MeteoTests.test_update_requires_reference) ... ok
+test_formats (test_monitor.Tests.test_formats) ... ok
+test_geography (test_monitor.Tests.test_geography) ... ok
+test_revision (test_monitor.Tests.test_revision) ... ok
+test_schedule (test_monitor.Tests.test_schedule) ... ok
+test_unknown_json (test_monitor.Tests.test_unknown_json) ... ok
+test_xml_security (test_monitor.Tests.test_xml_security) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.015s
+
+OK
