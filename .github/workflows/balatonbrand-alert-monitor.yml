@@ -1,3 +1,4 @@
+
 name: BalatonBrand Alert Monitor
 
 on:
@@ -39,3 +40,8 @@ jobs:
           test -s result/report.json
           test -s result/staging.json
           echo "MONITOR TEST OK"
+
+      - name: Import to Supabase
+        env:
+          ALERT_DB_URI: ${{ secrets.ALERT_DB_URI }}
+        run: python import_staging.py result/staging.json
